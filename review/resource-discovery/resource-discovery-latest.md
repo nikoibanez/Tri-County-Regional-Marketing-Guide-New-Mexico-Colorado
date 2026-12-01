@@ -1,6 +1,6 @@
 # Resource Discovery Review
 
-Generated: 2026-11-04T04:51:14-07:00
+Generated: 2026-12-01T05:37:13+00:00
 
 This is a private candidate queue. A link or page change is not proof that a resource fits the guide or that an opportunity is open.
 
@@ -8,22 +8,14 @@ This is a private candidate queue. A link or page change is not proof that a res
 
 - Source hubs configured: 65
 - Source hubs checked: 65
-- Candidate links collected: 227
-- Changed pages: 8
+- Candidate links collected: 254
+- Changed pages: 28
 - New baselines: 0
 - Confirmed broken URLs: 0
-- Script-access limitations: 11
-- Other check failures: 12
+- Script-access limitations: 7
+- Other check failures: 7
 
 ## Candidate Links
-
-### [Grants.gov API and Opportunity Search](https://www.grants.gov/api/api-guide)
-
-Category: grants-public-funding. Page status: unchanged.
-
-- [GRANTS.GOV](https://www.grants.gov/) - matched: grants
-- [https://www.grants.gov/system-to-system](https://www.grants.gov/system-to-system) - matched: grants
-- [https://api.grants.gov/v1/api/search2](https://api.grants.gov/v1/api/search2) - matched: grants
 
 ### [SAM.gov Assistance Listings](https://sam.gov/assistance-listings)
 
@@ -35,11 +27,14 @@ Category: grants-public-funding. Page status: unchanged.
 
 ### [National Endowment for the Arts Grants](https://www.arts.gov/grants)
 
-Category: grants-public-funding. Page status: unchanged.
+Category: grants-public-funding. Page status: changed.
 
 - [Grant Review Process](https://www.arts.gov/grants/grant-review-process) - matched: grant, grants
 - [Scam Regarding NEA Grants](https://www.arts.gov/about/national-endowment-arts-warns-public-about-grant-scam) - matched: grant, grants
 - [Research Awards](https://www.arts.gov/grants/research-awards) - matched: grants, research
+- [2028 National Endowment for the Arts Jazz Masters Tribute Concert and Related Events This Program Solicitation seeks an organization ( the Cooperator) to support the National Endowment for the Arts (Arts Endowment) with the 2028 National Endowment for the Arts Jazz Masters Tribute Concert and related events. The Cooperator is expected to coordinate a range of activities, including a live concert, webcast, video tributes, and other associated activities. Deadline: January 14, 2027](https://www.arts.gov/grants/2028-national-endowment-arts-jazz-masters-tribute-concert-and-related-events) - matched: deadline, grants
+- [2028 U.S.-Greece and U.S.-U.K. Artist Exchange This Program Solicitation seeks an organization (the Cooperator) to develop and administer two concurrent international artist exchanges that celebrate the connections between arts and sports in the lead-up to the 2028 Olympic and Paralympic Games in Los Angeles, California. Deadline: December 14, 2026](https://www.arts.gov/grants/2028-us-greece-and-us-uk-artist-exchange) - matched: deadline, grants
+- [National Services for State Arts Agencies and Regional Arts Organizations Funding is available to support national services and activities that benefit State Arts Agencies (SAAs) and Regional Arts Organizations (RAOs). Deadline: January 14, 2027](https://www.arts.gov/grants/national-services-state-arts-agencies-and-regional-arts-organizations) - matched: deadline, grants
 - [Challenge America](https://www.arts.gov/grants/challenge-america) - matched: grants
 - [First Time Applicant Guide for Organizations](https://www.arts.gov/grants/first-time-applicant-guide-for-organizations) - matched: grants
 - [Grants for Arts Projects](https://www.arts.gov/grants/grants-for-arts-projects) - matched: grants
@@ -70,6 +65,24 @@ Category: grants-public-funding. Page status: unchanged.
 - [NEH Resources](https://www.neh.gov/grants/neh-resources) - matched: grants
 - [Professional Development](https://www.neh.gov/grants/professional-development) - matched: grants
 - [quiz](https://www.neh.gov/grants-quiz) - matched: grants
+
+### [CDFI Fund Certified CDFI List](https://www.cdfifund.gov/programs-training/certification/cdfi)
+
+Category: business-capital. Page status: unchanged.
+
+- [CDFI Bond Guarantee Program](https://www.cdfifund.gov/programs-training/programs/cdfi-bond) - matched: CDFI
+- [CDFI Equitable Recovery Program](https://www.cdfifund.gov/programs-training/programs/erp) - matched: CDFI
+- [CDFI Program](https://www.cdfifund.gov/programs-training/programs/cdfi-program) - matched: CDFI
+- [CDFI Rapid Response Program](https://www.cdfifund.gov/programs-training/programs/rrp) - matched: CDFI
+- [Download CDFI Certification Fact Sheet](https://www.cdfifund.gov/system/files/2026-03/CDFI_Certification_Fact%20Sheet_032626.pdf) - matched: CDFI
+- [English](https://www.cdfifund.gov/system/files/documents/cdfi_program_fact_sheet_certification_updatedjan2016.pdf) - matched: CDFI
+- [Español](https://www.cdfifund.gov/system/files/documents/cdfi_certification_span.pdf) - matched: CDFI
+- [List of Currently Certified CDFIs](https://www.cdfifund.gov/sites/default/files/100/CDFI-Cert-List-Manual-11-16-2026.xlsx) - matched: CDFI
+- [New Markets Tax Credit (NMTC) Program](https://www.cdfifund.gov/programs-training/programs/new-markets-tax-credit) - matched: tax credit
+- [Step 1 | Webinars](https://www.cdfifund.gov/programs-training/certification/cdfi/webinars) - matched: CDFI
+- [STEP 2 | Apply](https://www.cdfifund.gov/programs-training/certification/cdfi/apply-step) - matched: CDFI
+- [STEP 3 | Reporting](https://www.cdfifund.gov/programs-training/certification/cdfi/reporting-step) - matched: CDFI
+- [LinkedIn](https://www.linkedin.com/company/community-development-financial-institutions-fund-cdfi-fund/) - matched: CDFI
 
 ### [SBA Lender Match](https://www.sba.gov/funding-programs/loans/lender-match-connects-you-lenders)
 
@@ -104,6 +117,7 @@ Category: grants-public-funding. Page status: unchanged.
 
 Category: grants-public-funding. Page status: unchanged.
 
+- [Application Preview](https://anschutzfamilyfoundation.org/wp-content/uploads/2026/11/AFF-Grant-Application-Preview-Spring-2027.pdf) - matched: grant
 - [SEARCH OUR PAST GRANTS](https://anschutzfamilyfoundation.org/search-our-past-grants/) - matched: grants
 - [GRANTEE LOGIN](https://anschutzfamilyfdn.my.site.com/grants/s/) - matched: grants
 - [grantee portal](https://anschutzfamilyfdn.my.site.com/grants/s/login/?startURL=%2Fgrants%2Fs%2F%3Ft%3D1661136770131) - matched: grants
@@ -116,7 +130,7 @@ Category: fiscal-sponsorship. Page status: unchanged.
 
 ### [Fiscal Sponsor Directory](https://fiscalsponsordirectory.org/)
 
-Category: fiscal-sponsorship. Page status: unchanged.
+Category: fiscal-sponsorship. Page status: changed.
 
 - [Fiscal Sponsorship](https://fiscalsponsordirectory.org/what-it-is/) - matched: fiscal sponsorship
 - [Fiscal Sponsorship: 6 Ways To Do It Right (eBook)](https://fiscalsponsordirectory.org/product/fiscal-sponsorship-6-ways-to-do-it-right-e-book/) - matched: fiscal sponsorship
@@ -168,7 +182,7 @@ Category: nonprofit-directories. Page status: changed.
 
 ### [Groundworks New Mexico Nonprofit Directory](https://www.groundworksnm.org/nonprofit-directory)
 
-Category: nonprofit-directories. Page status: unchanged.
+Category: nonprofit-directories. Page status: changed.
 
 - [City](https://www.groundworksnm.org/nonprofit-directory?order=city&sort=asc) - matched: city, nonprofit directory
 - [2](https://www.groundworksnm.org/nonprofit-directory?page=1) - matched: nonprofit directory
@@ -180,20 +194,20 @@ Category: nonprofit-directories. Page status: unchanged.
 - [8](https://www.groundworksnm.org/nonprofit-directory?page=7) - matched: nonprofit directory
 - [9](https://www.groundworksnm.org/nonprofit-directory?page=8) - matched: nonprofit directory
 - [Advanced Search](https://www.groundworksnm.org/nonprofit-directory/advanced-search) - matched: nonprofit directory
-- [Bernalillo County Extension Master Composters](https://www.groundworksnm.org/nonprofit-directory/nonprofit/40279) - matched: nonprofit directory
+- [Boys and Girls Club of Otero County](https://www.groundworksnm.org/nonprofit-directory/nonprofit/5437) - matched: nonprofit directory
 - [Browse by Name](https://www.groundworksnm.org/nonprofit-directory/all) - matched: nonprofit directory
-- [Center for Civic Values](https://www.groundworksnm.org/nonprofit-directory/nonprofit/12005) - matched: nonprofit directory
-- [Delta Management Group](https://www.groundworksnm.org/nonprofit-directory/nonprofit/52060) - matched: nonprofit directory
-- [Deming Animal Guardians](https://www.groundworksnm.org/nonprofit-directory/nonprofit/7017) - matched: nonprofit directory
-- [El Camino Real International Heritage Center Foundation](https://www.groundworksnm.org/nonprofit-directory/nonprofit/27023) - matched: nonprofit directory
-- [El Ranchito de los Ninos](https://www.groundworksnm.org/nonprofit-directory/nonprofit/872) - matched: nonprofit directory
-- [Explora](https://www.groundworksnm.org/nonprofit-directory/nonprofit/885) - matched: nonprofit directory
-- [fightwns](https://www.groundworksnm.org/nonprofit-directory/nonprofit/1161) - matched: nonprofit directory
-- [Gathings Community Gardens](https://www.groundworksnm.org/nonprofit-directory/nonprofit/61798) - matched: nonprofit directory
-- [Keres Children's Learning Center](https://www.groundworksnm.org/nonprofit-directory/nonprofit/40522) - matched: nonprofit directory
+- [Camp Corazones](https://www.groundworksnm.org/nonprofit-directory/nonprofit/813) - matched: nonprofit directory
+- [DJ2 Junctions](https://www.groundworksnm.org/nonprofit-directory/nonprofit/13489) - matched: nonprofit directory
+- [DreamSpring](https://www.groundworksnm.org/nonprofit-directory/nonprofit/57968) - matched: nonprofit directory
+- [Eagles Unlimited](https://www.groundworksnm.org/nonprofit-directory/nonprofit/865) - matched: nonprofit directory
+- [Fractal Foundation](https://www.groundworksnm.org/nonprofit-directory/nonprofit/897) - matched: nonprofit directory
+- [Friends of New Mexico Mainstreet](https://www.groundworksnm.org/nonprofit-directory/nonprofit/27061) - matched: nonprofit directory
+- [Indian Health Services Recovery Program](https://www.groundworksnm.org/nonprofit-directory/nonprofit/27110) - matched: nonprofit directory
+- [International Folk Art Market](https://www.groundworksnm.org/nonprofit-directory/nonprofit/25823) - matched: nonprofit directory
+- [Jal Historical Society and Museum](https://www.groundworksnm.org/nonprofit-directory/nonprofit/7946) - matched: nonprofit directory
+- [Jewish Community Housing Corporation](https://www.groundworksnm.org/nonprofit-directory/nonprofit/27122) - matched: nonprofit directory
 - [last »](https://www.groundworksnm.org/nonprofit-directory?page=109) - matched: nonprofit directory
-- [Malik's Gift of Thrift](https://www.groundworksnm.org/nonprofit-directory/nonprofit/57837) - matched: nonprofit directory
-- [National Association for the Legal Support of Alternative Schools](https://www.groundworksnm.org/nonprofit-directory/nonprofit/27177) - matched: nonprofit directory
+- [Leaders Industries](https://www.groundworksnm.org/nonprofit-directory/nonprofit/27144) - matched: nonprofit directory
 
 ### [Colorado Nonprofit Association Member Directory](https://coloradononprofits.org/member-resources/nonprofit-member-directory/)
 
@@ -201,29 +215,36 @@ Category: nonprofit-directories. Page status: unchanged.
 
 - [0175-238 (303)](https://coloradononprofits.org/member-resources/nonprofit-member-directory/obfuscated) - matched: nonprofit member directory
 
+### [Colorado Secretary of State Business Database](https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do)
+
+Category: business-directories. Page status: changed.
+
+- [Business Search](https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do?resetTransTyp=Y) - matched: business search
+
 ### [New Mexico Arts Artist Opportunities](https://nmarts.org/public-art/are-you-an-artist/)
 
-Category: artists-creative-opportunities. Page status: unchanged.
+Category: artists-creative-opportunities. Page status: changed.
 
 - [creative-industries](https://edd.newmexico.gov/business-development/creative-industries/) - matched: creative industries
 
 ### [Southwest Contemporary Classifieds](https://southwestcontemporary.com/classifieds/)
 
-Category: artists-creative-opportunities. Page status: unchanged.
+Category: artists-creative-opportunities. Page status: changed.
 
 - [Residency Call for Artists in Residence: Taliesin West December 31, 2026 October 5, 2026](https://southwestcontemporary.com/classifieds/call-for-artists-in-residence-taliesin-west/) - matched: call for artists, residency
 - [Call for Artists](https://southwestcontemporary.com/call-for-artists/) - matched: call for artists
-- [Call for Artists $4,500 Artist Grants | The Hopper Prize Fall 2026 November 17, 2026 September 23, 2026](https://southwestcontemporary.com/classifieds/4500-artist-grants-the-hopper-prize-fall-2026/) - matched: call for artists
-- [Call for Artists Call for Art: Black and White Exhibition November 20, 2026 October 23, 2026](https://southwestcontemporary.com/classifieds/call-for-art-black-and-white-exhibition/) - matched: call for artists
+- [Call for Artists 55th Annual Crested Butte Arts Festival March 14, 2027 November 19, 2026](https://southwestcontemporary.com/classifieds/55th-annual-crested-butte-arts-festival/) - matched: call for artists
 - [Call for Artists Call for Art: Hearts & Cups December 15, 2026 October 23, 2026](https://southwestcontemporary.com/classifieds/call-for-art-hearts-cups/) - matched: call for artists
-- [Call for Artists Call for Artists: Southwest Contemporary Vol. 15: Fire November 17, 2026 October 27, 2026](https://southwestcontemporary.com/classifieds/call-for-artists-vol-15-fire/) - matched: call for artists
+- [Call for Artists Call for Artists: 2027 Crested Butte Arts Festival March 14, 2027 November 4, 2026](https://southwestcontemporary.com/classifieds/2027-crested-butte-arts-festival/) - matched: call for artists
+- [Call for Artists Call for Artists: AURUM December 31, 2026 November 17, 2026](https://southwestcontemporary.com/classifieds/call-for-artists-aurum/) - matched: call for artists
+- [Call for Artists Call for Artists: Site Santa Fe’s Young Curators: What is Lost in the Absence of Connection? December 8, 2026 November 17, 2026](https://southwestcontemporary.com/classifieds/call-for-artists-site-santa-fes-young-curators-what-is-lost-in-the-absence-of-connection/) - matched: call for artists
+- [Call for Artists RFQ: Plains Conservation Center, Prairie Wetland Laboratory, Aurora, CO December 2, 2026 November 4, 2026](https://southwestcontemporary.com/classifieds/rfq-plains-conservation-center-prairie-wetland-laboratory-aurora-co/) - matched: call for artists
 
 ### [Creative West Opportunities Portal](https://opportunities.wearecreativewest.org/)
 
 Category: artists-creative-opportunities. Page status: changed.
 
-- [Commissions Public Art Archive - Call for Artwork Submissions Online Application fee: $0](https://opportunities.wearecreativewest.org/opportunity/13531/CAFE) - matched: application fee, public art, public art archive
-- [Competitions OPEN CALL: ONGOING Los Angeles, California Application fee: $32](https://opportunities.wearecreativewest.org/opportunity/16993/CAFE) - matched: application fee, open call
+- [Exhibition THE BIG BITE: A Call for Artists Who Go For It Denver, Colorado Application fee: $34](https://opportunities.wearecreativewest.org/opportunity/18357/CAFE) - matched: application fee, call for artists, Colorado, exhibition
 - [Public Art Archive™](https://publicartarchive.org/) - matched: public art, public art archive
 
 ### [CaFE Public Art Calls](https://www.callforentry.org/public-art/)
@@ -235,13 +256,11 @@ Category: artists-creative-opportunities. Page status: unchanged.
 
 ### [ZAPP Artist Event Applications](https://www.zapplication.org/)
 
-Category: artists-creative-opportunities. Page status: unchanged.
+Category: artists-creative-opportunities. Page status: changed.
 
 - [Ann Arbor State Street District Art Fair 2027 - Artist Application](https://www.zapplication.org/event-info.php?ID=14856) - matched: art fair, artist application
-- [Ann Arbor State Street District MarketPlace 2027 - Vendor Application](https://www.zapplication.org/event-info.php?ID=14857) - matched: vendor, vendor application
-- [Bellevue Arts Fair 2026 - Food Vendor Application](https://www.zapplication.org/event-info.php?ID=14237) - matched: vendor, vendor application
+- [Ann Arbor State Street District MarketPlace 2027 - Crafter/Vendor Application](https://www.zapplication.org/event-info.php?ID=14857) - matched: vendor, vendor application
 - [Oktoberfest 2026 Retail Vendor Application](https://www.zapplication.org/event-info.php?ID=14342) - matched: vendor, vendor application
-- [RiverArtsFest 2026 - Food Vendor Application](https://www.zapplication.org/event-info.php?ID=14136) - matched: vendor, vendor application
 - [Wesleyan Artist Market 2027 - Professional Artist Application](https://www.zapplication.org/event-info.php?ID=14799) - matched: artist application
 
 ### [Public Art Archive Artwork Submission](https://explore.publicartarchive.org/submission-form/)
@@ -254,29 +273,29 @@ Category: artists-creative-opportunities. Page status: changed.
 
 ### [Res Artis Open Calls](https://resartis.org/open-calls/)
 
-Category: artists-creative-opportunities. Page status: unchanged.
+Category: artists-creative-opportunities. Page status: changed.
 
+- [chilkoot-trail-artist-residency-call-for-artists](https://resartis.org/open-call/chilkoot-trail-artist-residency-call-for-artists/) - matched: artist residency, call for artists, open call
+- [good-hart-artist-residency-open-call-for-residencies-in-2027-and-early-2028](https://resartis.org/open-call/good-hart-artist-residency-open-call-for-residencies-in-2027-and-early-2028/) - matched: artist residency, open call, residency open call
 - [2026-anderson-center-at-tower-view-artist-residency-program](https://resartis.org/open-call/2026-anderson-center-at-tower-view-artist-residency-program/) - matched: artist residency, open call
 - [2026-artist-residency-studio-programs-2](https://resartis.org/open-call/2026-artist-residency-studio-programs-2/) - matched: artist residency, open call
 - [acentricspace-artist-residency-2027-spring-summer-open-call](https://resartis.org/open-call/acentricspace-artist-residency-2027-spring-summer-open-call/) - matched: artist residency, open call
 - [application-round-for-peripeteia-artist-residency-2](https://resartis.org/open-call/application-round-for-peripeteia-artist-residency-2/) - matched: artist residency, open call
 - [artist-residency-apply-now](https://resartis.org/open-call/artist-residency-apply-now/) - matched: artist residency, open call
 - [artist-residency-in-hainan-china](https://resartis.org/open-call/artist-residency-in-hainan-china/) - matched: artist residency, open call
-- [casasanvito-call-artist-residency-in-marche-italy-last-call-for-2026](https://resartis.org/open-call/casasanvito-call-artist-residency-in-marche-italy-last-call-for-2026/) - matched: artist residency, open call
-- [fall-2026-artist-residency-in-a-medieval-water-mill](https://resartis.org/open-call/fall-2026-artist-residency-in-a-medieval-water-mill/) - matched: artist residency, open call
+- [curate-your-own-artist-residency-at-studio-luce-guatemala](https://resartis.org/open-call/curate-your-own-artist-residency-at-studio-luce-guatemala/) - matched: artist residency, open call
 - [fall-2027-artist-residency-in-morocco-with-green-olive-arts](https://resartis.org/open-call/fall-2027-artist-residency-in-morocco-with-green-olive-arts/) - matched: artist residency, open call
+- [farm-studio-india-international-artist-residency](https://resartis.org/open-call/farm-studio-india-international-artist-residency/) - matched: artist residency, open call
 - [guatemalan-artist-residency-black-sand-beaches](https://resartis.org/open-call/guatemalan-artist-residency-black-sand-beaches/) - matched: artist residency, open call
-- [guatemalan-artist-residency-on-the-pacific-coast](https://resartis.org/open-call/guatemalan-artist-residency-on-the-pacific-coast/) - matched: artist residency, open call
-- [gullo-gard-artist-residency-a-residency-by-skogshyddan-air](https://resartis.org/open-call/gullo-gard-artist-residency-a-residency-by-skogshyddan-air/) - matched: artist residency, open call
 - [horse-and-art-research-program-individual-artist-residency](https://resartis.org/open-call/horse-and-art-research-program-individual-artist-residency/) - matched: artist residency, open call
 - [hub-feenix-artist-residency-2026-27](https://resartis.org/open-call/hub-feenix-artist-residency-2026-27/) - matched: artist residency, open call
 - [kala-yatra-international-artist-residency-2025-2026](https://resartis.org/open-call/kala-yatra-international-artist-residency-2025-2026/) - matched: artist residency, open call
 - [kala-yatra-international-artist-residency-nepal-2025-2026](https://resartis.org/open-call/kala-yatra-international-artist-residency-nepal-2025-2026/) - matched: artist residency, open call
 - [last-minute-opportunity-artist-residency-at-haihatus-finland-autumn-2026](https://resartis.org/open-call/last-minute-opportunity-artist-residency-at-haihatus-finland-autumn-2026/) - matched: artist residency, open call
+- [open-call-for-international-artists-2027-kulturfactory-international-artist-residency-in-italy](https://resartis.org/open-call/open-call-for-international-artists-2027-kulturfactory-international-artist-residency-in-italy/) - matched: artist residency, open call
 - [peaceful-artist-residency-on-guatemalas-pacific-coast-4](https://resartis.org/open-call/peaceful-artist-residency-on-guatemalas-pacific-coast-4/) - matched: artist residency, open call
 - [september-2025-anderson-center-at-tower-view-early-career-artist-residency-for-mn-nyc-artists](https://resartis.org/open-call/september-2025-anderson-center-at-tower-view-early-career-artist-residency-for-mn-nyc-artists/) - matched: artist residency, open call
 - [spring-2026-artist-residency-in-south-west-of-france](https://resartis.org/open-call/spring-2026-artist-residency-in-south-west-of-france/) - matched: artist residency, open call
-- [spring-2027-artist-residency-in-morocco-with-green-olive-arts](https://resartis.org/open-call/spring-2027-artist-residency-in-morocco-with-green-olive-arts/) - matched: artist residency, open call
 - [studio-luce-guatemalan-artist-residency](https://resartis.org/open-call/studio-luce-guatemalan-artist-residency/) - matched: artist residency, open call
 - [summer-2027-artist-residency-in-morocco-with-green-olive-art](https://resartis.org/open-call/summer-2027-artist-residency-in-morocco-with-green-olive-art/) - matched: artist residency, open call
 - [ucross-fall-2027-artist-residency](https://resartis.org/open-call/ucross-fall-2027-artist-residency/) - matched: artist residency, open call
@@ -306,14 +325,14 @@ Category: artists-creative-opportunities. Page status: unchanged.
 
 ### [Southern Colorado Community Foundation Grants](https://sccfcolorado.org/for-grantseekers/grants/)
 
-Category: grants-public-funding. Page status: unchanged.
+Category: grants-public-funding. Page status: changed.
 
 - [Madeline Mellers Golf Scholarship](https://sccfcolorado.org/madeline-mellers-memorial-girls-golf-scholarship/) - matched: scholarship
 - [View Grant Application](https://sccfcolorado.org/for-grantseekers/apply/) - matched: grant
 
 ### [Taos Community Foundation Impact Grants](https://www.taoscf.org/grants/impact/)
 
-Category: grants-public-funding. Page status: unchanged.
+Category: grants-public-funding. Page status: changed.
 
 - [Grant Opportunities](https://www.taoscf.org/grants/) - matched: grant, grants
 - [Event Support Grants](https://www.taoscf.org/grants/event-support/) - matched: grants
@@ -340,6 +359,15 @@ Category: grants-public-funding. Page status: unchanged.
 - [Grants Eligibility Quiz](https://grants.danielsfund.org/s/eligibility-quiz) - matched: grants
 - [Grants Portal](https://grants.danielsfund.org/) - matched: grants
 
+### [Colorado Health Foundation Funding](https://coloradohealth.org/funding)
+
+Category: grants-public-funding. Page status: changed.
+
+- [Rolling Funding Learn about our grants that have no application deadline.](https://coloradohealth.org/priorities/rolling-funding) - matched: deadline, grants, rolling
+- [Capacity Building](https://coloradohealth.org/priorities/capacity-building) - matched: capacity building
+- [Funding Cycles Learn about our grants with deadlines.](https://coloradohealth.org/priorities/funding-cycles) - matched: grants
+- [managing your grant.](https://coloradohealth.org/managing-your-grant) - matched: grant
+
 ### [New Mexico Higher Education Scholarships](https://hed.nm.gov/financial-aid/scholarships)
 
 Category: grants-public-funding. Page status: unchanged.
@@ -357,9 +385,23 @@ Category: grants-public-funding. Page status: unchanged.
 - [Request For Proposals: Tribal Education Technical Assistance Centers](https://hed.nm.gov/resources-for-schools/rfp/rfp-tribal-education-technical-assistance-centers) - matched: technical assistance
 - [Work Study Program](https://hed.nm.gov/financial-aid/scholarships/work-study-program) - matched: scholarships
 
+### [Albuquerque Community Foundation Scholarships](https://abqcf.org/scholarships/)
+
+Category: grants-public-funding. Page status: changed.
+
+- [Application Information](https://abqcf.org/scholarship-application-information/) - matched: scholarship
+- [High School Students](https://abqcf.org/scholarships-for-new-mexico-high-school-students/) - matched: New Mexico, scholarships
+- [Additional Grant Programs](https://abqcf.org/additional-grant-programs/) - matched: grant
+- [College Students](https://abqcf.org/scholarships-for-current-and-returning-college-students/) - matched: scholarships
+- [Contact us.](https://abqcf.org/scholarships-contact-form/) - matched: scholarships
+- [Grant Deadlines](https://abqcf.org/grant-deadlines/) - matched: grant
+- [Grantees](https://abqcf.org/grants/community-impact-grantees/) - matched: grants
+- [Grants](https://abqcf.org/grants/) - matched: grants
+- [Rooted Together Grant Cycle](https://abqcf.org/rooted-together-grant-cycle/) - matched: grant
+
 ### [Foundation for Contemporary Arts Emergency Grants](https://www.foundationforcontemporaryarts.org/grants/emergency-grants/)
 
-Category: grants-public-funding. Page status: unchanged.
+Category: grants-public-funding. Page status: changed.
 
 - [Grant Programs](https://www.foundationforcontemporaryarts.org/grants/) - matched: grant, grants
 - [Grants to Artists](https://www.foundationforcontemporaryarts.org/recipients/grant/grants-to-artists/) - matched: grant, grants
@@ -406,7 +448,7 @@ Category: business-capital. Page status: unchanged.
 
 ### [Accion Opportunity Fund Business Loans](https://aofund.org/state-licenses-disclosures-and-programs/)
 
-Category: business-capital. Page status: unchanged.
+Category: business-capital. Page status: changed.
 
 - [SBA 7(a) Loan](https://aofund.org/business-loans/sba-small-business-loan/) - matched: small business loan
 - [New Markets Tax Credit Program](https://aofund.org/community-research/new-markets-tax-credit-program/) - matched: tax credit
@@ -426,15 +468,10 @@ Category: event-venues. Page status: unchanged.
 
 ## Check Problems
 
+- [Grants.gov API and Opportunity Search](https://www.grants.gov/api/api-guide) - tls_error; [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)
 - [USDA Rural Development Business Programs](https://www.rd.usda.gov/programs-services/business-programs) - access_blocked; HTTP Error 403: Forbidden
 - [U.S. Economic Development Administration Funding Opportunities](https://www.eda.gov/funding/funding-opportunities) - access_blocked; HTTP Error 403: Forbidden
-- [CDFI Fund Certified CDFI List](https://www.cdfifund.gov/programs-training/certification/cdfi) - timeout; The read operation timed out
 - [Candid Foundation Directory Free Access](https://learning.candid.org/free-access-to-foundation-directory) - access_blocked; HTTP Error 403: Forbidden
-- [ColoradoGives.org Organization Search](https://www.coloradogives.org/search) - tls_error; [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)
-- [Colorado Secretary of State Business Database](https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do) - access_blocked; HTTP Error 403: Forbidden
 - [Colorado Creative Industries](https://oedit.colorado.gov/colorado-creative-industries) - access_blocked; HTTP Error 403: Forbidden
 - [Submittable Discover](https://www.submittable.com/discover) - access_blocked; HTTP Error 403: Forbidden
-- [Colorado Health Foundation Funding](https://coloradohealth.org/funding) - access_blocked; HTTP Error 403: Forbidden
-- [Albuquerque Community Foundation Scholarships](https://abqcf.org/scholarships/) - access_blocked; HTTP Error 403: Forbidden
 - [Gudsy Colfax County Nonprofits](https://www.gudsy.org/colfax-county-nm/) - access_blocked; HTTP Error 403: Forbidden
-- [Cuchara Mountain Park Facility Rentals](https://cucharamountainpark.org/pages/facility-rental) - access_blocked; HTTP Error 429: Too Many Requests

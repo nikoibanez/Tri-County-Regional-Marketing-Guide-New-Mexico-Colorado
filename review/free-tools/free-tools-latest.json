@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-02T23:05:52+00:00",
+  "generated_at": "2026-12-01T05:37:56+00:00",
   "data_file": "/home/runner/work/Tri-County-Regional-Marketing-Guide-New-Mexico-Colorado/Tri-County-Regional-Marketing-Guide-New-Mexico-Colorado/data/free-tools.json",
   "summary": {
     "tools_configured": 22,
     "discovery_sources": 5,
-    "checked_ok": 22,
+    "checked_ok": 21,
     "changed": 1,
     "new_baselines": 0,
-    "unchanged": 21,
-    "failed": 5,
-    "new_failures": 0,
+    "unchanged": 20,
+    "failed": 6,
+    "new_failures": 1,
     "automation_blocked": 5,
-    "term_reviews": 1,
+    "term_reviews": 0,
     "new_term_reviews": 0,
-    "candidate_links": 1,
+    "candidate_links": 16,
     "candidate_links_seen": 63,
-    "review_count": 2
+    "review_count": 18
   },
   "results": [
     {
@@ -59,7 +59,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.adobe.com/nonprofits/express.html",
-        "elapsed_ms": 273,
+        "elapsed_ms": 82,
         "content_hash": "eff16c8b0bd3868e41cabc533ab6bacdc3aad4d6689fdad0267331fdaa9d5749",
         "text_length": 8208,
         "link_count": 33,
@@ -91,9 +91,9 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.gimp.org/",
-        "elapsed_ms": 154,
-        "content_hash": "5be7263476ae5f31564419de19048e81250e605de1ccf8a5b9230ef44a2995fc",
-        "text_length": 2683,
+        "elapsed_ms": 48,
+        "content_hash": "9ba0b38e92fd0a1ccac188eb26a1d6344cb939e1a4ef823ff0ba4c1f53f875b6",
+        "text_length": 2685,
         "link_count": 65,
         "error": ""
       },
@@ -123,8 +123,8 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://inkscape.org/about/",
-        "elapsed_ms": 468,
-        "content_hash": "a6f7120a72b71b6a29b735cafc11b46ee102773e1156eca54538d4ae43688ec8",
+        "elapsed_ms": 336,
+        "content_hash": "f1f38dc1c170d1f0707812c785b61fec150b342200b2183332438f216072f1e4",
         "text_length": 2887,
         "link_count": 90,
         "error": ""
@@ -152,23 +152,16 @@
         ]
       },
       "check": {
-        "status": "ok",
-        "status_code": 200,
+        "status": "network_error",
+        "status_code": null,
         "final_url": "https://www.scribus.net/",
-        "elapsed_ms": 1415,
-        "content_hash": "5c342fd819c3fdccaa483130a15b2bf43f7216180d2d73059df78fab8267c718",
-        "text_length": 2889,
-        "link_count": 53,
-        "error": ""
+        "error": "timed out"
       },
-      "change_status": "unchanged",
-      "term_hits": [
-        "free",
-        "open source"
-      ],
+      "change_status": "check_failed",
+      "term_hits": [],
       "term_review": false,
       "new_term_review": false,
-      "new_failure": false,
+      "new_failure": true,
       "candidate_count": 0,
       "candidates": []
     },
@@ -187,7 +180,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://workspace.google.com/products/forms/",
-        "elapsed_ms": 263,
+        "elapsed_ms": 171,
         "content_hash": "88d384253cd71599efae98aaabfb452b08b1dd276833a17056aca5d78c497a47",
         "text_length": 37802,
         "link_count": 693,
@@ -218,10 +211,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.libreoffice.org/#screenshots",
-        "elapsed_ms": 1293,
-        "content_hash": "b02a4ee7a7f98077e6552cce84c0300d7f97722310b8309b49a0ea34a193c9f3",
-        "text_length": 5225,
-        "link_count": 70,
+        "elapsed_ms": 1071,
+        "content_hash": "f1362e5b55343a3eb507ee6c888b59f7b694d870edb469b921d2095d7f0c8d03",
+        "text_length": 5245,
+        "link_count": 69,
         "error": ""
       },
       "change_status": "unchanged",
@@ -251,9 +244,9 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.google.com/nonprofits/about/program-overview/",
-        "elapsed_ms": 239,
-        "content_hash": "e0a799523f67d308ff0cb4897192fa6f10ba736a636727f9d9243d71833d11d0",
-        "text_length": 6573,
+        "elapsed_ms": 279,
+        "content_hash": "2257ab790b48885533e841904a3ffdcb4a40e0850ea487a5acb134069d207bb7",
+        "text_length": 6581,
         "link_count": 71,
         "error": ""
       },
@@ -284,7 +277,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.hubspot.com/pricing/crm",
-        "elapsed_ms": 653,
+        "elapsed_ms": 326,
         "content_hash": "8ffc2a06a49e2e79ddc1fb069550dc815eb6a350ce2a1e2ef45bb43ee2e7a217",
         "text_length": 20,
         "link_count": 0,
@@ -315,10 +308,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://mailchimp.com/help/about-mailchimp-pricing-plans/",
-        "elapsed_ms": 379,
-        "content_hash": "3bf1e37ee52335067af7d4edcac82f33376735f3ce32a718288421b162bc7e3a",
-        "text_length": 13172,
-        "link_count": 273,
+        "elapsed_ms": 3168,
+        "content_hash": "75b7ea8c39af23174f1162744f5454306cc86c93070ae71519e3af7ebfa7a815",
+        "text_length": 13266,
+        "link_count": 277,
         "error": ""
       },
       "change_status": "unchanged",
@@ -372,7 +365,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://business.google.com/en-all/business-profile/",
-        "elapsed_ms": 448,
+        "elapsed_ms": 513,
         "content_hash": "25d45d4489889e0fec41568cef2879b912f7a293a80b9be59727580b28543987",
         "text_length": 11835,
         "link_count": 177,
@@ -403,16 +396,18 @@
       "check": {
         "status": "ok",
         "status_code": 200,
-        "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fbusiness",
-        "elapsed_ms": 614,
-        "content_hash": "cb9a627d3b3ec453daac153448e4bfe9e548592e7dcbdefc750dd71649213ed5",
-        "text_length": 486,
-        "link_count": 34,
+        "final_url": "https://business.meta.com/",
+        "elapsed_ms": 541,
+        "content_hash": "6522c2b3c89c57033295b825f870a5b1dfad6a47546eb919e1c033e02dea1f09",
+        "text_length": 2822,
+        "link_count": 89,
         "error": ""
       },
       "change_status": "unchanged",
-      "term_hits": [],
-      "term_review": true,
+      "term_hits": [
+        "business suite"
+      ],
+      "term_review": false,
       "new_term_review": false,
       "new_failure": false,
       "candidate_count": 0,
@@ -433,10 +428,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://buffer.com/pricing",
-        "elapsed_ms": 498,
-        "content_hash": "9fc23408d98a36ebe8d5109cbf9c9b8de710c701c4d86771558c24a2e98d226c",
-        "text_length": 26525,
-        "link_count": 186,
+        "elapsed_ms": 262,
+        "content_hash": "5fccca5bb2040aed97a887d2834ecf8d62391ae16599b2bd952a15f7acf004c9",
+        "text_length": 26390,
+        "link_count": 187,
         "error": ""
       },
       "change_status": "unchanged",
@@ -465,10 +460,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.audacityteam.org/faq/",
-        "elapsed_ms": 280,
-        "content_hash": "dacd890845a343d41959c9a4c77a5333a61c74510887dc6c6e2f2a75107d2e7c",
-        "text_length": 11557,
-        "link_count": 88,
+        "elapsed_ms": 180,
+        "content_hash": "8a96330bb230d2d401633ffb7e4a47cfed852b905af290d479132ae6b104e8b8",
+        "text_length": 11517,
+        "link_count": 87,
         "error": ""
       },
       "change_status": "unchanged",
@@ -497,10 +492,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://obsproject.com/",
-        "elapsed_ms": 406,
-        "content_hash": "ca054712bc2e36e07d27164663e9e0040f1d785d22d5a5a446144ef55680ea7a",
+        "elapsed_ms": 371,
+        "content_hash": "99750d0c686a082fd1b5752a76ea522b0ea7aea6ff277074624b2b143256f172",
         "text_length": 3387,
-        "link_count": 62,
+        "link_count": 61,
         "error": ""
       },
       "change_status": "unchanged",
@@ -529,9 +524,9 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.shotcut.org/",
-        "elapsed_ms": 437,
-        "content_hash": "c7f58b647ade8f43634d6ed11e7bdb1d6dc8fba8a149cbb1e06f79c9b3cf372c",
-        "text_length": 2951,
+        "elapsed_ms": 321,
+        "content_hash": "e462b151b1e1feb142af879236246192a47e051a22c1932cb5829d3c3f28de74",
+        "text_length": 2975,
         "link_count": 37,
         "error": ""
       },
@@ -612,10 +607,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.microsoft.com/en-us/nonprofits/eligibility",
-        "elapsed_ms": 412,
-        "content_hash": "1231298b57061b7d28f77b13d43b2810d2aa06fa11db26281a39604a158b05da",
+        "elapsed_ms": 176,
+        "content_hash": "0dff04ad994b029a43f941fc8bac13ddbedc01ee4073f9b8ac938af2601cde6d",
         "text_length": 10743,
-        "link_count": 143,
+        "link_count": 144,
         "error": ""
       },
       "change_status": "unchanged",
@@ -646,7 +641,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://slack.com/help/articles/204368833-Apply-for-the-Slack-for-Nonprofits-discount",
-        "elapsed_ms": 374,
+        "elapsed_ms": 122,
         "content_hash": "ad3a1871e14d626762a3fcb76d9b63bf546066955034e815fc9a1dc153afabae",
         "text_length": 10176,
         "link_count": 139,
@@ -680,10 +675,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://support.zeffy.com/what-is-zeffy-t8qzy",
-        "elapsed_ms": 392,
-        "content_hash": "9743dfce3ebddc5bf380ad3ac003bafac916fa463ebd4441017212df0a7a21ba",
-        "text_length": 8244,
-        "link_count": 127,
+        "elapsed_ms": 198,
+        "content_hash": "f1bbd8aa788d61eefa3ca71db93dcdea894e6a32353ce316eb69620bb475bf16",
+        "text_length": 8702,
+        "link_count": 133,
         "error": ""
       },
       "change_status": "unchanged",
@@ -715,9 +710,9 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.techsoup.org/",
-        "elapsed_ms": 1658,
-        "content_hash": "a8178850cbfcec664597e96a304050ede02d8e60c1f226ff1ec695de2f6c9995",
-        "text_length": 8750,
+        "elapsed_ms": 1666,
+        "content_hash": "d0c4519116b52490b083f8a5ae9da017634bd15d61cb059564ab5b5c822a0a33",
+        "text_length": 8708,
         "link_count": 96,
         "error": ""
       },
@@ -729,8 +724,131 @@
       "candidate_count": 16,
       "candidates": [
         {
+          "title": "AI Services",
+          "url": "https://page.techsoup.org/ai-services-for-nonprofits",
+          "matched_terms": [
+            "nonprofit",
+            "service"
+          ],
+          "score": 2
+        },
+        {
+          "title": "IT Help Desk Services",
+          "url": "https://page.techsoup.org/help-desk-for-nonprofits",
+          "matched_terms": [
+            "nonprofit",
+            "service"
+          ],
+          "score": 2
+        },
+        {
+          "title": "TechSoup Services Services for Nonprofits ​​Expert support for your nonprofit’s tech challenges​​​",
+          "url": "https://page.techsoup.org/nonprofit-technology-services",
+          "matched_terms": [
+            "nonprofit",
+            "service"
+          ],
+          "score": 2
+        },
+        {
+          "title": "Accounting & QuickBooks Services",
+          "url": "https://page.techsoup.org/services?category=accounting?category=accounting",
+          "matched_terms": [
+            "service"
+          ],
+          "score": 1
+        },
+        {
+          "title": "All Services Overview",
+          "url": "https://page.techsoup.org/services",
+          "matched_terms": [
+            "service"
+          ],
+          "score": 1
+        },
+        {
+          "title": "amazon-web-services",
+          "url": "https://www.techsoup.org/amazon-web-services",
+          "matched_terms": [
+            "service"
+          ],
+          "score": 1
+        },
+        {
+          "title": "Autodesk",
+          "url": "https://page.techsoup.org/autodesk-for-nonprofits",
+          "matched_terms": [
+            "nonprofit"
+          ],
+          "score": 1
+        },
+        {
+          "title": "Cybersecurity Services",
+          "url": "https://page.techsoup.org/services?category=cybersecurity?category=cybersecurity",
+          "matched_terms": [
+            "service"
+          ],
+          "score": 1
+        },
+        {
+          "title": "Digital Marketing & Social Media Services",
+          "url": "https://page.techsoup.org/services-web-marketing-ai",
+          "matched_terms": [
+            "service"
+          ],
+          "score": 1
+        },
+        {
           "title": "Financial Management Accounting & QuickBooks Services Expert financial Support for your mission​",
           "url": "https://page.techsoup.org/services?category=accounting",
+          "matched_terms": [
+            "service"
+          ],
+          "score": 1
+        },
+        {
+          "title": "Full Catalog",
+          "url": "https://www.techsoup.org/get-product-donations",
+          "matched_terms": [
+            "donation"
+          ],
+          "score": 1
+        },
+        {
+          "title": "Google Ad Grants Services",
+          "url": "https://page.techsoup.org/google-ad-grants-managed-services",
+          "matched_terms": [
+            "service"
+          ],
+          "score": 1
+        },
+        {
+          "title": "Google Services",
+          "url": "https://page.techsoup.org/services?category=google?category=google",
+          "matched_terms": [
+            "service"
+          ],
+          "score": 1
+        },
+        {
+          "title": "Grant Preparation Services",
+          "url": "https://page.techsoup.org/services?category=grants?category=grants",
+          "matched_terms": [
+            "service"
+          ],
+          "score": 1
+        },
+        {
+          "title": "HR Services",
+          "url": "https://page.techsoup.org/services?category=human-resources?category=human-resources",
+          "matched_terms": [
+            "service"
+          ],
+          "score": 1
+        },
+        {
+          "title": "Microsoft Services",
+          "url": "https://page.techsoup.org/services?category=microsoft-services",
           "matched_terms": [
             "service"
           ],
@@ -756,9 +874,9 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.google.com/nonprofits/about/program-overview/",
-        "elapsed_ms": 114,
-        "content_hash": "e0a799523f67d308ff0cb4897192fa6f10ba736a636727f9d9243d71833d11d0",
-        "text_length": 6573,
+        "elapsed_ms": 79,
+        "content_hash": "2257ab790b48885533e841904a3ffdcb4a40e0850ea487a5acb134069d207bb7",
+        "text_length": 6581,
         "link_count": 71,
         "error": ""
       },
@@ -788,8 +906,8 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits",
-        "elapsed_ms": 436,
-        "content_hash": "e0a3322b1353512a800035799059bede25beb77fe831dcc0d320f15f124715d1",
+        "elapsed_ms": 276,
+        "content_hash": "5719800fc1eedd65700442540408dd16c02cc36658db47be64f8caf326a6cc58",
         "text_length": 10970,
         "link_count": 166,
         "error": ""
@@ -846,7 +964,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.adobe.com/nonprofits/express.html",
-        "elapsed_ms": 156,
+        "elapsed_ms": 376,
         "content_hash": "eff16c8b0bd3868e41cabc533ab6bacdc3aad4d6689fdad0267331fdaa9d5749",
         "text_length": 8208,
         "link_count": 33,

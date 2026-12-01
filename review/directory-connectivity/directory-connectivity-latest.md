@@ -1,29 +1,29 @@
 # Directory Online Connection Review
 
-Generated: 2026-11-02T23:02:25.746533+00:00
+Generated: 2026-12-01T05:34:45.211536+00:00
 
 This review distinguishes a first-party website from a hosted directory, tourism page, social profile, email, phone, street address, or missing contact route. An HTTP response does not prove that an organization is active or that page content is current.
 
 ## Summary
 
-- Published directory entries reviewed: 1362
-- First-party website candidates: 195
-- Live first-party business links eligible for the public animation: 129
-- Live direct websites: 171
-- Direct website links needing a normal-browser check: 23
-- Live hosted profiles or directory pages: 1034
+- Published directory entries reviewed: 1371
+- First-party website candidates: 206
+- Live first-party business links eligible for the public animation: 138
+- Live direct websites: 180
+- Direct website links needing a normal-browser check: 26
+- Live hosted profiles or directory pages: 1011
 - Hosted links needing a normal-browser check: 2
 - Entries with contact details but no URL: 74
-- Entries with no online or direct contact path: 58
-- Unique URLs checked: 589
-- Confirmed broken URLs: 1
-- Script-access limits such as 403 or TLS errors: 12
+- Entries with no online or direct contact path: 78
+- Unique URLs checked: 537
+- Confirmed broken URLs: 0
+- Script-access limits such as 403 or TLS errors: 14
 
 The companion CSV contains all entries and their assigned connection group.
 
 ## Confirmed Broken Listing URLs
 
-- Sammie's Motel & RV Park (La Veta): https://www.sammiescampground.com/
+- None found by this scripted check.
 
 ## Listings Without Any URL
 
@@ -33,6 +33,26 @@ The companion CSV contains all entries and their assigned connection group.
 - Noisy Water Winery and Cellars - Regional, Colfax (no contact path)
 - Texas Reds Steakhouse - Regional, Colfax (no contact path)
 - The Candy Crate - Regional, Colfax (no contact path)
+- Angel Fire Chamber Artists, Galleries, and Studios Directory - Angel Fire, Colfax (no contact path)
+- Angel Fire Resort Hotel & Conference Center - Angel Fire, Colfax (no contact path)
+- Aspen Springs at Angel Fire - Angel Fire, Colfax (no contact path)
+- Bobcat Pass Wilderness Adventures - Angel Fire, Colfax (no contact path)
+- Brenda Johnson's Property Management - Angel Fire, Colfax (no contact path)
+- Casa de Artesanias - Angel Fire, Colfax (no contact path)
+- Dan's Flooring & Window Covering Inc. - Angel Fire, Colfax (no contact path)
+- J & A's Cafe @ the Roadrunner - Angel Fire, Colfax (no contact path)
+- KWK Events - Angel Fire, Colfax (no contact path)
+- Laguna Vista Lodge, Historic Restaurant & Saloon - Angel Fire, Colfax (no contact path)
+- Legends Grill - Angel Fire, Colfax (no contact path)
+- Longhorn Lodge - Angel Fire, Colfax (no contact path)
+- Mikuna Grill is temporarily at The Bakery & Cafe @Angel Fire - Angel Fire, Colfax (no contact path)
+- New Mexico River Adventures - Angel Fire, Colfax (no contact path)
+- Snowball Lodge, LLC - Angel Fire, Colfax (no contact path)
+- Taos Mountain Cabinets and Doors - Angel Fire, Colfax (no contact path)
+- The Lodge at Angel Fire Resort - Angel Fire, Colfax (no contact path)
+- The Trailhead - Angel Fire, Colfax (no contact path)
+- Village Ski Shop & Ski Rentals - Angel Fire, Colfax (no contact path)
+- Wende Woolley Photography - Angel Fire, Colfax (no contact path)
 - Old Mill Museum - Cimarron, Colfax (no contact path)
 - Angel Nest RV Retreat - Eagle Nest, Colfax (phone)
 - Angel's Attic - Eagle Nest, Colfax (phone, address)
