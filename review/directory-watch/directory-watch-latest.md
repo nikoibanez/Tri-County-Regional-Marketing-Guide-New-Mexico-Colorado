@@ -1,6 +1,6 @@
 # Weekly Directory Query Check
 
-Generated: 2026-11-24
+Generated: 2026-12-01
 
 Use this watcher to refresh public pending-update candidates. Do not merge candidates into the official directory until a human reviews the source page.
 
@@ -8,12 +8,12 @@ Use this watcher to refresh public pending-update candidates. Do not merge candi
 
 - Sources watched: 20
 - Pages checked: 36
-- Pages failed: 2
-- Listing-like candidates found: 420
-- Already represented in guide: 323
-- Possible new leads: 97
-- Priority new leads: 12
-- Low-confidence text leads: 85
+- Pages failed: 4
+- Listing-like candidates found: 407
+- Already represented in guide: 322
+- Possible new leads: 85
+- Priority new leads: 18
+- Low-confidence text leads: 67
 
 ## Watch Sources
 
@@ -108,8 +108,12 @@ Fetch issues:
 - Source type: Regional tourism and event source
 - Why watch: Regional Southern Colorado event and tourism source that can surface Las Animas County travel and event leads.
 - Pages checked: 2
-- Possible new leads: 13
+- Possible new leads: 0
 - Priority new leads: 0
+
+Fetch issues:
+- [https://southerncoloradotourism.com/events/](https://southerncoloradotourism.com/events/) - <urlopen error timed out>
+- [https://southerncoloradotourism.com/](https://southerncoloradotourism.com/) - <urlopen error timed out>
 
 ### Spanish Peaks Country Business Directory
 
@@ -135,7 +139,7 @@ Fetch issues:
 - Source type: Tourism event calendar and submission source
 - Why watch: Primary Huerfano event calendar and submit-event route for Walsenburg, La Veta, Cuchara, and surrounding communities.
 - Pages checked: 2
-- Possible new leads: 9
+- Possible new leads: 5
 - Priority new leads: 0
 
 ### Town of La Veta Business Directory
@@ -153,7 +157,7 @@ Fetch issues:
 - Source type: Chamber member directory
 - Why watch: Countywide chamber source for business collaboration, member exposure, events, and local business updates.
 - Pages checked: 1
-- Possible new leads: 3
+- Possible new leads: 2
 - Priority new leads: 0
 
 ### Red River Chamber Member Spotlights
@@ -162,8 +166,8 @@ Fetch issues:
 - Source type: Chamber business profiles
 - Why watch: Current chamber profiles link to individual Red River businesses; review each town before importing because some members serve nearby areas.
 - Pages checked: 1
-- Possible new leads: 0
-- Priority new leads: 0
+- Possible new leads: 6
+- Priority new leads: 6
 
 ### El Raton Media Works Local Businesses
 
@@ -205,6 +209,12 @@ Fetch issues:
 
 These have linked listing-page evidence. They are still not publication-ready additions until a human confirms the source page.
 
+- [Enchanted Wild Oak](https://redriverchamber.org/2026-member-spotlight-enchanted-wild-oak/) - Colfax; Red River Chamber Member Spotlights; evidence: linked_text; confidence: medium-high
+- [HH Creek’s Legacy – Red River, NM](https://redriverchamber.org/2026-member-spotlight-hh-creeks-legacy-red-river-nm/) - Colfax; Red River Chamber Member Spotlights; evidence: linked_text; confidence: medium-high
+- [Noisy Water Winery](https://redriverchamber.org/2026-member-spotlight-noisy-water-winery-red-river-tasting-room/) - Colfax; Red River Chamber Member Spotlights; evidence: linked_text; confidence: medium-high
+- [Red River Ski & Summer Area](https://redriverchamber.org/2026-member-spotlight-red-river-ski-and-summer-area/) - Colfax; Red River Chamber Member Spotlights; evidence: linked_text; confidence: medium-high
+- [Red River Valley Charter School](https://redriverchamber.org/2026-member-spotlight-red-river-valley-charter-school/) - Colfax; Red River Chamber Member Spotlights; evidence: linked_text; confidence: medium-high
+- [Wood 4 Wine](https://redriverchamber.org/2026-member-spotlight-red-river-valley-charter-school-copy/) - Colfax; Red River Chamber Member Spotlights; evidence: linked_text; confidence: medium-high
 - [Cuchara Mountain Trail Ride - Guided Horseback Rides](https://spanishpeakscountry.com/business-directory/listing/cuchara-mountain-trail-ride) - Huerfano; Spanish Peaks Country Business Directory; evidence: linked_text; confidence: medium-high
 - [111 Park - Espresso Bar & Cafe](https://www.elratonmediaworks.org/businesses/111-park) - Regional; El Raton Media Works Local Businesses; evidence: linked_text; confidence: medium-high
 - [Blue Sky Ranch](https://www.elratonmediaworks.org/businesses/blue-sky-ranch) - Regional; El Raton Media Works Local Businesses; evidence: linked_text; confidence: medium-high
@@ -241,7 +251,6 @@ These came from directory page text rather than individual listing links. Review
 - Suite D - Colfax; Visit Angel Fire Dining and Catering; source page: https://visitangelfirenm.com/dining/
 - Within the Angel Fire Resort, 2nd floor - Colfax; Visit Angel Fire Dining and Catering; source page: https://visitangelfirenm.com/dining/
 - 123’s - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
-- 2nd Annual Turkey Walk - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - 82ND GARDNER CHUCKWAGON DINNER - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - Annual Holiday Bell Ringing in La Veta - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - Become a Member - Huerfano; Huerfano County Chamber Directory; source page: https://www.chamber.huerfano.org/membership-directory
@@ -251,50 +260,33 @@ These came from directory page text rather than individual listing links. Review
 - Frequently Asked Questions - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
 - La Veta Flower Company - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
 - Marshal — Harold Willburn - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
-- Mason Davis Live at the Stokehouse! - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - Max Gomez - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - Member Directory | Connect Locally — huerfano county chamber of commerce - Huerfano; Huerfano County Chamber Directory; source page: https://www.chamber.huerfano.org/membership-directory
 - Mountain Oasis Designs - Huerfano; Wheelhouse Incubator Retailers; source page: https://www.wheelhouseincubator.org/our-retailers
 - Mountain Time Physical Therapy - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
 - MUSIC BY MIDI LIVE!!!! - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
-- November 28 - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - Off-Grid Hub’s Kampot Kitchen Pepper - Huerfano; Wheelhouse Incubator Retailers; source page: https://www.wheelhouseincubator.org/our-retailers
 - Office Hours - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
-- Parade of Lights - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - Shalawalla - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
-- Storage - Huerfano; Huerfano County Chamber Directory; source page: https://www.chamber.huerfano.org/membership-directory
 - The Rifters - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - (719) 846-9843 ext. 160 - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
-- 420 Festival at Central Park - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
 - An independent antiques stop on historic East Main Street. - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
-- April - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
 - Books & More - Las Animas; Visit Trinidad Business and Visitor Listings; source page: https://visittrinidadcolorado.com/shop/
-- Christmas Tree Lighting - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
 - City of Trinidad City Hall - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
 - Colorado - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
-- Details - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
 - Find city services, official notices and municipal contact information. - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
-- Hometown Holidays Parade of Lights - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
-- June - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
 - KCRT AM-FM Radio - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
-- Literary Festival – GET LIT! - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
 - Lou Ann Peters - Las Animas; Visit Trinidad Business and Visitor Listings; source page: https://visittrinidadcolorado.com/resources-for-locals/
 - Louden-Henritze Archaeological Museum - Las Animas; Canyons & Plains Las Animas County Attractions; source page: https://canyonsandplains.org/destination-item/las-animas-county/
 - Ludlow Massacre History Site - Las Animas; Canyons & Plains Las Animas County Attractions; source page: https://canyonsandplains.org/destination-item/las-animas-county/
-- March - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
-- November - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
 - Organizer - Las Animas; Visit Trinidad Events and Submit-Event Routes; source page: https://visittrinidadcolorado.com/resources-for-locals/submit-your-event/
 - Scenic Highway of Legends - Las Animas; Canyons & Plains Las Animas County Attractions; source page: https://canyonsandplains.org/destination-item/las-animas-county/
 - Show Filters - Las Animas; Visit Trinidad Business and Visitor Listings; source page: https://visittrinidadcolorado.com/dine/
 - Show Filters - Las Animas; Visit Trinidad Business and Visitor Listings; source page: https://visittrinidadcolorado.com/stay/
 - Show Filters - Las Animas; Visit Trinidad Business and Visitor Listings; source page: https://visittrinidadcolorado.com/shop/
 - Space To Create & Tourism Coordinator - Las Animas; Visit Trinidad Business and Visitor Listings; source page: https://visittrinidadcolorado.com/resources-for-locals/
-- St. Patrick's Day Parade - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
 - Stashes - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
-- Stonewall Fishing Tournament - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
 - Stop for local visitor information, maps and help planning a Trinidad visit. - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
-- Summer Arts Exhibits - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
-- The Annual Collector's Series Calendar - Las Animas; Southern Colorado Tourism Event and Travel Pages; source page: https://southerncoloradotourism.com/events/
 - Victor Gutierrez - Las Animas; Visit Trinidad Events and Submit-Event Routes; source page: https://visittrinidadcolorado.com/resources-for-locals/submit-your-event/
 - Visa gift card - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
 - Visit Trinidad Colorado Tourism and Events Office - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
@@ -302,7 +294,11 @@ These came from directory page text rather than individual listing links. Review
 - Visit Trinidad Colorado – - Las Animas; Visit Trinidad Business and Visitor Listings; source page: https://visittrinidadcolorado.com/stay/
 - Visit Trinidad Colorado – - Las Animas; Visit Trinidad Business and Visitor Listings; source page: https://visittrinidadcolorado.com/shop/
 - Visit Trinidad Colorado – - Las Animas; Visit Trinidad Business and Visitor Listings; source page: https://visittrinidadcolorado.com/resources-for-locals/
-- Additional low-confidence candidates omitted from Markdown: 5. See JSON.
+- Visit Trinidad Colorado – - Las Animas; Visit Trinidad Events and Submit-Event Routes; source page: https://visittrinidadcolorado.com/upcoming-events/
+- Visit Trinidad Colorado – - Las Animas; Visit Trinidad Events and Submit-Event Routes; source page: https://visittrinidadcolorado.com/resources-for-locals/submit-your-event/
+- Visit Trinidad Colorado – - Las Animas; Visit Trinidad Meetings, Weddings, and Venue Routes; source page: https://visittrinidadcolorado.com/meetings-conventions/
+- Visit Trinidad Colorado – - Las Animas; Visit Trinidad Meetings, Weddings, and Venue Routes; source page: https://visittrinidadcolorado.com/weddings/
+- World Journal - Trinidad Branch - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
 
 ## Already Represented Sample
 

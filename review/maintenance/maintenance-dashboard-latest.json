@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T02:06:30+00:00",
+  "generated_at": "2026-12-01T05:38:18+00:00",
   "review_policy": "Automation detects and drafts. A person approves public claims, directory changes, contact details, funding terms, deadlines, rates, and civic guidance.",
   "inventory": {
     "canonical_resource_rows": 1507,
@@ -22,15 +22,15 @@
     "source_urls_checked": 177,
     "source_urls_confirmed_broken": 0,
     "source_urls_browser_check": 2,
-    "source_urls_script_limited": 26,
+    "source_urls_script_limited": 25,
     "source_field_checks": 1,
     "watch_pages_checked": 36,
-    "watch_pages_failed": 2,
-    "priority_new_leads": 12,
+    "watch_pages_failed": 4,
+    "priority_new_leads": 18,
     "keyword_urls_checked": 120,
-    "keyword_entries_changed": 0,
-    "outreach_listed_routes": 295,
-    "outreach_ask_routes": 689,
+    "keyword_entries_changed": 1,
+    "outreach_listed_routes": 308,
+    "outreach_ask_routes": 709,
     "outreach_without_routes": 622,
     "shortcut_outreach_listed_routes": 29,
     "shortcut_outreach_ask_routes": 57,
@@ -40,19 +40,19 @@
     "funding_watch_new_baselines": 0,
     "funding_watch_confirmed_broken": 0,
     "funding_watch_check_failures": 8,
-    "resource_discovery_candidates": 225,
-    "resource_discovery_changed": 32,
+    "resource_discovery_candidates": 254,
+    "resource_discovery_changed": 28,
     "resource_discovery_broken": 0,
-    "resource_discovery_failures": 9,
+    "resource_discovery_failures": 7,
     "free_tool_pages_checked": 21,
-    "free_tool_pages_changed": 2,
-    "free_tool_candidate_links": 0,
+    "free_tool_pages_changed": 1,
+    "free_tool_candidate_links": 16,
     "free_tool_checks_failed": 6
   },
   "action_queue": [
     {
       "priority": "high",
-      "count": 12,
+      "count": 18,
       "label": "priority directory candidates",
       "next_action": "Confirm each linked listing page before adding it to canonical data."
     },
@@ -64,7 +64,7 @@
     },
     {
       "priority": "medium",
-      "count": 225,
+      "count": 254,
       "label": "resource candidate links waiting for review",
       "next_action": "Review the highest-scoring links, confirm current public details and terms of use, then add only useful entities or programs to canonical data."
     },
@@ -76,7 +76,13 @@
     },
     {
       "priority": "medium",
-      "count": 2,
+      "count": 1,
+      "label": "listing keyword sets proposed for review",
+      "next_action": "Review additions and removals in the latest keyword-sweep report before merging the keyword index."
+    },
+    {
+      "priority": "medium",
+      "count": 1,
       "label": "free-tool or nonprofit-offer pages waiting for wording review",
       "next_action": "Confirm current free-plan limits, nonprofit eligibility, geographic availability, and provider terms before changing the public tool inventory."
     },
@@ -88,21 +94,27 @@
     },
     {
       "priority": "low",
-      "count": 39,
+      "count": 38,
       "label": "keyword source pages needing attention",
       "next_action": "Open failed pages normally before removing retained source-derived keywords."
     },
     {
       "priority": "low",
-      "count": 9,
-      "label": "resource-discovery hubs needing a normal-browser check",
-      "next_action": "Open these pages normally; do not remove a source because of bot blocking or a temporary request failure."
+      "count": 16,
+      "label": "free-tool candidate links waiting for review",
+      "next_action": "Open each official candidate and add it only when it fills a real guide task without duplicating an existing tool."
     },
     {
       "priority": "low",
       "count": 8,
       "label": "national funding pages needing a normal-browser check",
       "next_action": "Open these pages normally; do not treat bot blocking or a temporary network error as a closed program."
+    },
+    {
+      "priority": "low",
+      "count": 7,
+      "label": "resource-discovery hubs needing a normal-browser check",
+      "next_action": "Open these pages normally; do not remove a source because of bot blocking or a temporary request failure."
     },
     {
       "priority": "low",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24",
+  "generated_at": "2026-12-01",
   "index_path": "/home/runner/work/Tri-County-Regional-Marketing-Guide-New-Mexico-Colorado/Tri-County-Regional-Marketing-Guide-New-Mexico-Colorado/data/listing-keyword-index.json",
   "network_enabled": true,
   "summary": {
@@ -8,20 +8,33 @@
     "distinct_source_urls": 426,
     "urls_selected": 120,
     "urls_checked": 120,
-    "urls_failed": 39,
-    "entries_changed": 0,
-    "source_keyword_changes": 0,
-    "entries_with_blocked_inferences": 20,
-    "blocked_inference_count": 22,
+    "urls_failed": 38,
+    "entries_changed": 1,
+    "source_keyword_changes": 4,
+    "entries_with_blocked_inferences": 21,
+    "blocked_inference_count": 23,
     "status_counts": {
-      "checked": 320,
-      "checked_no_name_match": 943,
-      "fetch_error": 43,
+      "checked": 321,
+      "checked_no_name_match": 950,
+      "fetch_error": 38,
       "no_source": 173,
-      "source_unavailable": 28
+      "source_unavailable": 25
     }
   },
-  "changes": [],
+  "changes": [
+    {
+      "id": "main-street-live-las-animas-performance-venue",
+      "name": "Main Street LIVE",
+      "county": "Las Animas",
+      "town": "Trinidad",
+      "added": [
+        "workshop"
+      ],
+      "removed": [],
+      "status": "checked",
+      "source_url": "https://www.mainstreetlive.org/"
+    }
+  ],
   "blocked_inferences": [
     {
       "id": "travel-guide-angel-fire-ebikes-angel-fire-colfax",
@@ -82,6 +95,16 @@
         "outdoor recreation"
       ],
       "source_url": "https://visitangelfirenm.com/listing/pub-and-grub/"
+    },
+    {
+      "id": "travel-guide-pub-n-grub-angel-fire-colfax",
+      "name": "Pub n’grub",
+      "county": "Colfax",
+      "town": "Angel Fire",
+      "blocked": [
+        "chamber of commerce"
+      ],
+      "source_url": "https://angelfirechamber.org/business/pub-ngrub/"
     },
     {
       "id": "travel-guide-trailhead-ski-shop-angel-fire-colfax",
@@ -253,6 +276,12 @@
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
     },
     {
+      "url": "https://angelfirechamber.org/business/angel-fire-resort-2/",
+      "status": "fetch_error",
+      "status_code": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://angelfirechamber.org/business/angel-fire-rv-resort/",
       "status": "fetch_error",
       "status_code": 404,
@@ -272,6 +301,24 @@
     },
     {
       "url": "https://angelfirechamber.org/business/category/gift-shops/",
+      "status": "fetch_error",
+      "status_code": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/hotels-motels-lodges/",
+      "status": "fetch_error",
+      "status_code": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/laguna-vista/",
+      "status": "fetch_error",
+      "status_code": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/longhorn-lodge/",
       "status": "fetch_error",
       "status_code": 404,
       "error": "HTTP Error 404: Not Found"
@@ -329,18 +376,6 @@
       "status": "fetch_error",
       "status_code": 403,
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://craftycanarybrewery.com/",
-      "status": "fetch_error",
-      "status_code": null,
-      "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
-    },
-    {
-      "url": "https://dougandlori.art/",
-      "status": "fetch_error",
-      "status_code": null,
-      "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
     },
     {
       "url": "https://franciscofort.org",
@@ -422,24 +457,6 @@
     },
     {
       "url": "https://www.mcdonalds.com/us/en-us/location/nm/raton/542-clayton-rd/6011.html?cid=RF:YXT:GMB::Clicks",
-      "status": "fetch_error",
-      "status_code": 403,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.newmexico.org/frontier-trails-and-tracks/",
-      "status": "fetch_error",
-      "status_code": 403,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.newmexico.org/places-to-visit/regions/northeast/northeast-region-birding-map/",
-      "status": "fetch_error",
-      "status_code": 403,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
       "status": "fetch_error",
       "status_code": 403,
       "error": "HTTP Error 403: Forbidden"

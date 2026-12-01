@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-24T02:03:45+00:00",
+  "updated_at": "2026-12-01T05:36:09+00:00",
   "sources": {
     "grants-gov-search": {
       "name": "Grants.gov",
       "url": "https://www.grants.gov/search-grants",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "tls_error",
       "status_code": null,
       "content_hash": "38914b2b42777149c8cb6a3532e06d61a0ef0edb5cf23f05c2f581fbe68a4bc1",
@@ -18,24 +18,25 @@
     "nea-grants": {
       "name": "National Endowment for the Arts Grants",
       "url": "https://www.arts.gov/grants",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "facf55b576b58076bcb61661cccdfdf0dd0c2b3a640dfcfe01c288df05baeebe",
-      "text_length": 7041,
+      "content_hash": "42cbdfda60e5be99e275ff3ddf315893b7df0053f1ff92016e00bae8615474e3",
+      "text_length": 7555,
       "signal_snippets": [
         "Deadlines have passed.",
         "Applications are accepted at the February or July deadlines.",
         "Deadline: September 29, 2026.",
         "*Deadline has passed.",
-        "Deadline: January 14, 2027 Program Solicitation 2028 U.S.-Greece and U.S.-U.K.",
-        "Deadline: December 14, 2026 Manage Your Award Manage Your Award Manage Your Award is for recipients of offers and awards from the National Endowment for the Arts."
+        "Deadline: January 14, 2027 2028 U.S.-Greece and U.S.-U.K.",
+        "Deadline: December 14, 2026 2028 National Endowment for the Arts Jazz Masters Tribute Concert and Related Events This Program Solicitation seeks an organization ( the Cooperator) to support the National Endowment for the Arts (Arts Endowment) with the 2028 National Endowment for the Arts Jazz Masters Tribute Concert and related events.",
+        "Deadline: January 14, 2027 Manage Your Award Manage Your Award Manage Your Award is for recipients of offers and awards from the National Endowment for the Arts."
       ]
     },
     "imls-funding": {
       "name": "Institute of Museum and Library Services Funding Opportunities",
       "url": "https://www.imls.gov/find-funding/how-to-apply/funding-opportunities",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "a44583d2895b13c8dd9c00a484e80dc177ff2bdb922fd7c32325db97f2c24fdf",
@@ -48,7 +49,7 @@
     "usda-rural-development": {
       "name": "USDA Rural Development Programs and Services",
       "url": "https://www.rd.usda.gov/programs-services",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "last_error": "HTTP Error 403: Forbidden"
@@ -56,7 +57,7 @@
     "eda-funding": {
       "name": "U.S. Economic Development Administration Funding Opportunities",
       "url": "https://www.eda.gov/funding/funding-opportunities",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "last_error": "HTTP Error 403: Forbidden"
@@ -64,17 +65,18 @@
     "candid-funding-search": {
       "name": "Candid Funding Search and Learning",
       "url": "https://learning.candid.org/free-access-to-foundation-directory",
-      "last_checked": "2026-11-24T02:03:45+00:00",
-      "last_status": "ok",
-      "status_code": 200,
+      "last_checked": "2026-12-01T05:36:09+00:00",
+      "last_status": "access_blocked",
+      "status_code": 403,
       "content_hash": "70a9931c16dea0bc84bc7d8133ba0ed5dbd86418d887d563ce3d06784a7da18f",
       "text_length": 1269,
-      "signal_snippets": []
+      "signal_snippets": [],
+      "last_error": "HTTP Error 403: Forbidden"
     },
     "ifundwomen-grants": {
       "name": "IFundWomen Grants",
       "url": "https://www.ifundwomen.com/grants/apply-for-grants",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "last_error": "HTTP Error 403: Forbidden"
@@ -82,7 +84,7 @@
     "nglcc-grants": {
       "name": "NGLCC Scholarships and Grants",
       "url": "https://nglcc.org/programs-initiatives/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "138712c78374426a44433fcd25d12b2cea9fd1833fef5c3cd789edef79d2301d",
@@ -94,10 +96,10 @@
     "first-peoples-fund": {
       "name": "First Peoples Fund Fellowships",
       "url": "https://www.firstpeoplesfund.org/programs/fellowships",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "84eda065225358fbfa864673ef3405c15016b03fc20acd4712746b7b92472fb3",
+      "content_hash": "8d38ad75249076fc0c794eb3794657074f7f14fbc80cc029e431d10180ea73be",
       "text_length": 41906,
       "signal_snippets": [
         "The Native Performing Arts Fellowship program is the appropriate opportunity for artists who regularly perform live as part of their arts business or creative practice (this includes theater, music, dance, and more.) ABL fellowship application KEY INFORMATION Grant amount: $10,000 Award Year: 2027 Applications period: June 3 at 8am MT - July 15, 2026 at 5:59pm MT APPLY TODAY FULL GUIDELINES Application Overview TRIBA",
@@ -115,17 +117,19 @@
     "nalac-fund-for-the-arts": {
       "name": "NALAC Fund for the Arts",
       "url": "https://www.nalac.org/grants/nalac-fund-for-the-arts/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
-      "status_code": 202,
-      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "text_length": 0,
-      "signal_snippets": []
+      "status_code": 200,
+      "content_hash": "f946343507fbec3ba36d4b89d95134ab81dc7c18782a137593845bcd56cc6c50",
+      "text_length": 6098,
+      "signal_snippets": [
+        "Advertising Used to measure ad performance and show you relevant ads, including on other sites."
+      ]
     },
     "colorado-oedit-programs": {
       "name": "Colorado OEDIT Programs and Funding",
       "url": "https://oedit.colorado.gov/programs-and-funding",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "last_error": "HTTP Error 403: Forbidden"
@@ -133,7 +137,7 @@
     "colorado-creates": {
       "name": "Colorado Creates Grant",
       "url": "https://oedit.colorado.gov/colorado-creates-grant",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "last_error": "HTTP Error 403: Forbidden"
@@ -141,7 +145,7 @@
     "nm-edd-grants": {
       "name": "New Mexico Economic Development Department Grants",
       "url": "https://edd.newmexico.gov/grants/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "f524b703f8523f6785f083f2677fd219dd70fdb36807c10d15f31cc14a3ca4da",
@@ -153,7 +157,7 @@
     "nm-edd-leads": {
       "name": "New Mexico LEADS Community Economic Development Grants",
       "url": "https://edd.newmexico.gov/grants/leads/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "6d8564a165aef0540a274150f8a4f691af39a22e66e90994a2c7017acfcca7c3",
@@ -167,7 +171,7 @@
     "nm-edd-creative-industries": {
       "name": "New Mexico Creative Industries Grant Opportunities",
       "url": "https://edd.newmexico.gov/grants/cid-grants/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "446e870053536fe2e202bc2f1eead20105608c9264fc4dfde2692d185a10e0f3",
@@ -190,11 +194,11 @@
     "new-mexico-arts-grants": {
       "name": "New Mexico Arts Grants and Programs",
       "url": "https://nmarts.org/grants/grants-information/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "aa7e40678061b9519b5cdf2cc125d0a85c27e1411f6e112e44e4b3510b0578b0",
-      "text_length": 1782,
+      "content_hash": "503b414c4cc6658b8d4ed278e43287774bbb46d8fae9aed7afa5caa19db5b2e4",
+      "text_length": 1783,
       "signal_snippets": [
         "Thi Please join the City of Santa Fe's Arts & Culture REGISTRATION DEADLINE: Friday, December 4, 2026 20 Follow Follow Follow Follow Follow Follow Follow Follow Latest News Stay informed with the latest updates from across New Mexico\u2019s cultural and historic communities."
       ]
@@ -202,11 +206,11 @@
     "new-mexico-arts-artist-opportunities": {
       "name": "New Mexico Arts Artist Opportunities",
       "url": "https://nmarts.org/public-art/are-you-an-artist/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "aa7e40678061b9519b5cdf2cc125d0a85c27e1411f6e112e44e4b3510b0578b0",
-      "text_length": 1782,
+      "content_hash": "503b414c4cc6658b8d4ed278e43287774bbb46d8fae9aed7afa5caa19db5b2e4",
+      "text_length": 1783,
       "signal_snippets": [
         "Thi Please join the City of Santa Fe's Arts & Culture REGISTRATION DEADLINE: Friday, December 4, 2026 20 Follow Follow Follow Follow Follow Follow Follow Follow Latest News Stay informed with the latest updates from across New Mexico\u2019s cultural and historic communities."
       ]
@@ -214,7 +218,7 @@
     "el-pomar-grants": {
       "name": "El Pomar Foundation Grant Making",
       "url": "https://www.elpomar.org/grant-making/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "c88686c27243cabc845e9c7d1df21d5232f3f252fe68bdaed6dc050038f82081",
@@ -232,21 +236,28 @@
     "southern-colorado-community-foundation": {
       "name": "Southern Colorado Community Foundation Grants",
       "url": "https://sccfcolorado.org/for-grantseekers/apply/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
-      "status_code": 202,
-      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "text_length": 0,
-      "signal_snippets": []
+      "status_code": 200,
+      "content_hash": "86d240d19bad246ec082f78e5e70dc460bfa8da5b70012cb10ff5b6272e37ac4",
+      "text_length": 3993,
+      "signal_snippets": [
+        "Grant Application \u2013 Southern Colorado Community Foundation Menu Home About Our Role Board Financials Contact For Grantseekers Eligibility & Guidelines Available Grants Apply Grant Reporting Awarded Grants Scholarships Madeline Mellers Golf Scholarship For Donors Circle of 100 Donations Donor Advised Funds Planned & Legacy Giving Nonprofit Directory CLOSE MENU Grant Application Note: All fields are required.",
+        "Grant Deadlines: March 1 and September 1 REMINDER: We only provide funds to organizations that support Alamosa, Baca, Bent, Chaffee, Conejos, Costilla, Crowley, Custer, Fremont, Huerfano, Kiowa, Las Animas, Mineral, Otero, Prowers, Pueblo, Rio Grande, and Saguache counties.",
+        "Are You a 501(c)(3) Organization?",
+        "* Yes, I am a 501(c)(3) organization No, I am not a 501(c)(3) organization Amount Requested * When Are Funds Needed?",
+        "Save and Continue Later Take Action Apply for Grant Submit Grant Report Legacy Giving Get to Know Us Our Work Meet the Board See our Financials Connect Contact Donor Advised Funds Nonprofit Directory Privacy Policy Southern Colorado Community Foundation is a 501(c)(3) nonprofit organization \u00a9 2026",
+        "Southern Colorado Community Foundation a US 501(c)(3) public charity, EIN 84-1449305."
+      ]
     },
     "taos-community-foundation-funding": {
       "name": "Taos Community Foundation Funding Opportunities",
       "url": "https://www.taoscf.org/grants/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "b7fcb9af43b2ccccd0b68f3cdd65cbfd29e7b17f12c9b2b69756d2ba72126a10",
-      "text_length": 5616,
+      "content_hash": "ec126fad9fa2f0e306bcc7ba70353a91fb15dee8f75fd58b15a17443a12556bb",
+      "text_length": 5666,
       "signal_snippets": [
         "Hold tax-exempt status under Section 501(c)(3) of the Internal Revenue Code, are a public or governmental agency, a federally recognized tribe in the State of New Mexico, or have a fiscal sponsor."
       ]
@@ -254,7 +265,7 @@
     "trinidad-state-scholarships": {
       "name": "Trinidad State College Scholarships and Grants",
       "url": "https://trinidadstate.edu/scholarships/index.html",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "9f118d28c2f7fe7328b082f67caa109b9c51f19aacc81175bea975828e163c92",
@@ -272,7 +283,7 @@
     "goree-scholarship": {
       "name": "Mary John Goree Las Animas County Scholarship",
       "url": "https://goreescholarship.org/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "32b89db0989ac8861ab0d676e3f0f5aae138a975a7c65aeea7a3feb56db5171e",
@@ -284,7 +295,7 @@
     "cuchara-chapel-scholarship": {
       "name": "Cuchara Chapel Scholarship",
       "url": "https://www.cucharachapel.org/scholarship/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "tls_error",
       "status_code": null,
       "last_error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)"
@@ -292,7 +303,7 @@
     "first-southwest-workshop-grants": {
       "name": "First Southwest Community Fund Grants",
       "url": "https://www.fswcf.org/grants",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "0e487d61134e3e55badec6effd55c347f682603a5ac46aa6be053b281d84db17",
@@ -302,7 +313,7 @@
     "rawlings-foundation-grants": {
       "name": "Robert Hoag Rawlings Foundation Grants",
       "url": "https://rawlingsfoundation.com/grants/requests/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "7477c88e3204af6e60bdc757576c1b8c4f5f5f269bca127f1a18d18e66dc3520",
@@ -317,7 +328,7 @@
     "duncan-charitable-trust": {
       "name": "John G. Duncan Charitable Trust",
       "url": "https://www.wellsfargo.com/private-foundations/duncan-charitable-trust/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "ed4fb4e9a75dfb3fff8709fee75d3ff5e9d23af98d2a483b8d10b3c640c06c35",
@@ -331,7 +342,7 @@
     "brindle-foundation-grants": {
       "name": "Brindle Foundation Grants",
       "url": "https://www.brindlefoundation.org/grants",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "87fcff1e9d3acaf684c38cab4ffad92e6cf18ab8e547701865191340bdf70e84",
@@ -346,9 +357,9 @@
     "nmcf-northeastern-health-fund": {
       "name": "New Mexico Community Foundation Northeastern Health Fund",
       "url": "https://nmcf.org/northeastern-health-fund/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
-      "last_status": "network_error",
-      "status_code": null,
+      "last_checked": "2026-12-01T05:36:09+00:00",
+      "last_status": "ok",
+      "status_code": 200,
       "content_hash": "457a5e5de6dd9ca05917260348ef19d7a03d3bcef2c6bf6aebaf7936fb6e605b",
       "text_length": 5586,
       "signal_snippets": [
@@ -356,13 +367,12 @@
         "GRANT AMOUNT: Up to $5,000 TIMELINE Application Opens: November 2, 2026 Application deadline: 5 pm, November 30, 2026 Grants Announced: mid-December Grants Period: January 1, 2027 to December 31, 2027 To apply for a grant, click on the button below.",
         "Contact 8 Calle Medico Santa Fe, NM 87505 505.820.6860 info@newmexicofoundation.org Facebook-f Linkedin-in Instagram Resources Grants and Scholarships Give Fiscal Sponsorships About Us Advisors Login Learn more \u00a9 Copyright 2026.",
         "NMCF Sub-Menu Grants and Scholarships Grants and Scholarships Apply For A Grant Thriving New Mexico Native American Prep Scholars Northeastern Health Fund Vecino Fund Apply For A Scholarship 505 Southwestern\u00ae NM True Aldo Leopold Charter School Anchorum Master\u2019s in Nursing First American Bank Give Give Open a Fund Thriving New Mexico Annual Fund Support an Existing Fund Fiscal Sponsorship Fiscal Sponsorship Sponsored"
-      ],
-      "last_error": "timed out"
+      ]
     },
     "health-solutions-sponsorships": {
       "name": "Health Solutions Community Sponsorship Requests",
       "url": "https://www.health.solutions/requests/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "1d8de0a1b90dff826026fe92ef9b06a1ec286ad0eea7fabc06d4e8690538f8cb",
@@ -372,7 +382,7 @@
     "spanish-peaks-health-foundation": {
       "name": "Spanish Peaks HealthCare Foundation",
       "url": "https://www.sprhc.org/spanish-peaks-healthcare-foundation",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "d708e7161f86734f2cd8244b0c30ac0e463243eb25431f3d402f3da401260fbd",
@@ -385,7 +395,7 @@
     "new-mexico-humanities-grants": {
       "name": "New Mexico Humanities Council Grants",
       "url": "https://newmexicohumanities.org/grants/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "3a587015c8280e22ebfef80b7a4e4de7009a764a634fd98c931d07fcbdfe170b",
@@ -397,7 +407,7 @@
     "boettcher-rural-catalyst-grants": {
       "name": "Boettcher Foundation Rural Catalyst Grants",
       "url": "https://boettcherfoundation.org/grantmaking/rural-catalyst-grants/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "7272f434e100861ac8e911ef475aa7403a747869da06dd12768123f8cd074fb2",
@@ -409,7 +419,7 @@
     "gates-family-capital-grants": {
       "name": "Gates Family Foundation Capital Grants",
       "url": "https://gatesfamilyfoundation.org/types-of-support/capital-grants/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "697b5254efd889f0fb3e0caa55bae612426c7317b5e6b448049127d174bf93db",
@@ -431,7 +441,7 @@
     "daniels-fund-grants": {
       "name": "Daniels Fund Grants Program",
       "url": "https://danielsfund.org/our-work/grants/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "820070c790acbca68a9fe4c84ba863ad1fa6e03157ede45d6d06377b87f06caa",
@@ -464,7 +474,7 @@
     "con-alma-annual-grants": {
       "name": "Con Alma Health Foundation Annual Grants",
       "url": "https://www.conalma.org/grant-making",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "3e874b8f31188c8f7372dd2c1ad14469546aeebad889be28d7a797f416cf2f6a",
@@ -476,7 +486,7 @@
     "mccune-charitable-foundation-grants": {
       "name": "McCune Charitable Foundation Grants",
       "url": "https://nmmccune.org/grant-eligibility/",
-      "last_checked": "2026-11-24T02:03:45+00:00",
+      "last_checked": "2026-12-01T05:36:09+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "aabee6599f793ca3d8d276d58fbaa3c40905cfd10136dc3a8abed814d62b3d76",

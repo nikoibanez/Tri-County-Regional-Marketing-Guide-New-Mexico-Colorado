@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-24",
+  "generated_at": "2026-12-01",
   "description": "Controlled search keywords derived from canonical listing fields and current public-page title, metadata, and heading signals.",
   "entries": {
     "the-candy-crate-colfax-retail-sweets": {
@@ -127,7 +127,7 @@
       "final_url": "https://redriverbrewing.com",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "",
       "content_hash": "9459003c40e7926cde0ef256a1cc5063af9a75b7e6263ba7012e86a4adfa3c6c",
       "error": ""
@@ -142,7 +142,7 @@
       "final_url": "https://redriverbrewing.com",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "",
       "content_hash": "9459003c40e7926cde0ef256a1cc5063af9a75b7e6263ba7012e86a4adfa3c6c",
       "error": ""
@@ -465,12 +465,12 @@
       ],
       "source_url": "https://angelfirechamber.org/business/hotels-motels-lodges/",
       "final_url": "https://angelfirechamber.org/business/hotels-motels-lodges/",
-      "status": "source_unavailable",
-      "status_code": 200,
-      "last_checked": "2026-11-04",
+      "status": "fetch_error",
+      "status_code": 404,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "df2c0229e5bb4107ef301d2b6a972bd15b33f9e53c9b7dc663a069a8f754df1d",
-      "error": "Publisher page shows a maintenance or dissolution notice, not a listing."
+      "content_hash": "",
+      "error": "HTTP Error 404: Not Found"
     },
     "travel-guide-angel-fire-resort-hotel-and-conference-center-angel-fire-colfax": {
       "resource_name": "Angel Fire Resort Hotel & Conference Center",
@@ -484,12 +484,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://angelfirechamber.org/business/angel-fire-resort-2/",
       "final_url": "https://angelfirechamber.org/business/angel-fire-resort-2/",
-      "status": "checked_no_name_match",
-      "status_code": 200,
-      "last_checked": "2026-11-04",
+      "status": "fetch_error",
+      "status_code": 404,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "123f0964fd97b4380ef2e16963a00f0f5a7b7dedd7bf4e9f3c586b021f151fe3",
-      "error": ""
+      "content_hash": "",
+      "error": "HTTP Error 404: Not Found"
     },
     "angel-fire-resort-nordic-golf-center-colfax-recreation-tourism": {
       "resource_name": "Angel Fire Resort Nordic & Golf Center",
@@ -551,7 +551,7 @@
       "final_url": "https://angelfirechamber.org/business/angel-fire-rv-resort/",
       "status": "fetch_error",
       "status_code": 404,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 404: Not Found"
@@ -804,7 +804,7 @@
       "final_url": "https://thebakeryatangelfire.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "4e7be3390051f9d3f8340f3bac60dbb1bedaed5b051389e526dedf3e734b8602",
       "error": ""
@@ -874,7 +874,7 @@
       "final_url": "https://bigriverrafts.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "5994284f2bae97c2b095308879444f68225cf815a79654ad11c039bf8dd4f705",
       "error": ""
@@ -965,7 +965,7 @@
       "final_url": "https://angelfirechamber.org/business/bobcat-pass-wilderness-adventures/",
       "status": "fetch_error",
       "status_code": 404,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 404: Not Found"
@@ -1056,7 +1056,7 @@
       "final_url": "https://angelfirechamber.org/business/category/gift-shops/",
       "status": "fetch_error",
       "status_code": 404,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 404: Not Found"
@@ -1431,7 +1431,7 @@
       "final_url": "http://angelfirestudiotour.org/home/enchanted-circle-pottery-kevin-joanne-dekeuster-4/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "d1615ff2b85810e22d3273f4982a763e5a8b0e2f1ed5cb00966b2a3a0d3a815f",
       "error": ""
@@ -1493,9 +1493,9 @@
       "final_url": "https://farflung.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "80c06dbf3d3d731c99010b84c3e9451ebaf27050b1950fa970d952d7885c28d0",
+      "content_hash": "ae9870957781f7411c588831e113e0e9a65908d2f1a0ae83453dbc89ecff7180",
       "error": ""
     },
     "travel-guide-four-seasons-of-angel-fire-angel-fire-colfax": {
@@ -1573,7 +1573,7 @@
       "final_url": "https://www.goldeneaglerv.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "ca2a02635a07a95e87fc165aeb3ecbdfbc90a72df285a829b333eb2eb870b25b",
       "error": ""
@@ -1681,7 +1681,7 @@
       "final_url": "https://angelfirechamber.org/business/category/dining/",
       "status": "fetch_error",
       "status_code": 404,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 404: Not Found"
@@ -1824,12 +1824,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://angelfirechamber.org/business/laguna-vista/",
       "final_url": "https://angelfirechamber.org/business/laguna-vista/",
-      "status": "source_unavailable",
-      "status_code": 200,
-      "last_checked": "2026-11-04",
+      "status": "fetch_error",
+      "status_code": 404,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
-      "error": "Publisher page shows a maintenance or dissolution notice, not a listing."
+      "error": "HTTP Error 404: Not Found"
     },
     "travel-guide-las-petacas-campground-angel-fire-colfax": {
       "resource_name": "Las Petacas Campground",
@@ -2021,7 +2021,7 @@
       "final_url": "https://www.startupspace.app/resource?page=62",
       "status": "fetch_error",
       "status_code": 403,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 403: Forbidden"
@@ -2077,12 +2077,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://angelfirechamber.org/business/longhorn-lodge/",
       "final_url": "https://angelfirechamber.org/business/longhorn-lodge/",
-      "status": "source_unavailable",
-      "status_code": 200,
-      "last_checked": "2026-11-04",
+      "status": "fetch_error",
+      "status_code": 404,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "",
-      "error": "Publisher page shows a maintenance or dissolution notice, not a listing."
+      "error": "HTTP Error 404: Not Found"
     },
     "travel-guide-los-rios-river-runners-angel-fire-colfax": {
       "resource_name": "Los Rios River Runners",
@@ -2273,7 +2273,7 @@
       "final_url": "https://monteverderv.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "160706a1604a17a6b71a4d514ace26e69867fbb35114f7c287f42dac887260a2",
       "error": ""
@@ -2418,7 +2418,7 @@
       "final_url": "https://angelfirechamber.org/business/mountain-sports-of-angel-fire/",
       "status": "fetch_error",
       "status_code": 404,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "",
       "error": "HTTP Error 404: Not Found"
@@ -2481,7 +2481,7 @@
       "final_url": "https://angelfirechamber.org/business/music-from-angel-fire/",
       "status": "fetch_error",
       "status_code": 404,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "",
       "error": "HTTP Error 404: Not Found"
@@ -2851,14 +2851,16 @@
         "restaurant"
       ],
       "source_keywords": [],
-      "blocked_source_keywords": [],
+      "blocked_source_keywords": [
+        "chamber of commerce"
+      ],
       "source_url": "https://angelfirechamber.org/business/pub-ngrub/",
-      "final_url": "https://angelfirechamber.org/business/pub-ngrub/",
-      "status": "checked_no_name_match",
+      "final_url": "https://angelfirechamber.org/pub-ngrub/",
+      "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "123f0964fd97b4380ef2e16963a00f0f5a7b7dedd7bf4e9f3c586b021f151fe3",
+      "content_hash": "30d0b5abc1931149e4dba3e7910fe01162c5d791e0d6eb7c34190a2ebb07696e",
       "error": ""
     },
     "travel-guide-purple-sage-studio-angel-fire-colfax": {
@@ -2986,7 +2988,7 @@
       "final_url": "https://angelfirechamber.org/business/road-runner-tours-ltd/",
       "status": "fetch_error",
       "status_code": 404,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "",
       "error": "HTTP Error 404: Not Found"
@@ -4019,7 +4021,7 @@
       "final_url": "https://casadelgavilan.com",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f17052c696395ca760466722541fcc11a119f898db36a4d5a2d9608329d0f8c9",
       "error": ""
@@ -4244,17 +4246,15 @@
         "hotel",
         "lodging"
       ],
-      "source_keywords": [
-        "hotel"
-      ],
+      "source_keywords": [],
       "blocked_source_keywords": [],
       "source_url": "https://exstjames.com",
-      "final_url": "https://www.exstjames.com/",
-      "status": "checked",
+      "final_url": "https://onlinekaszinooldalak.com/blog/exstjames",
+      "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "18c0ed4e833befdd536d626e2e603c1237432c6f1b5395222b498aa2c8adc3f3",
+      "content_hash": "1e78ef4e3cadf6770f2981d5402a8c10fbf3cf211f8771ff741668a2f59349ff",
       "error": ""
     },
     "yellowpages-lead-united-states-postal-service-cimarron-colfax": {
@@ -4286,7 +4286,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4339,7 +4339,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4369,7 +4369,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4451,7 +4451,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4517,7 +4517,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4547,7 +4547,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4562,7 +4562,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4600,7 +4600,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4619,7 +4619,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4657,7 +4657,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4706,7 +4706,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4721,7 +4721,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4736,7 +4736,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4751,7 +4751,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4766,7 +4766,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4781,7 +4781,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4796,7 +4796,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4811,7 +4811,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4826,7 +4826,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4841,7 +4841,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4856,7 +4856,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4871,7 +4871,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4890,7 +4890,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -4909,7 +4909,7 @@
       "final_url": "https://www.eaglenest.org/water_waste_water/businessdirectory",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6b50be96f23a6969573ef8d7a4880f59a1aeeb0eecb940fc55a3c4d5f774d507",
       "error": ""
@@ -5049,12 +5049,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
       "final_url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
-      "status": "fetch_error",
-      "status_code": 403,
-      "last_checked": "2026-11-24",
+      "status": "checked_no_name_match",
+      "status_code": 200,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "",
-      "error": "HTTP Error 403: Forbidden"
+      "content_hash": "9593259c25d948f0c2f75a685acaaf356183e659adff126973b70376e5324a8e",
+      "error": ""
     },
     "travel-guide-alfonso-s-mexican-food-raton-colfax": {
       "resource_name": "Alfonso's Mexican Food",
@@ -5091,7 +5091,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -5140,7 +5140,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -5204,7 +5204,7 @@
       "final_url": "https://locations.arbys.com/nm/raton/415-clayton-hwy.html",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -5493,7 +5493,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -5533,7 +5533,7 @@
       "final_url": "https://carlswansongallery.com",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -5552,7 +5552,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -5573,7 +5573,7 @@
       "final_url": "https://www.casalemus.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "ad9acb51e49fef91f896b5f2accd4097610b029ba114a766e522f5147054a47e",
       "error": ""
@@ -6524,7 +6524,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -6686,7 +6686,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -6739,12 +6739,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://www.newmexico.org/frontier-trails-and-tracks/",
       "final_url": "https://www.newmexico.org/frontier-trails-and-tracks/",
-      "status": "fetch_error",
-      "status_code": 403,
-      "last_checked": "2026-11-24",
+      "status": "checked",
+      "status_code": 200,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "",
-      "error": "HTTP Error 403: Forbidden"
+      "content_hash": "c8b92039a006da968d486eb05e5d9c6976cc7686d85ad3a87140ebd4c49aac97",
+      "error": ""
     },
     "yellowpages-lead-game-fish-department-raton-colfax": {
       "resource_name": "Game & Fish Department",
@@ -6818,12 +6818,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
       "final_url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
-      "status": "fetch_error",
-      "status_code": 403,
-      "last_checked": "2026-11-24",
+      "status": "checked_no_name_match",
+      "status_code": 200,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "",
-      "error": "HTTP Error 403: Forbidden"
+      "content_hash": "9593259c25d948f0c2f75a685acaaf356183e659adff126973b70376e5324a8e",
+      "error": ""
     },
     "travel-guide-green-chili-grill-jr-s-raton-colfax": {
       "resource_name": "Green Chili Grill @ JR's",
@@ -6839,7 +6839,7 @@
       "final_url": "https://loschanquismexicanseafood.com/",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "9eef1bb99a1b6642a737867059a1cbcc30e94caa7f4607619446960241cae3e0",
       "error": ""
@@ -6958,7 +6958,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -7004,12 +7004,12 @@
       "source_keywords": [],
       "blocked_source_keywords": [],
       "source_url": "https://www.nrawc.org/",
-      "final_url": "https://www.nrawc.org/",
+      "final_url": "https://agegateway.nrahq.org/?s=IL&r=https%3A%2F%2Fwww.nrawc.org%2F",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "1391041385ecde869d01cdf41ca3de34b9f01e8cf393a97dd303c2608b57fe95",
+      "content_hash": "50293eb932d11ed5a08bbd34ca3360355af7913a3d54555f7b966f71161358db",
       "error": ""
     },
     "yellowpages-lead-high-country-property-maintenance-raton-colfax": {
@@ -7356,7 +7356,7 @@
       "final_url": "https://www.k-bobs.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "d35fe9203a432c36916f934fee98e98822122759fcc2da7d202aec4ef62819e0",
       "error": ""
@@ -7407,7 +7407,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -7588,7 +7588,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -7667,7 +7667,7 @@
       "final_url": "https://www.mcdonalds.com/us/en-us/location/nm/raton/542-clayton-rd/6011.html?cid=RF:YXT:GMB::Clicks",
       "status": "fetch_error",
       "status_code": 403,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 403: Forbidden"
@@ -7688,7 +7688,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -7707,7 +7707,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -7800,7 +7800,7 @@
       "final_url": "https://www.newmexico.org/listing/mesalands-community-college%e2%80%99s-dinosaur-museum/1411/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "5ac078878f3179aa8293f4214fbac1b74c1154522cd3f1b7e0a22b97438922dd",
       "error": ""
@@ -7915,12 +7915,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
       "final_url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
-      "status": "fetch_error",
-      "status_code": 403,
-      "last_checked": "2026-11-24",
+      "status": "checked_no_name_match",
+      "status_code": 200,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "",
-      "error": "HTTP Error 403: Forbidden"
+      "content_hash": "9593259c25d948f0c2f75a685acaaf356183e659adff126973b70376e5324a8e",
+      "error": ""
     },
     "motel-6-travelodge-by-wyndham-raton-colfax-records-needing-manual-verifi": {
       "resource_name": "Motel 6 / Travelodge by Wyndham Raton",
@@ -8065,12 +8065,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://www.newmexico.org/places-to-visit/regions/northeast/northeast-region-birding-map/",
       "final_url": "https://www.newmexico.org/places-to-visit/regions/northeast/northeast-region-birding-map/",
-      "status": "fetch_error",
-      "status_code": 403,
-      "last_checked": "2026-11-24",
+      "status": "checked_no_name_match",
+      "status_code": 200,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "",
-      "error": "HTTP Error 403: Forbidden"
+      "content_hash": "7f9bdb6519f05164059e8257fff3396819cd3d4a9d44a5ea8d499712133b2a5c",
+      "error": ""
     },
     "travel-guide-nra-whittington-center-pro-shop-raton-colfax": {
       "resource_name": "NRA Whittington Center Pro Shop",
@@ -8130,7 +8130,7 @@
       "final_url": "https://www.ratonarts.org/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "04e85676591b8e2c7aa253ef5783b0b874354fab3bd6f430b34281051bdaf635",
       "error": ""
@@ -8149,7 +8149,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -8227,7 +8227,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -8265,7 +8265,7 @@
       "final_url": "https://www.newmexico.org/listing/pecos-national-historical-park/1568/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "ad77429932c4b90b93bfdd61191cb7c880538a4b6cdc2a593aa860ac2eb52b01",
       "error": ""
@@ -8344,7 +8344,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -8433,7 +8433,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -8467,7 +8467,7 @@
       "final_url": "https://www.ratonarts.org/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "04e85676591b8e2c7aa253ef5783b0b874354fab3bd6f430b34281051bdaf635",
       "error": ""
@@ -8537,7 +8537,7 @@
       "final_url": "https://www.exploreraton.com/",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "54e01b3104e8e8a4debb941c9add3346cc20283425b4897c8bb17ffc69d63b3d",
       "error": ""
@@ -8917,7 +8917,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -9050,7 +9050,7 @@
       "final_url": "https://www.newmexico.org/places-to-visit/scenic-byways/santa-fe-trail-national/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "2f86549ce94bdf2ae8572fbcfe8827fe7f17d172296b0d9a858b6b7b81c3ec67",
       "error": ""
@@ -9115,7 +9115,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -9229,7 +9229,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -9248,7 +9248,7 @@
       "final_url": "https://www.exploreraton.com/blog/categories/_food",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "c8ce29e2ea295dc50a3bad31230761df460cf7e95d6e0497ee27834a34e1593d",
       "error": ""
@@ -9340,12 +9340,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
       "final_url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
-      "status": "fetch_error",
-      "status_code": 403,
-      "last_checked": "2026-11-24",
+      "status": "checked_no_name_match",
+      "status_code": 200,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "",
-      "error": "HTTP Error 403: Forbidden"
+      "content_hash": "9593259c25d948f0c2f75a685acaaf356183e659adff126973b70376e5324a8e",
+      "error": ""
     },
     "yellowpages-lead-subway-raton-colfax": {
       "resource_name": "Subway",
@@ -9502,7 +9502,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -9521,7 +9521,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -9649,12 +9649,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
       "final_url": "https://www.newmexico.org/places-to-visit/regions/northeast/raton/",
-      "status": "fetch_error",
-      "status_code": 403,
-      "last_checked": "2026-11-24",
+      "status": "checked_no_name_match",
+      "status_code": 200,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "",
-      "error": "HTTP Error 403: Forbidden"
+      "content_hash": "9593259c25d948f0c2f75a685acaaf356183e659adff126973b70376e5324a8e",
+      "error": ""
     },
     "yellowpages-lead-veterans-of-foreign-wars-raton-colfax": {
       "resource_name": "Veterans of Foreign Wars",
@@ -9730,7 +9730,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -9779,7 +9779,7 @@
       "final_url": "https://www.exploreraton.com/shop",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "f7a5f215375a1943712bcd8c6ba4ed5fa680edba398a557ac6e31bd92abdc00c",
       "error": ""
@@ -9798,7 +9798,7 @@
       "final_url": "https://startupspace.app/resource?comm_interest_search%5B0%5D=750&feature_button_show_hide=show&filter_show_hide=show&gray_button_show_hide=show&group_id=NTc5&is_search=1&map_list_type=list&map_view=hide&page=16&resource_type_selection=view_all_resource&search_latitude=34.9727305&search_location=New+Mexico%2C+USA&search_longitude=-105.0323635&search_radius=200",
       "status": "fetch_error",
       "status_code": 403,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 403: Forbidden"
@@ -10298,7 +10298,7 @@
       "final_url": "https://www.chamber.huerfano.org/bachman-and-associates",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "57487f6cea9a00d04ae756212f40f718d3126408cd390f53f1e3ecccca7495a7",
       "error": ""
@@ -10429,7 +10429,7 @@
       "final_url": "https://spanishpeakscountry.com/music-theater/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "6bd6f51f14125e367c26a2d592b5dfd60e89aada2c102d85e86633fbf6736668",
       "error": ""
@@ -10465,7 +10465,7 @@
       "final_url": "https://www.huerfano.org/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "adf0508a96f7f4d723e68d86cd6e3d9a85dbe99f570fa6515241e9506442b7ae",
       "error": ""
@@ -10480,7 +10480,7 @@
       "final_url": "https://huerfanofair.com",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)>"
@@ -10593,7 +10593,7 @@
       "final_url": "https://spanishpeakschamber.com",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "40d29cbdc6464fe71908f93e6e804660a6bdf47c75782dd5ddea4f2329ed6430",
       "error": ""
@@ -10705,7 +10705,7 @@
       "final_url": "https://www.fulldrawoutfitters.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "516034994d616e1422b10dcf79cbb6a77397683a024e5cebc5061fec9553baed",
       "error": ""
@@ -10799,9 +10799,9 @@
       "final_url": "https://spanishpeakscountry.com/business-directory/listing/cuchara-mountain-escape",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "42396ef2731d3d6eb0c89242fb59330a490d570f8b0d549d3d1cfb66f9fab56f",
+      "content_hash": "7ddd2e1ba230a8e4242f9ecaf4c1b9490976dc6fb396adb4893ebd96426be2a2",
       "error": ""
     },
     "cuchara-mountain-mercantile-huerfano-gift-shop-venue-dining": {
@@ -10845,7 +10845,7 @@
       "final_url": "https://www.cucharayachtclub.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "9ccedc641df773fa99037566fa700c32fba7eab65a8258b4c164d5e19eb2f2e1",
       "error": ""
@@ -10951,7 +10951,7 @@
       "final_url": "https://thecucharamountainpark.org/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "9a40cb1d252f3dafcdcc7254b9fe1503878e1c3a621aed8e03076432a6436d01",
       "error": ""
@@ -11397,7 +11397,7 @@
       "final_url": "https://charlies-market.com/",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'charlies-market.com'. (_ssl.c:1018)>"
@@ -11483,7 +11483,7 @@
       "final_url": "https://www.cucharacabinsandcondos.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "d56bc4172938e007f6a65a48517588a00ae7847f368801e9e159b6a785f02f08",
       "error": ""
@@ -11505,9 +11505,9 @@
       "final_url": "https://spanishpeakscountry.com/business-directory/listing/cuchara-higher-ground-coffee-bar",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "e8185fce00fcec65fb63824683fb1ffaec9e589ca4c9f85553875a42fa7dcfd5",
+      "content_hash": "2b6ac7ca3ba24476ce75774a07d7b090428741d57d5ea93449de0198977e7720",
       "error": ""
     },
     "cuchara-mountain-park-panadero-ski-corporation-huerfano-tourism-outdoor-": {
@@ -11556,9 +11556,9 @@
       "final_url": "https://www.cuchara.org/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "",
-      "content_hash": "ed24a91a035c3215a407342ebc4a57bd1d74524f1e06ea538ad5d724747fac81",
+      "content_hash": "8c9990673e5870a490cfc59624cc2134bec0791a0e902f0ca1a761c2b424f81e",
       "error": ""
     },
     "yellowpages-lead-dog-bar-grill-la-veta-huerfano": {
@@ -11630,7 +11630,7 @@
       "final_url": "https://franciscofort.org",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>"
@@ -11799,7 +11799,7 @@
       "final_url": "https://hallowoodcabin.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "345473cfe733f71fb122847d1d5925de257f5864abef492ebf1e93dfc78c1b72",
       "error": ""
@@ -11856,7 +11856,7 @@
       "final_url": "https://www.hhfoundation.org",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": ""
@@ -12097,7 +12097,7 @@
       "final_url": "https://lavetacountrystore.com/",
       "status": "fetch_error",
       "status_code": 403,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 403: Forbidden"
@@ -12162,7 +12162,7 @@
       "final_url": "https://www.lavetacreativedistrict.org/aid-for-artists",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "8cf6233813e4473172ec1fcb005982069ee594ea2b999e6f2500110fe0b0b0d8",
       "error": ""
@@ -12464,7 +12464,7 @@
       "final_url": "https://lvpl.org",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "c7b203fd3ee33b49e45b973739f29ff7dce64d51488930b537802bb1824d45f9",
       "error": ""
@@ -12485,7 +12485,7 @@
       "final_url": "https://thelvesa.org/",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -12816,9 +12816,9 @@
       "final_url": "https://nwwd.us",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "",
-      "content_hash": "e8a76f0f32ddfa422e59c03997e76eb185518cef696a208cc38e06b2fdca1135",
+      "content_hash": "3212f5957c65fe5d7443ff0ae7582c786c095d88530b74ed3d0d57db9d774ced",
       "error": ""
     },
     "nicole-copel-ceramics-huerfano-ceramics-pottery-artist": {
@@ -12839,7 +12839,7 @@
       "final_url": "https://www.nicolecopelceramics.com",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "196142c6b80cdc12713ab9ba8b98e9b9178f3625dc4e521ffcb5047607872599",
       "error": ""
@@ -13039,9 +13039,9 @@
       "final_url": "https://spanishpeakscountry.com/business-directory/listing/rooms-by-the-club",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "0e669bd7d11617000450d692b12e0a076871cbd1bd788b20a93ef41c4c2c7923",
+      "content_hash": "8f89cbc19ef686dafeadeb906c49d434e65c0da625387d35b89a7f01da634139",
       "error": ""
     },
     "the-salon-ltd-huerfano-service-personal-care": {
@@ -13228,9 +13228,9 @@
       "final_url": "https://spanishpeakscountry.com/business-directory/categories/shopping",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "6d7cd8be04b674fd83ffc7ba333a32e19bf2f5c28ed24e780cf1f5a8902eecfe",
+      "content_hash": "dd315fd4baddfc1c076b4a668a6a8b2ffe3227c1dccd8de84a476cd701f226bb",
       "error": ""
     },
     "yellowpages-lead-sinclair-gas-station-la-veta-huerfano": {
@@ -13262,7 +13262,7 @@
       "final_url": "https://www.skinnysdinerandbar.com/",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -13409,9 +13409,9 @@
       "final_url": "https://spanishpeakscountry.com/business-directory/categories/dining",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "973de730b175bd493245b2e346412288edd1714cfe5c1913c760a8ec0f767bd9",
+      "content_hash": "42028e4f42c038f84476a172c539e7af3e9455bf6dc827464684ee5f06583c70",
       "error": ""
     },
     "town-of-la-veta-huerfano-government": {
@@ -13936,7 +13936,7 @@
       "final_url": "https://anchormotelandcottages.com/",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
@@ -14156,7 +14156,7 @@
       "final_url": "https://www.bestwestern.com/en_US/book/hotels-in-walsenburg/best-western-rambler/propertyCode.06038.html",
       "status": "fetch_error",
       "status_code": 403,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 403: Forbidden"
@@ -14460,7 +14460,7 @@
       "final_url": "https://c1btrueorganics.com/",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
@@ -14494,7 +14494,7 @@
       "final_url": "https://www.cannacity.us/home",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -14689,7 +14689,7 @@
       "final_url": "https://cityofwalsenburg.colorado.gov",
       "status": "fetch_error",
       "status_code": 403,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 403: Forbidden"
@@ -14839,7 +14839,7 @@
       "final_url": "https://www.coloradodirectory.com/contact.html",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "12186598092d3c995722ad1bd5f385f2ae0f421266dea9ce57c15ccc6ff2f630",
       "error": ""
@@ -14980,12 +14980,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://craftycanarybrewery.com/",
       "final_url": "https://craftycanarybrewery.com/",
-      "status": "fetch_error",
-      "status_code": null,
-      "last_checked": "2026-11-24",
+      "status": "checked",
+      "status_code": 200,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "",
-      "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+      "content_hash": "f54672fcf74fffb233db57d0c7f05ef5d7ef6603ce771332d04a0302ad94a5d5",
+      "error": ""
     },
     "travel-guide-cross-country-ski-walsenburg-huerfano": {
       "resource_name": "Cross-Country Ski",
@@ -15544,9 +15544,9 @@
       "final_url": "https://spanishpeakscountry.com/business-directory/listing/first-choice-market",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "26a9c38ae9de702b84f4b2346ebd2986e28a277f8f693e4567f18800c66cdc52",
+      "content_hash": "5961bfa29fcd71a703a29261a4fc389b0152e8bca08de10e56040bd305972e0c",
       "error": ""
     },
     "yellowpages-lead-first-national-bank-in-trinidad-huerfano-county-branch-walsenburg-huerfano": {
@@ -15786,7 +15786,7 @@
       "final_url": "https://www.coloradodirectory.com/greenhorn-valley/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "15adf1f5866c1951aa788e6e5b4af55236f30afe2f09076597c71d22b4f15c79",
       "error": ""
@@ -16067,7 +16067,7 @@
       "final_url": "https://huerfano.us/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "28ed4bd287dee254d3aab54e461852475703571f23d22aa4a2eb0e5a3904d53d",
       "error": ""
@@ -16221,7 +16221,7 @@
       "final_url": "https://walsenburgnursery.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "8af0ba80c8b917b365a635abc070f0d9232980c6ebb94bcd92a1e41032c1ee21",
       "error": ""
@@ -16638,7 +16638,7 @@
       "final_url": "https://la-h-health.colorado.gov",
       "status": "fetch_error",
       "status_code": 403,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 403: Forbidden"
@@ -16792,7 +16792,7 @@
       "final_url": "https://www.loafnjug.com/",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "2c6ff50db63083f561625258ef68e679cdbbf013b34ecfd76b676273e171c37e",
       "error": ""
@@ -17387,7 +17387,7 @@
       "final_url": "https://www.coloradodirectory.com/rafting/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "93cddbc0eec760a03d263a2dbd8e5e809bf028e7f949e087df2da46aee6d2196",
       "error": ""
@@ -18041,7 +18041,7 @@
       "final_url": "https://www.coloradodirectory.com/snowshoeing/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "0bb9882a79cb57033403adb514afc6522b91d0545a77203702ad0d522d3dee57",
       "error": ""
@@ -18176,7 +18176,7 @@
       "final_url": "https://www.airbnb.com/rooms/18055771",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "a3e3d1a9c8b3a90530ebcdf332d22dba71000c98680fd5cd6398fcedd68eca5c",
       "error": ""
@@ -18579,7 +18579,7 @@
       "final_url": "https://tmranch.org/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "b96ab84d04bfe135d6ea7c0da6ef259f01044d0dcb23fa2e9f4ab5b87a6398a4",
       "error": ""
@@ -19112,9 +19112,9 @@
       "final_url": "https://spanishpeakscountry.com/business-directory/listing/walsenburg-studio",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "72f7f39645652f36242eb95060e752bad7b9b0ccd8a454d9120ef1f29998adff",
+      "content_hash": "d3216e49ad0fb71f6ab969926b75c1fa2e72b44e450e83722ebbfd798df5bacb",
       "error": ""
     },
     "yellowpages-lead-weber-water-well-drilling-pump-service-walsenburg-huerfano": {
@@ -19197,7 +19197,7 @@
       "final_url": "https://www.coloradodirectory.com/rafting/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "93cddbc0eec760a03d263a2dbd8e5e809bf028e7f949e087df2da46aee6d2196",
       "error": ""
@@ -19220,7 +19220,7 @@
       "final_url": "https://www.coloradodirectory.com/FallWinter/winterbytown.html",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "d2f4a38beb5a310c2502a4fe1c0e0708944e9ee6bece5dfa49b8b6eb31257b7d",
       "error": ""
@@ -19309,7 +19309,7 @@
       "final_url": "https://aguilarcountrycottages.com",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -19402,7 +19402,7 @@
       "final_url": "https://bransonschoolonline.com",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "7ac674e839aef8e62bbf14360eee99db145f953293c4729646786fe919feb9ad",
       "error": ""
@@ -19565,7 +19565,7 @@
       "final_url": "https://aguilarstation.com",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -19814,7 +19814,7 @@
       "final_url": "https://221bgallery.com/",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -20333,7 +20333,7 @@
       "final_url": "https://carnegiepubliclibrary.org/about-us/friends-of-the-library/",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "f57cc55fb2e3c7976db168fec631fefee09332f171fcd09814006aeaa2d8d50e",
       "error": ""
@@ -20352,7 +20352,7 @@
       "final_url": "https://boom-noodles.com",
       "status": "fetch_error",
       "status_code": 404,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 404: Not Found"
@@ -20539,7 +20539,7 @@
       "final_url": "https://cawthonpark.com",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cawthonpark.com'. (_ssl.c:1018)>"
@@ -20823,7 +20823,7 @@
       "final_url": "https://www.coloradodirectory.com/welcometrinidad/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "11b1460834d3d8053cfa729269c8b52d629e817e67c2e0b8e24886b0565d8b0c",
       "error": ""
@@ -20861,7 +20861,7 @@
       "final_url": "https://www.trinidadcreativedistrict.org/the-commons",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "fe0204d7b4ef8ebd2068804d6e4161a9e9c9a16b46ec5c2968478f0bff8d6b20",
       "error": ""
@@ -20918,7 +20918,7 @@
       "final_url": "https://www.coloradodirectory.com/contact.html",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "12186598092d3c995722ad1bd5f385f2ae0f421266dea9ce57c15ccc6ff2f630",
       "error": ""
@@ -21422,12 +21422,12 @@
       "blocked_source_keywords": [],
       "source_url": "https://dougandlori.art/",
       "final_url": "https://dougandlori.art/",
-      "status": "fetch_error",
-      "status_code": null,
-      "last_checked": "2026-11-24",
+      "status": "checked_no_name_match",
+      "status_code": 200,
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "",
-      "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+      "content_hash": "b40b097862f3247cb771b8ec44853eb2ca85c14219188b4648ac839ec6955ba0",
+      "error": ""
     },
     "travel-guide-downhill-skiing-and-snowboarding-trinidad-las-animas": {
       "resource_name": "Downhill Skiing & Snowboarding",
@@ -21480,12 +21480,12 @@
       "source_keywords": [],
       "blocked_source_keywords": [],
       "source_url": "https://www.eaststreetschool.com/",
-      "final_url": "https://www.tangdynastyspa.com/",
+      "final_url": "https://www.lagoosivillagemandai.com/",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "6c9a59f3d42323e64de6d16788fb9fc7bb4cbd1478c2f2959c0efc56edcd3099",
+      "content_hash": "824836a45cbad91d5a74672323027b3e2aa7190b1d0c69b62109dbb1d86c9c28",
       "error": ""
     },
     "yellowpages-lead-eds-renovations-colo-lic-gen-contractor-trinidad-las-animas": {
@@ -21908,7 +21908,7 @@
       "final_url": "https://gagliardis489.com",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "587fbc5fb81abbe8466fc9ff2c36910d9533cc3bca18769528c5dea394d13b5e",
       "error": ""
@@ -21951,7 +21951,7 @@
       "final_url": "https://www.coloradodirectory.com/gears-rv-park/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "a1d570db0f08f0ba77d49b76495a34181b5a6c7e3ca72bb798406059bbe4b364",
       "error": ""
@@ -23211,7 +23211,8 @@
       "keywords": [
         "main street",
         "performing arts",
-        "theater"
+        "theater",
+        "workshop"
       ],
       "canonical_keywords": [
         "main street",
@@ -23219,16 +23220,17 @@
       ],
       "source_keywords": [
         "main street",
-        "theater"
+        "theater",
+        "workshop"
       ],
       "blocked_source_keywords": [],
       "source_url": "https://www.mainstreetlive.org/",
       "final_url": "https://www.mainstreetlive.org/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
-      "last_changed": "2026-07-22",
-      "content_hash": "b57aa2d7373d18ccca5e324688aebf292393f315fb3b2a006ba2af5fe71a5951",
+      "last_checked": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "content_hash": "20e07c5311908c3325336f0e8949573e2e038fd3e27366224b89431c60e9e725",
       "error": ""
     },
     "yellowpages-lead-mangino-s-automotive-center-trinidad-las-animas": {
@@ -23264,7 +23266,7 @@
       "final_url": "https://www.marketplacegallery.net",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -23362,7 +23364,7 @@
       "final_url": "https://missionatthebell.com",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>"
@@ -23403,7 +23405,7 @@
       "final_url": "https://themonumentlakeresort.com",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "9ce24dc3aaa2fd1ca807cbeb26dc5e2b02798f2de5ce6a40175aaa5cdcc10be8",
       "error": ""
@@ -23934,7 +23936,7 @@
       "final_url": "https://www.coloradodirectory.com/rafting/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "93cddbc0eec760a03d263a2dbd8e5e809bf028e7f949e087df2da46aee6d2196",
       "error": ""
@@ -24117,7 +24119,7 @@
       "final_url": "https://theroyaltavern.simdif.com/upcoming_events%C2%A0.html",
       "status": "fetch_error",
       "status_code": 404,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 404: Not Found"
@@ -24452,7 +24454,7 @@
       "final_url": "https://www.coloradodirectory.com/snowshoeing/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "0bb9882a79cb57033403adb514afc6522b91d0545a77203702ad0d522d3dee57",
       "error": ""
@@ -24767,7 +24769,7 @@
       "final_url": "https://www.tabularasa.gallery",
       "status": "fetch_error",
       "status_code": null,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -25371,7 +25373,7 @@
       "final_url": "https://www.trinidadcreativedistrict.org/space-to-create",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "1d73cdccd3d924c01ffe350732b73d3dae73fd4780ce69a94219236d3dba9ce3",
       "error": ""
@@ -25594,7 +25596,7 @@
       "final_url": "https://visittrinidadcolorado.com/resources-for-locals/",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "8a124112147b9109d61a968ad84db8723e27c09e99aabb480f97098bbba097f8",
       "error": ""
@@ -25808,7 +25810,7 @@
       "final_url": "https://wellhoteltrinidad.com/events/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "b13a4c2e9c2dd1544ca3c6c350a04e3f93a7cf847b7636ae4b8ebe1fb27828be",
       "error": ""
@@ -25827,7 +25829,7 @@
       "final_url": "https://www.coloradodirectory.com/rafting/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "93cddbc0eec760a03d263a2dbd8e5e809bf028e7f949e087df2da46aee6d2196",
       "error": ""
@@ -25850,7 +25852,7 @@
       "final_url": "https://www.coloradodirectory.com/FallWinter/winterbytown.html",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "d2f4a38beb5a310c2502a4fe1c0e0708944e9ee6bece5dfa49b8b6eb31257b7d",
       "error": ""
@@ -25891,7 +25893,7 @@
       "final_url": "http://angelfirestudiotour.org/home/enchanted-circle-pottery-kevin-joanne-dekeuster-4/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "d1615ff2b85810e22d3273f4982a763e5a8b0e2f1ed5cb00966b2a3a0d3a815f",
       "error": ""
@@ -25918,9 +25920,9 @@
       "final_url": "https://www.redlineart.org/ais-apply-for-a-grant",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
-      "content_hash": "dc5cb27ba415357cc54538e724e19fd63a544749d51f035a2d82ea4919d6db8f",
+      "content_hash": "4d2f6275d346805e4d1936cea31d3f013e1b4da08988cffbf7364052b905145e",
       "error": ""
     },
     "call-yourself-creative-certified-district-partners-regional-regional-creative-district": {
@@ -25937,7 +25939,7 @@
       "final_url": "https://callyourselfcreative.org/partners",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "41970b49e317dd10acbd04d94e5b02df4c14ce4ae6c64451981fe6afde188f79",
       "error": ""
@@ -25992,7 +25994,7 @@
       "final_url": "https://oedit.colorado.gov/colorado-creative-districts",
       "status": "fetch_error",
       "status_code": 403,
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "",
       "error": "HTTP Error 403: Forbidden"
@@ -26043,7 +26045,7 @@
       "final_url": "https://creativeindustriesdivision.submittable.com/submit",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "4b5e9f5446b4120a23d96caad5ab74eefbc6d4948ab30368c74308fecf8c45f9",
       "error": ""
@@ -26064,7 +26066,7 @@
       "final_url": "https://www.creativenewmexico.org/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "65b9ab15f45b0c50260b6533527936cf8a026e5004469df9b3d91405cea73bde",
       "error": ""
@@ -26426,7 +26428,7 @@
       "final_url": "https://www.newmexicoartistdirectory.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-07-22",
       "content_hash": "da2bee62fd3b84873fb92c2ea1f1e237bca3bc0d4e661dd1e7c9a8d083ac859e",
       "error": ""
@@ -27247,7 +27249,7 @@
       "final_url": "https://www.comanchecreekbrewingco.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
       "content_hash": "f95a69ed12a9ba160cd32a0eeec287557cc7100daf51e6191d91fb520c5f6364",
       "error": ""
@@ -27262,17 +27264,15 @@
         "construction",
         "contractor"
       ],
-      "source_keywords": [
-        "construction"
-      ],
+      "source_keywords": [],
       "blocked_source_keywords": [],
       "source_url": "https://www.doubleblackdesign.co/",
       "final_url": "https://www.doubleblackdesign.co/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-08-19",
-      "content_hash": "435021aedd55bab10a09781fda6d7dcdf731ad0d6d5558a13ac130f9e22618fe",
+      "content_hash": "d1c5047114d622ff408610a3fd0b42a01d26e449af3cb99494b3ac9b172d7f8b",
       "error": ""
     },
     "holy-angels-catholic-mission-church-colfax-community-organization": {
@@ -27375,17 +27375,15 @@
         "cafe",
         "outdoor recreation"
       ],
-      "source_keywords": [
-        "outdoor recreation"
-      ],
+      "source_keywords": [],
       "blocked_source_keywords": [],
       "source_url": "https://www.bearlyawakecoffeeandadventures.com/",
       "final_url": "https://www.bearlyawakecoffeeandadventures.com/",
-      "status": "checked",
+      "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-11-04",
-      "content_hash": "e95151b0173697ae7a9692ea215c7691c7d6bf113f77227dd47a21ff4d0fb092",
+      "content_hash": "",
       "error": ""
     },
     "mountain-body-mind-colfax-red-river": {
@@ -27406,9 +27404,9 @@
       "final_url": "https://www.mountainbodyandmind.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-11-04",
-      "content_hash": "ad786d77465453d59d87dc111bf60857e2931d978c5940c4237ddff673bb1662",
+      "content_hash": "4f7bc15d89caa1d2658b9641d12b6967a1da3a5ff89f3959fba6f08936785d76",
       "error": ""
     },
     "rio-colorado-cabins-colfax-red-river": {
@@ -27523,7 +27521,7 @@
       "final_url": "https://www.trinidadcf.org/organizations.html",
       "status": "checked_no_name_match",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-11-04",
       "content_hash": "4203c9e14707a70dd50c47b22aeeef01b0989cc3e41701acf8e6496088bfdc4f",
       "error": ""
@@ -27563,7 +27561,7 @@
       "final_url": "https://www.obedazzle.com/",
       "status": "checked",
       "status_code": 200,
-      "last_checked": "2026-11-04",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-11-04",
       "content_hash": "3c4f9014d188cbf091ce0d3c7602df6f46860f6b040805c68eaea8e161bcd9a3",
       "error": ""
