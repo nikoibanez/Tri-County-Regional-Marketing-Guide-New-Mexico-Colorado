@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T05:37:13+00:00",
+  "generated_at": "2026-12-08T04:05:25+00:00",
   "review_policy": "These hubs can suggest candidate resources. Automation may collect page links and change signals, but a person must confirm relevance, eligibility, deadlines, contact details, and public wording before publication.",
   "summary": {
     "sources": 65,
     "checked": 65,
-    "changed": 28,
+    "changed": 29,
     "new_baselines": 0,
-    "candidate_links": 254,
+    "candidate_links": 255,
     "confirmed_broken": 0,
-    "script_access_limited": 7,
-    "check_failures": 7,
+    "script_access_limited": 6,
+    "check_failures": 6,
     "categories": {
       "artists-creative-opportunities": 19,
       "business-capital": 5,
@@ -21,12 +21,11 @@
     },
     "status_counts": {
       "access_blocked": 6,
-      "ok": 58,
-      "tls_error": 1
+      "ok": 59
     },
     "change_counts": {
-      "changed": 28,
-      "check_failed": 7,
+      "changed": 29,
+      "check_failed": 6,
       "unchanged": 30
     }
   },
@@ -50,13 +49,42 @@
         ]
       },
       "check": {
-        "status": "tls_error",
-        "status_code": null,
+        "status": "ok",
+        "status_code": 200,
         "final_url": "https://www.grants.gov/api/api-guide",
-        "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)",
-        "candidates": []
+        "elapsed_ms": 342,
+        "content_hash": "d4e3e57e27171e716ea928fce4ce60b39a5aa6c5e5a80b50e16a53c51c4a781d",
+        "text_length": 5581,
+        "link_count": 40,
+        "candidates": [
+          {
+            "title": "GRANTS.GOV",
+            "url": "https://www.grants.gov/",
+            "score": 4,
+            "matched_terms": [
+              "grants"
+            ]
+          },
+          {
+            "title": "https://www.grants.gov/system-to-system",
+            "url": "https://www.grants.gov/system-to-system",
+            "score": 4,
+            "matched_terms": [
+              "grants"
+            ]
+          },
+          {
+            "title": "https://api.grants.gov/v1/api/search2",
+            "url": "https://api.grants.gov/v1/api/search2",
+            "score": 3,
+            "matched_terms": [
+              "grants"
+            ]
+          }
+        ],
+        "error": ""
       },
-      "change_status": "check_failed",
+      "change_status": "unchanged",
       "previous_hash": "d4e3e57e27171e716ea928fce4ce60b39a5aa6c5e5a80b50e16a53c51c4a781d"
     },
     {
@@ -81,7 +109,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://sam.gov/assistance-listings",
-        "elapsed_ms": 659,
+        "elapsed_ms": 588,
         "content_hash": "13d2661c7ada086dab3dd058ffee39a670f8e180d93281670f53245bf329eed4",
         "text_length": 2948,
         "link_count": 36,
@@ -138,9 +166,9 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.arts.gov/grants",
-        "elapsed_ms": 146,
-        "content_hash": "170ee08a571cc10686bf898b2c2febd76c4e60b29671b621ac21594809d1322b",
-        "text_length": 7555,
+        "elapsed_ms": 397,
+        "content_hash": "1c4c82225d37c4edcd760c46a6622dbb0289ca20d58da91c0c696d26fd3b87de",
+        "text_length": 7700,
         "link_count": 113,
         "candidates": [
           {
@@ -206,7 +234,7 @@
             ]
           },
           {
-            "title": "First Time Applicant Guide for Organizations",
+            "title": "First-Time Applicant Guide for Organizations",
             "url": "https://www.arts.gov/grants/first-time-applicant-guide-for-organizations",
             "score": 4,
             "matched_terms": [
@@ -273,7 +301,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "b9a8b1b93d9aec2e9b4384811ff82ebca49c2f1a42fde5d3628e817644e9154c"
+      "previous_hash": "170ee08a571cc10686bf898b2c2febd76c4e60b29671b621ac21594809d1322b"
     },
     {
       "source": {
@@ -298,7 +326,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.neh.gov/grants",
-        "elapsed_ms": 142,
+        "elapsed_ms": 347,
         "content_hash": "d56ae199880230358fc1ca838b11c711ed406c04a141d3fbe824090815b87a9e",
         "text_length": 2877,
         "link_count": 86,
@@ -521,7 +549,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.sbir.gov/topics?page=0&program=&status=Open",
-        "elapsed_ms": 420,
+        "elapsed_ms": 709,
         "content_hash": "143714e3000c07b0baaaead676a68f51ff169748f971a9b9109cffb22e671c9c",
         "text_length": 10331,
         "link_count": 65,
@@ -553,7 +581,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.cdfifund.gov/programs-training/certification/cdfi",
-        "elapsed_ms": 95,
+        "elapsed_ms": 208,
         "content_hash": "a2026ed8e202bff97511e189325d698bd1b1d8c546ce75473bebd7d4655024c9",
         "text_length": 5110,
         "link_count": 110,
@@ -690,9 +718,9 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.sba.gov/loans/lender-match/",
-        "elapsed_ms": 1039,
-        "content_hash": "225154ff710b9de600418ef6387b58a0cbdf4b77c359337a2c06d773b5df6f02",
-        "text_length": 5528,
+        "elapsed_ms": 824,
+        "content_hash": "99f0007a437bc4eba4c8aaa495d47acea6dd2492e9b26e7491c97e8b1a476ad1",
+        "text_length": 5547,
         "link_count": 115,
         "candidates": [
           {
@@ -722,7 +750,7 @@
         ],
         "error": ""
       },
-      "change_status": "unchanged",
+      "change_status": "changed",
       "previous_hash": "225154ff710b9de600418ef6387b58a0cbdf4b77c359337a2c06d773b5df6f02"
     },
     {
@@ -774,7 +802,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://nmcf.org/grants-and-scholarships/",
-        "elapsed_ms": 381,
+        "elapsed_ms": 358,
         "content_hash": "bf6ca79476c48bebf2a4fe22c2e2e4119cac6809cf215ee810d9ec2a8c03932e",
         "text_length": 3954,
         "link_count": 176,
@@ -825,9 +853,9 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.elpomar.org/grant-making/",
-        "elapsed_ms": 99,
-        "content_hash": "10e4a02ed731b2ab87457bf92024ddffbcc97bce5c47701f484ec7344bd5e5f1",
-        "text_length": 10620,
+        "elapsed_ms": 224,
+        "content_hash": "1e791094c1eadb3bc2e6362f9286830f4dd38d7316e65650ad3e7fef9552b886",
+        "text_length": 10604,
         "link_count": 117,
         "candidates": [
           {
@@ -906,7 +934,7 @@
         ],
         "error": ""
       },
-      "change_status": "unchanged",
+      "change_status": "changed",
       "previous_hash": "10e4a02ed731b2ab87457bf92024ddffbcc97bce5c47701f484ec7344bd5e5f1"
     },
     {
@@ -932,14 +960,14 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://anschutzfamilyfoundation.org/apply-for-a-grant/",
-        "elapsed_ms": 785,
-        "content_hash": "c34d699c0db75bc0c82e5a6c909e145c03b816f9bb24a19aaa9772f1c4c6e314",
+        "elapsed_ms": 663,
+        "content_hash": "dad2232074a627a1040bef1af34f30730588960e93dff1856ed4448727a96a07",
         "text_length": 2501,
         "link_count": 44,
         "candidates": [
           {
             "title": "Application Preview",
-            "url": "https://anschutzfamilyfoundation.org/wp-content/uploads/2026/11/AFF-Grant-Application-Preview-Spring-2027.pdf",
+            "url": "https://anschutzfamilyfoundation.org/wp-content/uploads/2026/12/AFF-Grant-Application-Preview-Spring-2027-FINAL.pdf",
             "score": 4,
             "matched_terms": [
               "grant"
@@ -972,7 +1000,7 @@
         ],
         "error": ""
       },
-      "change_status": "unchanged",
+      "change_status": "changed",
       "previous_hash": "c34d699c0db75bc0c82e5a6c909e145c03b816f9bb24a19aaa9772f1c4c6e314"
     },
     {
@@ -997,7 +1025,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.fiscalsponsors.org/member-directory",
-        "elapsed_ms": 239,
+        "elapsed_ms": 243,
         "content_hash": "d7092235d54fcb4845044eff9ea1d76c04e7b463add679fc2b00adf0794a3def",
         "text_length": 1002,
         "link_count": 54,
@@ -1038,8 +1066,8 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://fiscalsponsordirectory.org/",
-        "elapsed_ms": 1291,
-        "content_hash": "f32f49d3a95f9b57aa9a189231464eba448d1f652af06e5c041661a1c0b165e2",
+        "elapsed_ms": 1157,
+        "content_hash": "7a813552d0e7b8f7d72df1e003cf35cb87cef3baffdc895bc43684d8d0b0fc45",
         "text_length": 5321,
         "link_count": 82,
         "candidates": [
@@ -1119,7 +1147,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "eda092897635a9090a7a6723d518e55adf77dbabda0a26c742634bedc5a7b523"
+      "previous_hash": "f32f49d3a95f9b57aa9a189231464eba448d1f652af06e5c041661a1c0b165e2"
     },
     {
       "source": {
@@ -1142,7 +1170,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.fracturedatlas.org/fiscal-sponsorship",
-        "elapsed_ms": 464,
+        "elapsed_ms": 635,
         "content_hash": "5f54e33b686dfac64269f3d30632d43961638302ed083600cf503f987999a7c0",
         "text_length": 2852,
         "link_count": 51,
@@ -1200,7 +1228,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
-        "elapsed_ms": 295,
+        "elapsed_ms": 300,
         "content_hash": "5910d003d0ca5fc4cfe90668841e521f46a6209efc495664b62e3e6aeec37f6d",
         "text_length": 8808,
         "link_count": 282,
@@ -1354,8 +1382,8 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://projects.propublica.org/nonprofits/api/",
-        "elapsed_ms": 106,
-        "content_hash": "1c02b55d0b5135dc8304628e7a7d32fa8f7058aa7ca15f503c1c264a3c97feee",
+        "elapsed_ms": 213,
+        "content_hash": "5fc55e6d9e0d9f30d6d46bef5f4a7141b6d9aef608509a51068dd3da739bc978",
         "text_length": 19644,
         "link_count": 129,
         "candidates": [
@@ -1413,7 +1441,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "ca0e74c69e74bcd4ec77c73b6f3a3f51c0aab36c73962413d8313be354a640be"
+      "previous_hash": "1c02b55d0b5135dc8304628e7a7d32fa8f7058aa7ca15f503c1c264a3c97feee"
     },
     {
       "source": {
@@ -1437,7 +1465,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.guidestar.org/search",
-        "elapsed_ms": 177,
+        "elapsed_ms": 480,
         "content_hash": "f1299718d4a3259df3fe4ef2cfe5a431da0f13e82ad692a9f4879b35c3d288e6",
         "text_length": 23820,
         "link_count": 16,
@@ -1469,14 +1497,33 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.groundworksnm.org/nonprofit-directory",
-        "elapsed_ms": 101,
-        "content_hash": "7af7a70f2a566368c59b4f65cd3eebfae7c7d5f5da8080811d229eae702912fd",
-        "text_length": 6810,
+        "elapsed_ms": 162,
+        "content_hash": "8a8adb6d431bcaf02580869a3b67c967e2b82870221fb2e8d3cda3b211c202bc",
+        "text_length": 7919,
         "link_count": 117,
         "candidates": [
           {
+            "title": "Silver City Gospel Mission",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/27347",
+            "score": 6,
+            "matched_terms": [
+              "city",
+              "mission",
+              "nonprofit directory"
+            ]
+          },
+          {
             "title": "City",
             "url": "https://www.groundworksnm.org/nonprofit-directory?order=city&sort=asc",
+            "score": 5,
+            "matched_terms": [
+              "city",
+              "nonprofit directory"
+            ]
+          },
+          {
+            "title": "Friends of the City of Las Vegas Museum",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/27566",
             "score": 5,
             "matched_terms": [
               "city",
@@ -1556,8 +1603,40 @@
             ]
           },
           {
-            "title": "Boys and Girls Club of Otero County",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/5437",
+            "title": "Albuquerque Stages",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/2894",
+            "score": 4,
+            "matched_terms": [
+              "nonprofit directory"
+            ]
+          },
+          {
+            "title": "Albuquerque Veloport",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/26904",
+            "score": 4,
+            "matched_terms": [
+              "nonprofit directory"
+            ]
+          },
+          {
+            "title": "Amity Foundation at Almas de Amistad",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/27459",
+            "score": 4,
+            "matched_terms": [
+              "nonprofit directory"
+            ]
+          },
+          {
+            "title": "Animal-Kind International",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/25415",
+            "score": 4,
+            "matched_terms": [
+              "nonprofit directory"
+            ]
+          },
+          {
+            "title": "Arise Sexual Assault Services",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/13538",
             "score": 4,
             "matched_terms": [
               "nonprofit directory"
@@ -1572,96 +1651,48 @@
             ]
           },
           {
-            "title": "Camp Corazones",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/813",
+            "title": "Centro Cultural de la Raza Instituto de Anahuac",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/2040",
             "score": 4,
             "matched_terms": [
               "nonprofit directory"
             ]
           },
           {
-            "title": "DJ2 Junctions",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/13489",
+            "title": "Cowboys for Cancer Research (C4CR)",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/11049",
             "score": 4,
             "matched_terms": [
               "nonprofit directory"
             ]
           },
           {
-            "title": "DreamSpring",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/57968",
+            "title": "Eastern Hills Christian Academy",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/41504",
             "score": 4,
             "matched_terms": [
               "nonprofit directory"
             ]
           },
           {
-            "title": "Eagles Unlimited",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/865",
+            "title": "Families and Youth",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/7241",
             "score": 4,
             "matched_terms": [
               "nonprofit directory"
             ]
           },
           {
-            "title": "Fractal Foundation",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/897",
+            "title": "Habitat for Humanity Farmington",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/27084",
             "score": 4,
             "matched_terms": [
               "nonprofit directory"
             ]
           },
           {
-            "title": "Friends of New Mexico Mainstreet",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/27061",
-            "score": 4,
-            "matched_terms": [
-              "nonprofit directory"
-            ]
-          },
-          {
-            "title": "Indian Health Services Recovery Program",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/27110",
-            "score": 4,
-            "matched_terms": [
-              "nonprofit directory"
-            ]
-          },
-          {
-            "title": "International Folk Art Market",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/25823",
-            "score": 4,
-            "matched_terms": [
-              "nonprofit directory"
-            ]
-          },
-          {
-            "title": "Jal Historical Society and Museum",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/7946",
-            "score": 4,
-            "matched_terms": [
-              "nonprofit directory"
-            ]
-          },
-          {
-            "title": "Jewish Community Housing Corporation",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/27122",
-            "score": 4,
-            "matched_terms": [
-              "nonprofit directory"
-            ]
-          },
-          {
-            "title": "last \u00bb",
-            "url": "https://www.groundworksnm.org/nonprofit-directory?page=109",
-            "score": 4,
-            "matched_terms": [
-              "nonprofit directory"
-            ]
-          },
-          {
-            "title": "Leaders Industries",
-            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/27144",
+            "title": "Lame Horse Equine Rescue and Retirement",
+            "url": "https://www.groundworksnm.org/nonprofit-directory/nonprofit/61248",
             "score": 4,
             "matched_terms": [
               "nonprofit directory"
@@ -1671,7 +1702,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "7a669a5781c9d1169ec3d425e02d719116ae226f7ab6fad2dc9783c844296fc4"
+      "previous_hash": "7af7a70f2a566368c59b4f65cd3eebfae7c7d5f5da8080811d229eae702912fd"
     },
     {
       "source": {
@@ -1695,7 +1726,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://coloradononprofits.org/member-resources/nonprofit-member-directory/",
-        "elapsed_ms": 137,
+        "elapsed_ms": 269,
         "content_hash": "54852b77db8700df95c3fd547a9c2c138c854665d03536734e735ead0ce4d6bf",
         "text_length": 1291,
         "link_count": 46,
@@ -1737,15 +1768,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.sharenm.org/",
-        "elapsed_ms": 1373,
-        "content_hash": "e65951a5888a8198241dfff11dcc98da8f914cd464057b9782265c04d396ec57",
+        "elapsed_ms": 1482,
+        "content_hash": "aa9a9c9928538fd28ebe4c764d725027671ecdc86ef7d5ef27acde330b23ce93",
         "text_length": 4198,
         "link_count": 28,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "002464a3a109cfcf673ea1568e38ab79d6e9e2d6e2352f676202fb07ca636dd5"
+      "previous_hash": "e65951a5888a8198241dfff11dcc98da8f914cd464057b9782265c04d396ec57"
     },
     {
       "source": {
@@ -1769,16 +1800,16 @@
       "check": {
         "status": "ok",
         "status_code": 200,
-        "final_url": "https://www.coloradogives.org/search?sid=ae7e1947",
-        "elapsed_ms": 786,
-        "content_hash": "5c6a086dfb95db7cc48d59c1f55efca52d0f6aaf9e895e6b8754deeb3081fded",
-        "text_length": 1486,
+        "final_url": "https://www.coloradogives.org/search?sid=3d402383",
+        "elapsed_ms": 977,
+        "content_hash": "7a7a18fce51897898cd17787825f4f8034dbbd87d05f0dc927a2154fac5986fd",
+        "text_length": 1436,
         "link_count": 29,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "3d8fe3390d6c4c27a129d7130e89b0ab1bc1b12516cc6c4f41bf29d78d2be7c3"
+      "previous_hash": "5c6a086dfb95db7cc48d59c1f55efca52d0f6aaf9e895e6b8754deeb3081fded"
     },
     {
       "source": {
@@ -1802,7 +1833,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://enterprise.sos.nm.gov/search/business",
-        "elapsed_ms": 199,
+        "elapsed_ms": 227,
         "content_hash": "6df41d1fe61422b48f4d79fc2d671a7a704127780a228444629368a63bc31f81",
         "text_length": 18,
         "link_count": 0,
@@ -1834,8 +1865,8 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do",
-        "elapsed_ms": 163,
-        "content_hash": "f48aa9f5ff23301def9da00631786badbe3b43a9d355686a0268fce0ac9b2215",
+        "elapsed_ms": 413,
+        "content_hash": "c32f43fb1871df86cff8401c00b2a8fb839b1c7d62358518cb2765d2b93716d8",
         "text_length": 991,
         "link_count": 21,
         "candidates": [
@@ -1851,7 +1882,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "8a222253363c14d1e7c9aeafdf99201c659d896dc2f15c3a21ea111ee1dc97e7"
+      "previous_hash": "f48aa9f5ff23301def9da00631786badbe3b43a9d355686a0268fce0ac9b2215"
     },
     {
       "source": {
@@ -1875,7 +1906,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://search.certifications.sba.gov:443/",
-        "elapsed_ms": 288,
+        "elapsed_ms": 696,
         "content_hash": "61b12b9cb165f2bd278eee2af8270fd883440ccaf774748937274989f170e510",
         "text_length": 25,
         "link_count": 0,
@@ -1908,8 +1939,8 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.nmad.dca.nm.gov/",
-        "elapsed_ms": 284,
-        "content_hash": "7e8aebdbfc6ed0dde75d6ddecbaa9a0ff59b5f0eb2e02773293d5ce998ab1c9b",
+        "elapsed_ms": 379,
+        "content_hash": "0fbfc913c60769e5dee8bc01ff6c74b49b8be1dad281bac0cb3e5e65e0dfb1fe",
         "text_length": 1783,
         "link_count": 90,
         "candidates": [
@@ -1925,7 +1956,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "d5155c4727e96867a40f47c90f7e09cd01a3c7bb50055f62026accef894e3218"
+      "previous_hash": "7e8aebdbfc6ed0dde75d6ddecbaa9a0ff59b5f0eb2e02773293d5ce998ab1c9b"
     },
     {
       "source": {
@@ -1983,15 +2014,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://tcataos.org/calls-for-submission/",
-        "elapsed_ms": 916,
-        "content_hash": "40c68fbdcfe7c376d0d261357f5f070d2b072136edf6692b722acdaadf4afce0",
-        "text_length": 6306,
+        "elapsed_ms": 922,
+        "content_hash": "5a62d73bbfbf95f4a3efe89c2e7923961f7968f1c90af624271ecdd00fbb27e7",
+        "text_length": 6311,
         "link_count": 102,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "0f13e31af0fd53387edc54856dedeeb33b442f3b7b28cf2dfc0fa51118633547"
+      "previous_hash": "40c68fbdcfe7c376d0d261357f5f070d2b072136edf6692b722acdaadf4afce0"
     },
     {
       "source": {
@@ -2017,7 +2048,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://armitchellmuseum.com/resonance",
-        "elapsed_ms": 518,
+        "elapsed_ms": 519,
         "content_hash": "ad1ea4e651613720aaee3c0eae0b9f97a00f6225a7ac9ec00c05d5325003b9e2",
         "text_length": 2412,
         "link_count": 82,
@@ -2051,7 +2082,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://taosarts.org/",
-        "elapsed_ms": 799,
+        "elapsed_ms": 335,
         "content_hash": "87d7ea32e46633b15b3b78a6638d5ac182186d7f031a6e413b0b3d1c58926546",
         "text_length": 2222,
         "link_count": 42,
@@ -2087,10 +2118,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://southwestcontemporary.com/classifieds/",
-        "elapsed_ms": 188,
-        "content_hash": "f8dd4deae6e83f5d4c02d099749dc644dddc0228d80b2b9230eb46194f98969e",
-        "text_length": 3555,
-        "link_count": 125,
+        "elapsed_ms": 260,
+        "content_hash": "0a02484df828a964616f766cd505fbb0456048fb030bba88c42316ce7b5cc427",
+        "text_length": 3432,
+        "link_count": 124,
         "candidates": [
           {
             "title": "Residency Call for Artists in Residence: Taliesin West December 31, 2026 October 5, 2026",
@@ -2148,20 +2179,12 @@
             "matched_terms": [
               "call for artists"
             ]
-          },
-          {
-            "title": "Call for Artists RFQ: Plains Conservation Center, Prairie Wetland Laboratory, Aurora, CO December 2, 2026 November 4, 2026",
-            "url": "https://southwestcontemporary.com/classifieds/rfq-plains-conservation-center-prairie-wetland-laboratory-aurora-co/",
-            "score": 6,
-            "matched_terms": [
-              "call for artists"
-            ]
           }
         ],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "f553f59acfb739031efb3fe5be2d19b2a57383b4bbd9cbf66323b8ceb2ed91d4"
+      "previous_hash": "f8dd4deae6e83f5d4c02d099749dc644dddc0228d80b2b9230eb46194f98969e"
     },
     {
       "source": {
@@ -2187,15 +2210,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://newmexicowomeninthearts.org/artist-registry-sign-up/",
-        "elapsed_ms": 3449,
-        "content_hash": "4249c1cee6937244ccf098a4103d4d4fc2d7121f2ea89bf391bae27a0210c5ff",
-        "text_length": 7757,
+        "elapsed_ms": 400,
+        "content_hash": "6d05ffc19317f57585087df0a2b8087e5465cdf4be085bdcad5904c1e2dd66af",
+        "text_length": 7755,
         "link_count": 73,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "d32aa4ff54f9729acc506a06a7ced5893d09a4bd45d27e6becfac3d5a14d41ac"
+      "previous_hash": "4249c1cee6937244ccf098a4103d4d4fc2d7121f2ea89bf391bae27a0210c5ff"
     },
     {
       "source": {
@@ -2222,7 +2245,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.highroadnewmexico.com/",
-        "elapsed_ms": 249,
+        "elapsed_ms": 207,
         "content_hash": "b742eef88e68b01ce66b407aeddc319516a59dc6a839bd42cff36285a7fe057a",
         "text_length": 3383,
         "link_count": 128,
@@ -2256,15 +2279,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.newmexicoartistdirectory.com/",
-        "elapsed_ms": 131,
-        "content_hash": "e66d5823f56e2f08e27bfe2f6a78fe5ad79a748c2a1bf1bdefb5eaa251a8951f",
+        "elapsed_ms": 313,
+        "content_hash": "b4c6d63cc0cb33caa256ca4b7153a471d34f1edbeedc740b80de80542868ab1e",
         "text_length": 3616,
         "link_count": 104,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "34f660454791ec88f5af3cc84994e804d05dc42db0d735d07ca219fa6c289f4b"
+      "previous_hash": "e66d5823f56e2f08e27bfe2f6a78fe5ad79a748c2a1bf1bdefb5eaa251a8951f"
     },
     {
       "source": {
@@ -2291,15 +2314,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://focoma.org/directory/artists",
-        "elapsed_ms": 124,
-        "content_hash": "c7ef66f9fd73be778e753b1ccdeb47de081f8fd0ec1c6ede96aaf074eac0cea4",
-        "text_length": 9919,
-        "link_count": 218,
+        "elapsed_ms": 256,
+        "content_hash": "ec5e20f5e48ca3f28de2fec21cd58c90c0a4543990d84e6a9df245e59d4182bd",
+        "text_length": 8812,
+        "link_count": 204,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "0333e9c5a43676d6837e7d62ae8996d3a660046022eb1a98fa1def1938c19d9f"
+      "previous_hash": "c7ef66f9fd73be778e753b1ccdeb47de081f8fd0ec1c6ede96aaf074eac0cea4"
     },
     {
       "source": {
@@ -2325,22 +2348,11 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://opportunities.wearecreativewest.org/",
-        "elapsed_ms": 487,
-        "content_hash": "d15654819d47ec7edc3b1b5340196b283bccf3b1cbb1c0300731e2186f3fb066",
-        "text_length": 2642,
+        "elapsed_ms": 1394,
+        "content_hash": "d3c18fd77f945dc0b4e15ca2234a2a1cf52b7628005c8cde0e6576714b4eaee3",
+        "text_length": 2693,
         "link_count": 50,
         "candidates": [
-          {
-            "title": "Exhibition THE BIG BITE: A Call for Artists Who Go For It Denver, Colorado Application fee: $34",
-            "url": "https://opportunities.wearecreativewest.org/opportunity/18357/CAFE",
-            "score": 9,
-            "matched_terms": [
-              "application fee",
-              "call for artists",
-              "Colorado",
-              "exhibition"
-            ]
-          },
           {
             "title": "Public Art Archive\u2122",
             "url": "https://publicartarchive.org/",
@@ -2354,7 +2366,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "5785e062175b2f33d89bba5a14e99d9f2f80798bf851d562a22efc7443b3ae85"
+      "previous_hash": "d15654819d47ec7edc3b1b5340196b283bccf3b1cbb1c0300731e2186f3fb066"
     },
     {
       "source": {
@@ -2381,7 +2393,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.callforentry.org/public-art/",
-        "elapsed_ms": 900,
+        "elapsed_ms": 865,
         "content_hash": "e95997c6d07eb13d1da77ae15767ab12c8c0010d752f4bd19acf1c48428b9075",
         "text_length": 4133,
         "link_count": 62,
@@ -2436,10 +2448,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.zapplication.org/",
-        "elapsed_ms": 916,
-        "content_hash": "dce96d459fd6455cbc66cdd7ac16b176c1f0ac266033d9be53b927a5f0a12dec",
-        "text_length": 39766,
-        "link_count": 903,
+        "elapsed_ms": 936,
+        "content_hash": "810cc1a68345bd48bf5a2eca4d11c543ca43f41c35d90f19cf2169e4eb8da7bf",
+        "text_length": 40157,
+        "link_count": 909,
         "candidates": [
           {
             "title": "Ann Arbor State Street District Art Fair 2027 - Artist Application",
@@ -2480,7 +2492,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "409a9215447ad4d12c147ae214bf95ee42bfb107bfb8f25bcc596546e331296c"
+      "previous_hash": "dce96d459fd6455cbc66cdd7ac16b176c1f0ac266033d9be53b927a5f0a12dec"
     },
     {
       "source": {
@@ -2507,9 +2519,9 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://explore.publicartarchive.org/submission-form/",
-        "elapsed_ms": 1152,
-        "content_hash": "afc883efd53321fcd64b91703c1847bb1283b2dc2f5d4ccdbfbe8ae45f00c1be",
-        "text_length": 9170,
+        "elapsed_ms": 862,
+        "content_hash": "e2159947efd0be67cbfdccb3cced21575cfc55db509126a0cd5e3e2c29023b60",
+        "text_length": 9174,
         "link_count": 64,
         "candidates": [
           {
@@ -2543,7 +2555,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "0b27421e0dbcd3f8a176e8529bc1febb93abc72cdf669503dd41ee7318f5c276"
+      "previous_hash": "afc883efd53321fcd64b91703c1847bb1283b2dc2f5d4ccdbfbe8ae45f00c1be"
     },
     {
       "source": {
@@ -2569,15 +2581,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://artistcommunities.org/directory",
-        "elapsed_ms": 89,
-        "content_hash": "a3adc7a26a0c93c787173786e3a314364467eb46ee18c8796c00d50170f3b9f3",
-        "text_length": 4208,
-        "link_count": 124,
+        "elapsed_ms": 257,
+        "content_hash": "f6dc792da5839da0fa9dbba041cf7eb26106e5dc882422fe3ec1b6dc8981872f",
+        "text_length": 4181,
+        "link_count": 123,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "f6dc792da5839da0fa9dbba041cf7eb26106e5dc882422fe3ec1b6dc8981872f"
+      "previous_hash": "a3adc7a26a0c93c787173786e3a314364467eb46ee18c8796c00d50170f3b9f3"
     },
     {
       "source": {
@@ -2604,21 +2616,11 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://resartis.org/open-calls/",
-        "elapsed_ms": 2930,
-        "content_hash": "793d80d7cde363c003469a89d721abb76d8702c614749e75a9022fc126ecdc84",
-        "text_length": 34015,
-        "link_count": 742,
+        "elapsed_ms": 2901,
+        "content_hash": "031c1b1d39d1ac5c049503ac3ee17e0144562bc78a668ef1b46af043d9c6c14a",
+        "text_length": 36328,
+        "link_count": 784,
         "candidates": [
-          {
-            "title": "chilkoot-trail-artist-residency-call-for-artists",
-            "url": "https://resartis.org/open-call/chilkoot-trail-artist-residency-call-for-artists/",
-            "score": 14,
-            "matched_terms": [
-              "artist residency",
-              "call for artists",
-              "open call"
-            ]
-          },
           {
             "title": "good-hart-artist-residency-open-call-for-residencies-in-2027-and-early-2028",
             "url": "https://resartis.org/open-call/good-hart-artist-residency-open-call-for-residencies-in-2027-and-early-2028/",
@@ -2666,26 +2668,8 @@
             ]
           },
           {
-            "title": "artist-residency-apply-now",
-            "url": "https://resartis.org/open-call/artist-residency-apply-now/",
-            "score": 11,
-            "matched_terms": [
-              "artist residency",
-              "open call"
-            ]
-          },
-          {
             "title": "artist-residency-in-hainan-china",
             "url": "https://resartis.org/open-call/artist-residency-in-hainan-china/",
-            "score": 11,
-            "matched_terms": [
-              "artist residency",
-              "open call"
-            ]
-          },
-          {
-            "title": "curate-your-own-artist-residency-at-studio-luce-guatemala",
-            "url": "https://resartis.org/open-call/curate-your-own-artist-residency-at-studio-luce-guatemala/",
             "score": 11,
             "matched_terms": [
               "artist residency",
@@ -2713,6 +2697,15 @@
           {
             "title": "guatemalan-artist-residency-black-sand-beaches",
             "url": "https://resartis.org/open-call/guatemalan-artist-residency-black-sand-beaches/",
+            "score": 11,
+            "matched_terms": [
+              "artist residency",
+              "open call"
+            ]
+          },
+          {
+            "title": "gullo-gard-artist-residency-a-residency-by-skogshyddan-air",
+            "url": "https://resartis.org/open-call/gullo-gard-artist-residency-a-residency-by-skogshyddan-air/",
             "score": 11,
             "matched_terms": [
               "artist residency",
@@ -2765,8 +2758,26 @@
             ]
           },
           {
+            "title": "onview-artist-residency-program-june-september-2027",
+            "url": "https://resartis.org/open-call/onview-artist-residency-program-june-september-2027/",
+            "score": 11,
+            "matched_terms": [
+              "artist residency",
+              "open call"
+            ]
+          },
+          {
             "title": "open-call-for-international-artists-2027-kulturfactory-international-artist-residency-in-italy",
             "url": "https://resartis.org/open-call/open-call-for-international-artists-2027-kulturfactory-international-artist-residency-in-italy/",
+            "score": 11,
+            "matched_terms": [
+              "artist residency",
+              "open call"
+            ]
+          },
+          {
+            "title": "parenting-artist-residency-2027",
+            "url": "https://resartis.org/open-call/parenting-artist-residency-2027/",
             "score": 11,
             "matched_terms": [
               "artist residency",
@@ -2819,8 +2830,8 @@
             ]
           },
           {
-            "title": "ucross-fall-2027-artist-residency",
-            "url": "https://resartis.org/open-call/ucross-fall-2027-artist-residency/",
+            "title": "the-road-to-elefsina-8-day-intensive-artist-residency-on-the-mysteries-of-art-in-athens-elefsina-2",
+            "url": "https://resartis.org/open-call/the-road-to-elefsina-8-day-intensive-artist-residency-on-the-mysteries-of-art-in-athens-elefsina-2/",
             "score": 11,
             "matched_terms": [
               "artist residency",
@@ -2831,7 +2842,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      "previous_hash": "793d80d7cde363c003469a89d721abb76d8702c614749e75a9022fc126ecdc84"
     },
     {
       "source": {
@@ -2857,8 +2868,8 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://creative-capital.org/artist-resources/",
-        "elapsed_ms": 196,
-        "content_hash": "32e383db7aa16996739d6fccf6441d5c7cb0f19582494e16108b0a0c0c41de64",
+        "elapsed_ms": 250,
+        "content_hash": "2803784dd3f2312e3894901a571f716effedca845a1966b7ae1f7202e43953d3",
         "text_length": 4875,
         "link_count": 62,
         "candidates": [
@@ -2874,7 +2885,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "d5494e927b31340f85c07b04ef0ee7a9f643fa09749a682f947d16771a605bac"
+      "previous_hash": "32e383db7aa16996739d6fccf6441d5c7cb0f19582494e16108b0a0c0c41de64"
     },
     {
       "source": {
@@ -2932,9 +2943,9 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://edd.newmexico.gov/grants/cid-grants/",
-        "elapsed_ms": 3145,
-        "content_hash": "11c14150d18d8177668693c2a024a6ed05a6fc6192cb5d26a4911bb3a27314a5",
-        "text_length": 36966,
+        "elapsed_ms": 2690,
+        "content_hash": "2d5d1da209e9a2eddee265a4924f442cb38b2de6052d543ed881130279931555",
+        "text_length": 36942,
         "link_count": 183,
         "candidates": [
           {
@@ -3036,7 +3047,7 @@
         ],
         "error": ""
       },
-      "change_status": "unchanged",
+      "change_status": "changed",
       "previous_hash": "11c14150d18d8177668693c2a024a6ed05a6fc6192cb5d26a4911bb3a27314a5"
     },
     {
@@ -3061,7 +3072,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://sccfcolorado.org/for-grantseekers/grants/",
-        "elapsed_ms": 171,
+        "elapsed_ms": 358,
         "content_hash": "a4457e221bc11bdbc0e32765a4771f394a0bd1ca26c82c581cc934241be1bd0d",
         "text_length": 2917,
         "link_count": 32,
@@ -3085,8 +3096,8 @@
         ],
         "error": ""
       },
-      "change_status": "changed",
-      "previous_hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      "change_status": "unchanged",
+      "previous_hash": "a4457e221bc11bdbc0e32765a4771f394a0bd1ca26c82c581cc934241be1bd0d"
     },
     {
       "source": {
@@ -3110,7 +3121,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.taoscf.org/grants/impact/",
-        "elapsed_ms": 374,
+        "elapsed_ms": 490,
         "content_hash": "94195baa68b26e40de0df29ab4dfc2d3dd5f3a8c907bdda2a3a601471535a693",
         "text_length": 9778,
         "link_count": 122,
@@ -3143,8 +3154,8 @@
         ],
         "error": ""
       },
-      "change_status": "changed",
-      "previous_hash": "dd1706a20c8cfb2c8f05298fc08ad10b118a4109be6bb85c5f5da799639f1d84"
+      "change_status": "unchanged",
+      "previous_hash": "94195baa68b26e40de0df29ab4dfc2d3dd5f3a8c907bdda2a3a601471535a693"
     },
     {
       "source": {
@@ -3168,7 +3179,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://boettcherfoundation.org/grantmaking/",
-        "elapsed_ms": 196,
+        "elapsed_ms": 244,
         "content_hash": "d3ad3db93ba69f4e7f4c5e39f0c817e4e6f2c8e79a89d65970fb9b785450ae06",
         "text_length": 25275,
         "link_count": 79,
@@ -3262,7 +3273,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://danielsfund.org/our-work/grants/",
-        "elapsed_ms": 72,
+        "elapsed_ms": 344,
         "content_hash": "3e76b68f73085d3c1d920ae9bdcf15bcb8a48bbef0ca4f1ada3fcc8bad9f196b",
         "text_length": 12244,
         "link_count": 109,
@@ -3327,8 +3338,8 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://coloradohealth.org/funding",
-        "elapsed_ms": 123,
-        "content_hash": "e54cd53ab3089e7ea1df50dab408927517654fd76b9d875503a36d22d6aeaec2",
+        "elapsed_ms": 248,
+        "content_hash": "dce798d4e7098dcef99340e5dcc6044f6865c997ff13c84ca49d119883e474e7",
         "text_length": 14926,
         "link_count": 105,
         "candidates": [
@@ -3370,7 +3381,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "6b74592a7da847ef0cc98215875bc8a46c57313b73293ddd79ae2bd5c232f89a"
+      "previous_hash": "e54cd53ab3089e7ea1df50dab408927517654fd76b9d875503a36d22d6aeaec2"
     },
     {
       "source": {
@@ -3394,15 +3405,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.coloradotrust.org/grantees/",
-        "elapsed_ms": 145,
-        "content_hash": "f61a37ec7795fc56ad62eb96d5c328edab1b43d8b7be51ea0fd9d0c7b2b47101",
-        "text_length": 3953,
-        "link_count": 80,
+        "elapsed_ms": 161,
+        "content_hash": "6ab836a0575b1c50d5bbd87b72b2de27cd691cfb3f33338fbac2a6b77a1e2b74",
+        "text_length": 4131,
+        "link_count": 75,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "64f9d9b2badea50a3e830d988411002e5863ec8bd380a9ef718de159cf8752e2"
+      "previous_hash": "f61a37ec7795fc56ad62eb96d5c328edab1b43d8b7be51ea0fd9d0c7b2b47101"
     },
     {
       "source": {
@@ -3426,7 +3437,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.trinidadstate.edu/scholarships/index.html",
-        "elapsed_ms": 206,
+        "elapsed_ms": 196,
         "content_hash": "71e90f9bfef9c18a9373be96b0047b8817ab089d5717e1b9c7e1ad6cb92db9a7",
         "text_length": 10623,
         "link_count": 129,
@@ -3458,10 +3469,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://hed.nm.gov/financial-aid/scholarships",
-        "elapsed_ms": 636,
-        "content_hash": "4e09c1dbce85d40677b80a8c620cd2c9c8145838597e6ff7648de86a780eb5b6",
-        "text_length": 5622,
-        "link_count": 179,
+        "elapsed_ms": 632,
+        "content_hash": "9946d1f28709ec67f81d8cedb9e4d5af8ce076b2f331afdad9f64d147ce6db21",
+        "text_length": 5655,
+        "link_count": 180,
         "candidates": [
           {
             "title": "New Mexico Lottery Scholarship",
@@ -3574,7 +3585,7 @@
         ],
         "error": ""
       },
-      "change_status": "unchanged",
+      "change_status": "changed",
       "previous_hash": "4e09c1dbce85d40677b80a8c620cd2c9c8145838597e6ff7648de86a780eb5b6"
     },
     {
@@ -3598,7 +3609,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://abqcf.org/scholarships/",
-        "elapsed_ms": 1755,
+        "elapsed_ms": 1240,
         "content_hash": "ebf522c48df6f8defaae4be0c9ae77dbedf35ba194ef4459349bce4ac4904581",
         "text_length": 10166,
         "link_count": 373,
@@ -3679,8 +3690,8 @@
         ],
         "error": ""
       },
-      "change_status": "changed",
-      "previous_hash": "8cca91f37b39ca0febb9d9a11da539ef0b3760ad6548de984896c2241f9f873a"
+      "change_status": "unchanged",
+      "previous_hash": "ebf522c48df6f8defaae4be0c9ae77dbedf35ba194ef4459349bce4ac4904581"
     },
     {
       "source": {
@@ -3704,7 +3715,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.foundationforcontemporaryarts.org/grants/emergency-grants/",
-        "elapsed_ms": 459,
+        "elapsed_ms": 405,
         "content_hash": "abb590a79a505b7ab9f3088ad2924f418b5f1eba18381c757412889438fb3a8d",
         "text_length": 4472,
         "link_count": 119,
@@ -3875,8 +3886,8 @@
         ],
         "error": ""
       },
-      "change_status": "changed",
-      "previous_hash": "3e89258d8dcce87ba8feeab346a1d18149932af93f70b41a21d360f9aaef615d"
+      "change_status": "unchanged",
+      "previous_hash": "abb590a79a505b7ab9f3088ad2924f418b5f1eba18381c757412889438fb3a8d"
     },
     {
       "source": {
@@ -3899,8 +3910,8 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.pkf.org/how-to-apply/",
-        "elapsed_ms": 260,
-        "content_hash": "b7c7514c6cd5b7c3adc08fc43f772db2cd8dbfd508ef95fa0353c16243fb9c8e",
+        "elapsed_ms": 267,
+        "content_hash": "5b54140fa43e2d435ecd826398e68c28eabbb71bcf92cadb93c38fe0a5134998",
         "text_length": 20042,
         "link_count": 43,
         "candidates": [
@@ -3950,7 +3961,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "16896b51483815b656902c0da450d8f91ed66adb59f6d405ae12eefa8bdb611c"
+      "previous_hash": "b7c7514c6cd5b7c3adc08fc43f772db2cd8dbfd508ef95fa0353c16243fb9c8e"
     },
     {
       "source": {
@@ -3973,7 +3984,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.dreamspring.org/sba-community-advantage-loan",
-        "elapsed_ms": 131,
+        "elapsed_ms": 378,
         "content_hash": "3c01afc3884845870efc6c9203b3c7a30569555ace7931be3b468f982178d31f",
         "text_length": 5387,
         "link_count": 68,
@@ -4014,10 +4025,10 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://coloradoenterprisefund.org/loans/",
-        "elapsed_ms": 400,
-        "content_hash": "fd0a03bd3e2db1331cdb509a3ed5437562359d7eb98792e9d926a0610869e13e",
-        "text_length": 2455,
-        "link_count": 56,
+        "elapsed_ms": 668,
+        "content_hash": "d0697a1d5f4a82d5491cbcf048b309bab30cb0cd00d3c1239488bfe872f270e3",
+        "text_length": 2423,
+        "link_count": 55,
         "candidates": [
           {
             "title": "New Markets Tax Credit",
@@ -4030,7 +4041,7 @@
         ],
         "error": ""
       },
-      "change_status": "unchanged",
+      "change_status": "changed",
       "previous_hash": "fd0a03bd3e2db1331cdb509a3ed5437562359d7eb98792e9d926a0610869e13e"
     },
     {
@@ -4054,7 +4065,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://aofund.org/state-licenses-disclosures-and-programs/",
-        "elapsed_ms": 450,
+        "elapsed_ms": 380,
         "content_hash": "30847ea4cd00aa38462139f180c57bae59d3c6433efc5e8bab2b7abcf51ce77d",
         "text_length": 3675,
         "link_count": 73,
@@ -4078,8 +4089,8 @@
         ],
         "error": ""
       },
-      "change_status": "changed",
-      "previous_hash": "a304e9ef231bf3265e16e915c55b98eada3c0013336abfa66aaf53feeab7bf6a"
+      "change_status": "unchanged",
+      "previous_hash": "30847ea4cd00aa38462139f180c57bae59d3c6433efc5e8bab2b7abcf51ce77d"
     },
     {
       "source": {
@@ -4131,7 +4142,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://destinationcolorado.com/destination/trinidad/",
-        "elapsed_ms": 401,
+        "elapsed_ms": 535,
         "content_hash": "66e5f9f98ea4a93f487a2df7f663c7fa966776a95587de2080b9ad34e6264c20",
         "text_length": 4721,
         "link_count": 59,
@@ -4163,7 +4174,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://shulertheater.com/rentaltech/",
-        "elapsed_ms": 1112,
+        "elapsed_ms": 982,
         "content_hash": "8f9fa3767200df7d30805f1543d02a8b9d12c1e614e15acd236be0240d4c01cb",
         "text_length": 4361,
         "link_count": 16,
@@ -4205,7 +4216,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.mainstreetlive.org/venue",
-        "elapsed_ms": 112,
+        "elapsed_ms": 325,
         "content_hash": "d247bf9e5e771d08165be3433c5d65df73087af98911f6fd6eada7554a0fcb25",
         "text_length": 1876,
         "link_count": 2,
@@ -4237,7 +4248,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.fcpalaveta.org/bookthetheater",
-        "elapsed_ms": 499,
+        "elapsed_ms": 538,
         "content_hash": "ced14429ca136462a3ab5adcd06478a28faa8ae362f507b9d3cd6d1c2a2c570b",
         "text_length": 1640,
         "link_count": 47,
@@ -4289,15 +4300,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://cucharamountainpark.org/pages/facility-rental",
-        "elapsed_ms": 232,
-        "content_hash": "cda5e44441399dd0ef78b68a9d7258590744675f654f7997c089663b5668eed5",
+        "elapsed_ms": 352,
+        "content_hash": "c1f77ba545d9989cbf893b3b7212cc5061565334bc2079d48db4ee7c0bdcb7ae",
         "text_length": 4370,
         "link_count": 171,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "b13763f0dd36419951631d4ad61a90c927ea55f41db2ea35e34e3f20c243d213"
+      "previous_hash": "cda5e44441399dd0ef78b68a9d7258590744675f654f7997c089663b5668eed5"
     }
   ]
 }

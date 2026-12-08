@@ -1,6 +1,6 @@
 # Listing Keyword Sweep
 
-Generated: 2026-12-01
+Generated: 2026-12-08
 
 This is a review queue. Source-page terms improve directory search only after the generated index change is reviewed and merged.
 
@@ -11,29 +11,23 @@ This is a review queue. Source-page terms improve directory search only after th
 - Distinct source URLs: 426
 - URLs selected this run: 120
 - URLs checked: 120
-- URL checks needing attention: 38
-- Listing keyword sets changed: 1
-- Source-derived keyword sets changed: 4
+- URL checks needing attention: 53
+- Listing keyword sets changed: 0
+- Source-derived keyword sets changed: 0
 - Entries with blocked inferences: 21
 - Misleading inferred keywords blocked: 23
 
 ## Status
 
 - checked: 321
-- checked_no_name_match: 950
-- fetch_error: 38
+- checked_no_name_match: 946
+- fetch_error: 54
 - no_source: 173
-- source_unavailable: 25
+- source_unavailable: 13
 
 ## Proposed Keyword Changes
 
-### Main Street LIVE (Trinidad, Las Animas)
-
-- Status: checked
-- Add: workshop
-- Remove: None
-- Public page: https://www.mainstreetlive.org/
-
+No keyword changes were proposed.
 
 ## Blocked Inferences
 
@@ -65,17 +59,31 @@ This is a review queue. Source-page terms improve directory search only after th
 - https://aguilarcountrycottages.com: <urlopen error [Errno -2] Name or service not known>
 - https://aguilarstation.com: <urlopen error [Errno -2] Name or service not known>
 - https://anchormotelandcottages.com/: <urlopen error [Errno -5] No address associated with hostname>
-- https://angelfirechamber.org/business/angel-fire-resort-2/: HTTP 404
-- https://angelfirechamber.org/business/angel-fire-rv-resort/: HTTP 404
-- https://angelfirechamber.org/business/bobcat-pass-wilderness-adventures/: HTTP 404
-- https://angelfirechamber.org/business/category/dining/: HTTP 404
-- https://angelfirechamber.org/business/category/gift-shops/: HTTP 404
-- https://angelfirechamber.org/business/hotels-motels-lodges/: HTTP 404
-- https://angelfirechamber.org/business/laguna-vista/: HTTP 404
-- https://angelfirechamber.org/business/longhorn-lodge/: HTTP 404
-- https://angelfirechamber.org/business/mountain-sports-of-angel-fire/: HTTP 404
-- https://angelfirechamber.org/business/music-from-angel-fire/: HTTP 404
-- https://angelfirechamber.org/business/road-runner-tours-ltd/: HTTP 404
+- https://angelfirechamber.org/business/angel-fire-resort-2/: <urlopen error timed out>
+- https://angelfirechamber.org/business/angel-fire-rv-resort/: <urlopen error timed out>
+- https://angelfirechamber.org/business/bobcat-pass-wilderness-adventures/: <urlopen error timed out>
+- https://angelfirechamber.org/business/brenda-johnsons-property-management/: <urlopen error timed out>
+- https://angelfirechamber.org/business/category/artists-galleries-studios/: <urlopen error timed out>
+- https://angelfirechamber.org/business/category/dining/: <urlopen error timed out>
+- https://angelfirechamber.org/business/category/gift-shops/: <urlopen error timed out>
+- https://angelfirechamber.org/business/cottams-of-angel-fire/: <urlopen error timed out>
+- https://angelfirechamber.org/business/hotels-motels-lodges/: <urlopen error timed out>
+- https://angelfirechamber.org/business/laguna-vista/: <urlopen error timed out>
+- https://angelfirechamber.org/business/legends-grill/: <urlopen error timed out>
+- https://angelfirechamber.org/business/longhorn-lodge/: <urlopen error timed out>
+- https://angelfirechamber.org/business/morning-star-restaurant/: <urlopen error timed out>
+- https://angelfirechamber.org/business/mountain-sports-of-angel-fire/: <urlopen error timed out>
+- https://angelfirechamber.org/business/music-from-angel-fire/: <urlopen error timed out>
+- https://angelfirechamber.org/business/new-mexico-river-adventures/: <urlopen error timed out>
+- https://angelfirechamber.org/business/par-grill/: <urlopen error timed out>
+- https://angelfirechamber.org/business/ponce-de-leon-creations/: <urlopen error timed out>
+- https://angelfirechamber.org/business/road-runner-tours-ltd/: <urlopen error timed out>
+- https://angelfirechamber.org/business/snowball-lodge-llc/: <urlopen error timed out>
+- https://angelfirechamber.org/business/taos-mountain-cabinets-and-doors/: <urlopen error timed out>
+- https://angelfirechamber.org/business/the-trailhead-ski-shop/: <urlopen error timed out>
+- https://angelfirechamber.org/business/the-village-haus/: <urlopen error timed out>
+- https://angelfirechamber.org/business/wende-woolley-photography/: <urlopen error timed out>
+- https://binford-bellstudio.blogspot.com: HTTP 429
 - https://boom-noodles.com: HTTP 404
 - https://c1btrueorganics.com/: <urlopen error [Errno -5] No address associated with hostname>
 - https://carlswansongallery.com: <urlopen error [Errno -2] Name or service not known>
@@ -94,6 +102,7 @@ This is a review queue. Source-page terms improve directory search only after th
 - https://theroyaltavern.simdif.com/upcoming_events%C2%A0.html: HTTP 404
 - https://www.bestwestern.com/en_US/book/hotels-in-walsenburg/best-western-rambler/propertyCode.06038.html: HTTP 403
 - https://www.cannacity.us/home: <urlopen error [Errno -2] Name or service not known>
+- https://www.lavetatheaterweb.org: HTTP 403
 - https://www.marketplacegallery.net: <urlopen error [Errno -2] Name or service not known>
 - https://www.mcdonalds.com/us/en-us/location/nm/raton/542-clayton-rd/6011.html?cid=RF:YXT:GMB::Clicks: HTTP 403
 - https://www.skinnysdinerandbar.com/: <urlopen error [Errno -2] Name or service not known>

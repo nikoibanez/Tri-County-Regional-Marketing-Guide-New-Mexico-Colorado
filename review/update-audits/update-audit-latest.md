@@ -1,6 +1,6 @@
 # Update Source Audit
 
-Generated: 2026-12-01
+Generated: 2026-12-08
 
 This report separates confirmed link failures from pages that merely block or confuse scripted checks.
 
@@ -9,8 +9,8 @@ This report separates confirmed link failures from pages that merely block or co
 - Records checked: 178
 - Web sources checked: 177
 - Confirmed broken or missing: 0
-- Normal-browser confirmation required: 2
-- Script-access limitations (not broken): 25
+- Normal-browser confirmation required: 1
+- Script-access limitations (not broken): 23
 - Offline field-check records: 1
 - Human approval required: 118
 
@@ -18,10 +18,10 @@ This report separates confirmed link failures from pages that merely block or co
 
 - access_blocked: 22
 - field_check: 1
-- http_error: 2
-- ok: 133
-- redirect: 17
-- tls_error: 3
+- ok: 135
+- redirect: 18
+- timeout: 1
+- tls_error: 1
 
 ## Confirmed Broken Or Missing
 
@@ -31,8 +31,7 @@ No checked web source is confirmed broken or missing.
 
 These pages are not classified as broken. A timeout, network problem, or temporary server response prevented a conclusive scripted check.
 
-- [KRTN Area Events](https://krtnradio.com/calendar/) - Colfax; events; http_error; HTTP Error 409: Conflict
-- [KRTN Enchanted Air Radio](https://krtnradio.com/wp/advertising/) - Colfax; events; http_error; HTTP Error 409: Conflict
+- [SHARE New Mexico](https://sharenm.org/) - Colfax; funding; timeout; The read operation timed out
 
 ## Script Access Limitations (Not Broken)
 
@@ -47,7 +46,6 @@ These are informational results, not broken-link findings. The page blocked scri
 - [Colorado Creates Grant](https://oedit.colorado.gov/colorado-creates-grant) - National; funding; access_blocked; HTTP Error 403: Forbidden
 - [Colorado OEDIT Programs and Funding](https://oedit.colorado.gov/programs-and-funding) - National; funding; access_blocked; HTTP Error 403: Forbidden
 - [Cuchara Chapel Scholarship](https://www.cucharachapel.org/scholarship/) - National; funding; tls_error; [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
-- [Grants.gov](https://www.grants.gov/search-grants) - National; funding; tls_error; [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)
 - [IFundWomen Grants](https://www.ifundwomen.com/grants/apply-for-grants) - National; funding; access_blocked; HTTP Error 403: Forbidden
 - [U.S. Economic Development Administration Funding Opportunities](https://www.eda.gov/funding/funding-opportunities) - National; funding; access_blocked; HTTP Error 403: Forbidden
 - [USDA Rural Development Programs and Services](https://www.rd.usda.gov/programs-services) - National; funding; access_blocked; HTTP Error 403: Forbidden
@@ -58,7 +56,6 @@ These are informational results, not broken-link findings. The page blocked scri
 - [Colorado Creative Industries](https://oedit.colorado.gov/colorado-creative-industries) - Regional; funding; access_blocked; HTTP Error 403: Forbidden
 - [Colorado Rural Jump-Start Program](https://oedit.colorado.gov/rural-jump-start-program) - Regional; funding; access_blocked; HTTP Error 403: Forbidden
 - [Folk and Traditional Arts Project Grant](https://oedit.colorado.gov/folk-and-traditional-arts-project-grant) - Regional; funding; access_blocked; HTTP Error 403: Forbidden
-- [Grants.gov](https://www.grants.gov/) - Regional; funding; tls_error; [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)
 - [USDA Rural Business Development Grants](https://www.rd.usda.gov/programs-services/business-programs/rural-business-development-grants) - Regional; funding; access_blocked; HTTP Error 403: Forbidden
 - [USDA Rural Microentrepreneur Assistance Program](https://www.rd.usda.gov/programs-services/business-programs/rural-microentrepreneur-assistance-program) - Regional; funding; access_blocked; HTTP Error 403: Forbidden
 - [USDA Value-Added Producer Grants](https://www.rd.usda.gov/programs-services/business-programs/value-added-producer-grants) - Regional; funding; access_blocked; HTTP Error 403: Forbidden

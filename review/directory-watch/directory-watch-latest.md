@@ -1,6 +1,6 @@
 # Weekly Directory Query Check
 
-Generated: 2026-12-01
+Generated: 2026-12-08
 
 Use this watcher to refresh public pending-update candidates. Do not merge candidates into the official directory until a human reviews the source page.
 
@@ -9,11 +9,11 @@ Use this watcher to refresh public pending-update candidates. Do not merge candi
 - Sources watched: 20
 - Pages checked: 36
 - Pages failed: 4
-- Listing-like candidates found: 407
-- Already represented in guide: 322
-- Possible new leads: 85
+- Listing-like candidates found: 414
+- Already represented in guide: 323
+- Possible new leads: 91
 - Priority new leads: 18
-- Low-confidence text leads: 67
+- Low-confidence text leads: 73
 
 ## Watch Sources
 
@@ -139,7 +139,7 @@ Fetch issues:
 - Source type: Tourism event calendar and submission source
 - Why watch: Primary Huerfano event calendar and submit-event route for Walsenburg, La Veta, Cuchara, and surrounding communities.
 - Pages checked: 2
-- Possible new leads: 5
+- Possible new leads: 10
 - Priority new leads: 0
 
 ### Town of La Veta Business Directory
@@ -157,7 +157,7 @@ Fetch issues:
 - Source type: Chamber member directory
 - Why watch: Countywide chamber source for business collaboration, member exposure, events, and local business updates.
 - Pages checked: 1
-- Possible new leads: 2
+- Possible new leads: 3
 - Priority new leads: 0
 
 ### Red River Chamber Member Spotlights
@@ -251,24 +251,30 @@ These came from directory page text rather than individual listing links. Review
 - Suite D - Colfax; Visit Angel Fire Dining and Catering; source page: https://visitangelfirenm.com/dining/
 - Within the Angel Fire Resort, 2nd floor - Colfax; Visit Angel Fire Dining and Catering; source page: https://visitangelfirenm.com/dining/
 - 123’s - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
-- 82ND GARDNER CHUCKWAGON DINNER - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
-- Annual Holiday Bell Ringing in La Veta - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - Become a Member - Huerfano; Huerfano County Chamber Directory; source page: https://www.chamber.huerfano.org/membership-directory
 - Contact Information - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
 - Danae's Diner - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
+- Deck the Table Centerpiece Class with Borrowed Blooms - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - Forms & Permits - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
 - Frequently Asked Questions - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
+- Gub Gub's - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
+- Kellen Goode Live at the Stokehouse - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - La Veta Flower Company - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
 - Marshal — Harold Willburn - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
-- Max Gomez - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - Member Directory | Connect Locally — huerfano county chamber of commerce - Huerfano; Huerfano County Chamber Directory; source page: https://www.chamber.huerfano.org/membership-directory
 - Mountain Oasis Designs - Huerfano; Wheelhouse Incubator Retailers; source page: https://www.wheelhouseincubator.org/our-retailers
 - Mountain Time Physical Therapy - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
-- MUSIC BY MIDI LIVE!!!! - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
+- Museum of Friends Art Sale, Extended Through February 24 - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - Off-Grid Hub’s Kampot Kitchen Pepper - Huerfano; Wheelhouse Incubator Retailers; source page: https://www.wheelhouseincubator.org/our-retailers
 - Office Hours - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
 - Shalawalla - Huerfano; Town of La Veta Business Directory; source page: https://townoflaveta-co.gov/business-directory/
-- The Rifters - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
+- Silver Eagles Band Live at the Stokehouse - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
+- SPACe Gift of Art Show & Holiday Bazaar - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
+- Spanish Peaks Arts Council Gallery - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
+- Storage - Huerfano; Huerfano County Chamber Directory; source page: https://www.chamber.huerfano.org/membership-directory
+- Tacos, Tequila & Trivia with SPLV at the Stokehouse - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
+- Tinsel & Twist: Legends Gala - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
+- Triple Nickel Band Live at the Stokehouse - Huerfano; Spanish Peaks Country Events and Submit-Event Routes; source page: https://spanishpeakscountry.com/spc-events/
 - (719) 846-9843 ext. 160 - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
 - An independent antiques stop on historic East Main Street. - Las Animas; LocalStash Trinidad; source page: https://localstash.com/colorado/towns/trinidad-co
 - Books & More - Las Animas; Visit Trinidad Business and Visitor Listings; source page: https://visittrinidadcolorado.com/shop/

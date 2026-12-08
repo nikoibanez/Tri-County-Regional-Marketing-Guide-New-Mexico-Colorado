@@ -1,26 +1,24 @@
 {
-  "generated_at": "2026-12-01T05:37:25+00:00",
+  "generated_at": "2026-12-08T04:05:37+00:00",
   "review_policy": "Automation may report page changes and candidate event links. A person must review dates, locations, costs, submission rules, and public wording before canonical event data changes.",
   "summary": {
     "sources": 15,
     "checked": 15,
-    "changed": 8,
+    "changed": 7,
     "new_baselines": 0,
-    "candidate_links": 6,
+    "candidate_links": 13,
     "confirmed_broken": 0,
     "script_access_limited": 0,
-    "check_failures": 1,
+    "check_failures": 0,
     "categories": {
       "events-calendars": 15
     },
     "status_counts": {
-      "http_error": 1,
-      "ok": 14
+      "ok": 15
     },
     "change_counts": {
-      "changed": 8,
-      "check_failed": 1,
-      "unchanged": 6
+      "changed": 7,
+      "unchanged": 8
     }
   },
   "results": [
@@ -50,7 +48,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.exploreraton.com/events",
-        "elapsed_ms": 171,
+        "elapsed_ms": 263,
         "content_hash": "e1d1356ff37a11efb2440800cec46ac33d75819c27e5496f8d1851f92f7327b8",
         "text_length": 3046,
         "link_count": 48,
@@ -75,8 +73,8 @@
         ],
         "error": ""
       },
-      "change_status": "changed",
-      "previous_hash": "e34fb617e0f2c51444e8981a3a6755f95fd123ff840a8f159e065294bc8fa8bc"
+      "change_status": "unchanged",
+      "previous_hash": "e1d1356ff37a11efb2440800cec46ac33d75819c27e5496f8d1851f92f7327b8"
     },
     {
       "source": {
@@ -104,15 +102,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://ratonmainstreet.org/events/",
-        "elapsed_ms": 715,
+        "elapsed_ms": 742,
         "content_hash": "50634654b235b2c92a377fd61d3eb20be00c2d643ce127027689e1974b0484b3",
         "text_length": 435,
         "link_count": 24,
         "candidates": [],
         "error": ""
       },
-      "change_status": "changed",
-      "previous_hash": "5887b929c551109eb89f6d5713b83972a0adafef32cee628f6d79fadf2b5a9dd"
+      "change_status": "unchanged",
+      "previous_hash": "50634654b235b2c92a377fd61d3eb20be00c2d643ce127027689e1974b0484b3"
     },
     {
       "source": {
@@ -137,13 +135,26 @@
         ]
       },
       "check": {
-        "status": "http_error",
-        "status_code": 409,
+        "status": "ok",
+        "status_code": 200,
         "final_url": "https://krtnradio.com/calendar/",
-        "error": "HTTP Error 409: Conflict",
-        "candidates": []
+        "elapsed_ms": 2423,
+        "content_hash": "acaf8f0335ebb199d04bcd23a9998a8607235b9a94151a0376a967522f1dec69",
+        "text_length": 7338,
+        "link_count": 92,
+        "candidates": [
+          {
+            "title": "The Events Calendar",
+            "url": "https://theeventscalendar.com/products/wordpress-events-calendar/?utm_medium=plugin-tec&utm_source=banner&utm_campaign=in-app",
+            "score": 3,
+            "matched_terms": [
+              "events calendar"
+            ]
+          }
+        ],
+        "error": ""
       },
-      "change_status": "check_failed",
+      "change_status": "changed",
       "previous_hash": "5a51fddffe9219d73a2e1ca2f3421de236de7bfdf5c8ba2bff61747c62310ea2"
     },
     {
@@ -172,7 +183,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://theratonian.com/calendar/",
-        "elapsed_ms": 102,
+        "elapsed_ms": 2680,
         "content_hash": "6fc12a0b32c8426a8aeefbf937ae6ad984614bf598f160eb20ddd702680594a8",
         "text_length": 305,
         "link_count": 2,
@@ -208,15 +219,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://visitangelfirenm.com/list-your-event/",
-        "elapsed_ms": 720,
-        "content_hash": "fc8a2b00e18e9addfa33113c9c9c927c01198680527fb420bcca34ed36b9038e",
-        "text_length": 3223,
+        "elapsed_ms": 1164,
+        "content_hash": "34a16ee116b6f9d018a299e975baf877f581b9bd933ad123eff6c7c0a3196e63",
+        "text_length": 3224,
         "link_count": 68,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "fb771f599e02c751269b1ad49a5c3680311531dfb0c9a226a171180a025d7157"
+      "previous_hash": "fc8a2b00e18e9addfa33113c9c9c927c01198680527fb420bcca34ed36b9038e"
     },
     {
       "source": {
@@ -244,8 +255,8 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://visittrinidadcolorado.com/resources-for-locals/submit-your-event/",
-        "elapsed_ms": 138,
-        "content_hash": "cb810901ee9676baac5bbaea519678e242cbbe33c23d90c1a6a9276bc04548ad",
+        "elapsed_ms": 327,
+        "content_hash": "8d65f289c1a3562794a2022396b9434804b78761915332b84c289fb80b3e4088",
         "text_length": 5670,
         "link_count": 95,
         "candidates": [
@@ -261,7 +272,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "d8c23c8103493e8b56e49eec59742215cc1bcf752e757d009d5942e5f710591f"
+      "previous_hash": "cb810901ee9676baac5bbaea519678e242cbbe33c23d90c1a6a9276bc04548ad"
     },
     {
       "source": {
@@ -289,15 +300,15 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://trinidadpubliclibrary.org/events/",
-        "elapsed_ms": 4059,
-        "content_hash": "d53937e84a4961aeae5630ce3a6fc856b02096739ae051cec388019013cdae5f",
-        "text_length": 6149,
+        "elapsed_ms": 231,
+        "content_hash": "6f81cc367b62a3afb335a73f5074c99a6417fff88ddbf24a7d2ed913d8840358",
+        "text_length": 6304,
         "link_count": 49,
         "candidates": [],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "62b936b8377a0d6fbc14d1c07c397909a1d044e9a07c66bb3faffd0e2d6f9dca"
+      "previous_hash": "d53937e84a4961aeae5630ce3a6fc856b02096739ae051cec388019013cdae5f"
     },
     {
       "source": {
@@ -325,7 +336,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.trinidadcreativedistrict.org/trinidad-creative-district-events",
-        "elapsed_ms": 77,
+        "elapsed_ms": 187,
         "content_hash": "bbb43e1b92da7cace75b06c712385f5178c21cc8454e6adffe5e063ed6827add",
         "text_length": 1548,
         "link_count": 25,
@@ -361,7 +372,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.mainstreetlive.org/",
-        "elapsed_ms": 260,
+        "elapsed_ms": 308,
         "content_hash": "ec28c8258ddafa8d5c66069b3f021161fd7dc6a179a290e721f260788348d69a",
         "text_length": 1523,
         "link_count": 16,
@@ -397,7 +408,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://extension.colostate.edu/las-animas/events/",
-        "elapsed_ms": 21,
+        "elapsed_ms": 115,
         "content_hash": "bf7768f01166727caa18d9cc5f502841f7e20ae18af6f1b543d36d3bb41c5e74",
         "text_length": 674,
         "link_count": 33,
@@ -433,11 +444,27 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://spanishpeakscountry.com/spc-events/",
-        "elapsed_ms": 55,
-        "content_hash": "624c792abe1a5a4cc0a1d0671e68d3d8b4c87d4bd1cdbc7ca8a1fc1575d9645d",
-        "text_length": 3370,
-        "link_count": 84,
+        "elapsed_ms": 155,
+        "content_hash": "d3bc92a538b9c874dee70c6944664b4a64cbbdc61549df26fa1129d48fd3c941",
+        "text_length": 5446,
+        "link_count": 85,
         "candidates": [
+          {
+            "title": "Open Mic Night with DJ K at the Stokehouse",
+            "url": "https://spanishpeakscountry.com/spc-event/open-mic-night-with-dj-k-at-the-stokehouse-2/",
+            "score": 4,
+            "matched_terms": [
+              "open mic"
+            ]
+          },
+          {
+            "title": "Open Mic Night with DJ K at the Stokehouse",
+            "url": "https://spanishpeakscountry.com/spc-event/open-mic-night-with-dj-k-at-the-stokehouse-3/",
+            "score": 4,
+            "matched_terms": [
+              "open mic"
+            ]
+          },
           {
             "title": "Submit an Event",
             "url": "https://spanishpeakscountry.com/spc-events/community/add/",
@@ -458,7 +485,7 @@
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "530059b1e37470a1253f77a24e2a71d67d04da5aef12f07d495d5e6b733a05ab"
+      "previous_hash": "624c792abe1a5a4cc0a1d0671e68d3d8b4c87d4bd1cdbc7ca8a1fc1575d9645d"
     },
     {
       "source": {
@@ -486,7 +513,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.chamber.huerfano.org/submit-an-event",
-        "elapsed_ms": 275,
+        "elapsed_ms": 178,
         "content_hash": "9f3f6c4a4b1781852d6d72c5f425818960d752ff1fef3c2ea11ff89d6e7c1d5d",
         "text_length": 862,
         "link_count": 33,
@@ -522,15 +549,32 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://huerfano.us/events/",
-        "elapsed_ms": 2696,
-        "content_hash": "6d6b00c483e0b4d388b8fb0113f0cc75e40ea2e3a13327586f49678f4661e389",
-        "text_length": 5182,
-        "link_count": 124,
-        "candidates": [],
+        "elapsed_ms": 967,
+        "content_hash": "101a00be00d3b51bef75575f035179c9ddb175a4fed9a676b750d1272de747e2",
+        "text_length": 5119,
+        "link_count": 123,
+        "candidates": [
+          {
+            "title": "Budget Workshop",
+            "url": "https://huerfano.us/event/budget-workshop/",
+            "score": 4,
+            "matched_terms": [
+              "workshop"
+            ]
+          },
+          {
+            "title": "Public Works Workshop",
+            "url": "https://huerfano.us/event/public-works-workshop-19/",
+            "score": 4,
+            "matched_terms": [
+              "workshop"
+            ]
+          }
+        ],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "b0ae1b2dddaf8038e6ef7cae4131f3017118556d0ada5afaedf3827ba0986f21"
+      "previous_hash": "6d6b00c483e0b4d388b8fb0113f0cc75e40ea2e3a13327586f49678f4661e389"
     },
     {
       "source": {
@@ -558,15 +602,32 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://lvpl.org/full-calendar/",
-        "elapsed_ms": 1408,
-        "content_hash": "788ddae1d0dd76d8ff22eb69fba03e996bcd0da13c623af96fcdd85ce9273b36",
-        "text_length": 3072,
+        "elapsed_ms": 1342,
+        "content_hash": "6896734f8dde47a55295f53f60a52bf9fef54fe4d9e3060f79677273f5e9b4df",
+        "text_length": 3227,
         "link_count": 130,
-        "candidates": [],
+        "candidates": [
+          {
+            "title": "Sangre De Cristo Vocal Arts Ensemble Christmas Concert Series",
+            "url": "https://lvpl.org/events/sangre-de-cristo-vocal-arts-ensemble-christmas-concert-series-2/",
+            "score": 4,
+            "matched_terms": [
+              "concert"
+            ]
+          },
+          {
+            "title": "Sangre De Cristo Vocal Arts Ensemble Christmas Concert Series",
+            "url": "https://lvpl.org/events/sangre-de-cristo-vocal-arts-ensemble-christmas-concert-series/",
+            "score": 4,
+            "matched_terms": [
+              "concert"
+            ]
+          }
+        ],
         "error": ""
       },
       "change_status": "changed",
-      "previous_hash": "c1da3bab7c9b2af2c26678745ebc1cf962e81c6ac97b533145192129f6213b9a"
+      "previous_hash": "788ddae1d0dd76d8ff22eb69fba03e996bcd0da13c623af96fcdd85ce9273b36"
     },
     {
       "source": {
@@ -594,7 +655,7 @@
         "status": "ok",
         "status_code": 200,
         "final_url": "https://www.lavetacreativedistrict.org/festivals-and-signature-events",
-        "elapsed_ms": 60,
+        "elapsed_ms": 257,
         "content_hash": "89e1855bda6969822ef3c6cff3df61f99a28fc48c294feaaf08005ef5205a916",
         "text_length": 4311,
         "link_count": 28,

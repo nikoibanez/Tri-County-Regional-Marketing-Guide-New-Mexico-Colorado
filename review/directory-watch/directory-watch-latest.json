@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-08",
   "config": "data/directory-watch-sources.json",
   "directory_files": [
     "data/directory_of_absolutely_everything.csv",
@@ -10,11 +10,11 @@
     "sources": 20,
     "pages_checked": 36,
     "pages_failed": 4,
-    "candidates": 407,
-    "already_in_guide": 322,
-    "possible_new_leads": 85,
+    "candidates": 414,
+    "already_in_guide": 323,
+    "possible_new_leads": 91,
     "priority_new_leads": 18,
-    "low_confidence_new_leads": 67
+    "low_confidence_new_leads": 73
   },
   "results": [
     {
@@ -33,7 +33,7 @@
             "status_code": 403,
             "final_url": "https://www.raton.info/business_directory.html",
             "content_type": "",
-            "elapsed_ms": 97,
+            "elapsed_ms": 182,
             "error": "HTTP Error 403: Forbidden"
           },
           "candidates": []
@@ -45,7 +45,7 @@
             "status_code": 403,
             "final_url": "https://www.raton.info/business-directory.html",
             "content_type": "",
-            "elapsed_ms": 24,
+            "elapsed_ms": 88,
             "error": "HTTP Error 403: Forbidden"
           },
           "candidates": []
@@ -68,7 +68,7 @@
             "status_code": 200,
             "final_url": "https://visitangelfirenm.com/all-listings/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 123,
+            "elapsed_ms": 1116,
             "error": ""
           },
           "candidates": [
@@ -398,7 +398,7 @@
             "status_code": 200,
             "final_url": "https://visitangelfirenm.com/dining/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 678,
+            "elapsed_ms": 1286,
             "error": ""
           },
           "candidates": [
@@ -789,7 +789,7 @@
             "status_code": 200,
             "final_url": "https://visitangelfirenm.com/catering/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 597,
+            "elapsed_ms": 1009,
             "error": ""
           },
           "candidates": [
@@ -921,7 +921,7 @@
             "status_code": 200,
             "final_url": "https://visitangelfirenm.com/shopping/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 85,
+            "elapsed_ms": 288,
             "error": ""
           },
           "candidates": [
@@ -1276,7 +1276,7 @@
             "status_code": 200,
             "final_url": "https://visitangelfirenm.com/stay/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 93,
+            "elapsed_ms": 282,
             "error": ""
           },
           "candidates": [
@@ -1336,7 +1336,7 @@
             "status_code": 200,
             "final_url": "https://www.exploreraton.com/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 254,
+            "elapsed_ms": 359,
             "error": ""
           },
           "candidates": []
@@ -1348,7 +1348,7 @@
             "status_code": 200,
             "final_url": "https://www.exploreraton.com/events",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 1217,
+            "elapsed_ms": 255,
             "error": ""
           },
           "candidates": []
@@ -1360,7 +1360,7 @@
             "status_code": 200,
             "final_url": "https://www.exploreraton.com/blog",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 1005,
+            "elapsed_ms": 166,
             "error": ""
           },
           "candidates": []
@@ -1383,7 +1383,7 @@
             "status_code": 200,
             "final_url": "https://visittrinidadcolorado.com/dine/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 149,
+            "elapsed_ms": 317,
             "error": ""
           },
           "candidates": [
@@ -1756,7 +1756,7 @@
             "status_code": 200,
             "final_url": "https://visittrinidadcolorado.com/stay/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 83,
+            "elapsed_ms": 192,
             "error": ""
           },
           "candidates": [
@@ -2093,7 +2093,7 @@
             "status_code": 200,
             "final_url": "https://visittrinidadcolorado.com/shop/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 101,
+            "elapsed_ms": 191,
             "error": ""
           },
           "candidates": [
@@ -2466,7 +2466,7 @@
             "status_code": 200,
             "final_url": "https://visittrinidadcolorado.com/resources-for-locals/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 104,
+            "elapsed_ms": 183,
             "error": ""
           },
           "candidates": [
@@ -2562,7 +2562,7 @@
             "status_code": 200,
             "final_url": "https://visittrinidadcolorado.com/upcoming-events/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 1888,
+            "elapsed_ms": 2669,
             "error": ""
           },
           "candidates": [
@@ -2593,7 +2593,7 @@
             "status_code": 200,
             "final_url": "https://visittrinidadcolorado.com/resources-for-locals/submit-your-event/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 2059,
+            "elapsed_ms": 220,
             "error": ""
           },
           "candidates": [
@@ -2671,7 +2671,7 @@
             "status_code": 200,
             "final_url": "https://visittrinidadcolorado.com/meetings-conventions/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 97,
+            "elapsed_ms": 204,
             "error": ""
           },
           "candidates": [
@@ -2702,7 +2702,7 @@
             "status_code": 200,
             "final_url": "https://visittrinidadcolorado.com/weddings/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 95,
+            "elapsed_ms": 186,
             "error": ""
           },
           "candidates": [
@@ -2744,7 +2744,7 @@
             "status_code": 200,
             "final_url": "https://localstash.com/colorado/towns/trinidad-co",
             "content_type": "text/html; charset=utf-8",
-            "elapsed_ms": 615,
+            "elapsed_ms": 668,
             "error": ""
           },
           "candidates": [
@@ -3027,7 +3027,7 @@
             "status_code": 200,
             "final_url": "https://weekender.pub/",
             "content_type": "text/html; charset=utf-8",
-            "elapsed_ms": 574,
+            "elapsed_ms": 247,
             "error": ""
           },
           "candidates": []
@@ -3050,7 +3050,7 @@
             "status_code": null,
             "final_url": "https://southerncoloradotourism.com/events/",
             "content_type": "",
-            "elapsed_ms": 18169,
+            "elapsed_ms": 18171,
             "error": "<urlopen error timed out>"
           },
           "candidates": []
@@ -3062,7 +3062,7 @@
             "status_code": null,
             "final_url": "https://southerncoloradotourism.com/",
             "content_type": "",
-            "elapsed_ms": 18122,
+            "elapsed_ms": 18060,
             "error": "<urlopen error timed out>"
           },
           "candidates": []
@@ -3085,7 +3085,7 @@
             "status_code": 200,
             "final_url": "https://spanishpeakscountry.com/business-directory",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 114,
+            "elapsed_ms": 230,
             "error": ""
           },
           "candidates": [
@@ -4999,7 +4999,7 @@
             "status_code": 200,
             "final_url": "https://spanishpeakscountry.com/business-directory/categories/dining",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 39,
+            "elapsed_ms": 1340,
             "error": ""
           },
           "candidates": [
@@ -5552,7 +5552,7 @@
             "status_code": 200,
             "final_url": "https://spanishpeakscountry.com/business-directory/categories/lodging",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 93,
+            "elapsed_ms": 186,
             "error": ""
           },
           "candidates": [
@@ -5961,7 +5961,7 @@
             "status_code": 200,
             "final_url": "https://spanishpeakscountry.com/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 851,
+            "elapsed_ms": 1067,
             "error": ""
           },
           "candidates": []
@@ -5984,10 +5984,28 @@
             "status_code": 200,
             "final_url": "https://spanishpeakscountry.com/spc-events/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 100,
+            "elapsed_ms": 202,
             "error": ""
           },
           "candidates": [
+            {
+              "id": "museum-of-friends-42ed5bc304",
+              "name": "Museum of Friends",
+              "source_id": "huerfano-spanish-peaks-events",
+              "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+              "county": "Huerfano",
+              "state": "CO",
+              "source_type": "Tourism event calendar and submission source",
+              "source_page": "https://spanishpeakscountry.com/spc-events/",
+              "listing_url": "https://spanishpeakscountry.com/spc-events/",
+              "evidence_type": "text_listing_block",
+              "confidence": "low",
+              "priority_candidate": false,
+              "match_status": "already_in_guide",
+              "matched_name": "Museum of Friends",
+              "match_type": "exact_normalized",
+              "review_note": "Human review required before adding, removing, or changing public directory data."
+            },
             {
               "id": "the-stokehouse-d422b2b0b8",
               "name": "The Stokehouse",
@@ -6007,8 +6025,8 @@
               "review_note": "Human review required before adding, removing, or changing public directory data."
             },
             {
-              "id": "82nd-gardner-chuckwagon-dinner-90fd518bcb",
-              "name": "82ND GARDNER CHUCKWAGON DINNER",
+              "id": "deck-the-table-centerpiece-class-with-borrowed-blo-19e489a128",
+              "name": "Deck the Table Centerpiece Class with Borrowed Blooms",
               "source_id": "huerfano-spanish-peaks-events",
               "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
               "county": "Huerfano",
@@ -6025,8 +6043,8 @@
               "review_note": "Human review required before adding, removing, or changing public directory data."
             },
             {
-              "id": "annual-holiday-bell-ringing-in-la-veta-4ebc37dc3e",
-              "name": "Annual Holiday Bell Ringing in La Veta",
+              "id": "gub-gub-s-0486a3e4fa",
+              "name": "Gub Gub's",
               "source_id": "huerfano-spanish-peaks-events",
               "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
               "county": "Huerfano",
@@ -6043,8 +6061,8 @@
               "review_note": "Human review required before adding, removing, or changing public directory data."
             },
             {
-              "id": "max-gomez-abfad10ea7",
-              "name": "Max Gomez",
+              "id": "kellen-goode-live-at-the-stokehouse-5a724436eb",
+              "name": "Kellen Goode Live at the Stokehouse",
               "source_id": "huerfano-spanish-peaks-events",
               "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
               "county": "Huerfano",
@@ -6061,8 +6079,8 @@
               "review_note": "Human review required before adding, removing, or changing public directory data."
             },
             {
-              "id": "music-by-midi-live-b62d40990d",
-              "name": "MUSIC BY MIDI LIVE!!!!",
+              "id": "museum-of-friends-art-sale-extended-through-februa-d96d684a8e",
+              "name": "Museum of Friends Art Sale, Extended Through February 24",
               "source_id": "huerfano-spanish-peaks-events",
               "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
               "county": "Huerfano",
@@ -6079,8 +6097,98 @@
               "review_note": "Human review required before adding, removing, or changing public directory data."
             },
             {
-              "id": "the-rifters-b82a53e611",
-              "name": "The Rifters",
+              "id": "silver-eagles-band-live-at-the-stokehouse-c1519bb410",
+              "name": "Silver Eagles Band Live at the Stokehouse",
+              "source_id": "huerfano-spanish-peaks-events",
+              "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+              "county": "Huerfano",
+              "state": "CO",
+              "source_type": "Tourism event calendar and submission source",
+              "source_page": "https://spanishpeakscountry.com/spc-events/",
+              "listing_url": "https://spanishpeakscountry.com/spc-events/",
+              "evidence_type": "text_listing_block",
+              "confidence": "low",
+              "priority_candidate": false,
+              "match_status": "possible_new_lead",
+              "matched_name": "",
+              "match_type": "",
+              "review_note": "Human review required before adding, removing, or changing public directory data."
+            },
+            {
+              "id": "space-gift-of-art-show-holiday-bazaar-23602906cc",
+              "name": "SPACe Gift of Art Show & Holiday Bazaar",
+              "source_id": "huerfano-spanish-peaks-events",
+              "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+              "county": "Huerfano",
+              "state": "CO",
+              "source_type": "Tourism event calendar and submission source",
+              "source_page": "https://spanishpeakscountry.com/spc-events/",
+              "listing_url": "https://spanishpeakscountry.com/spc-events/",
+              "evidence_type": "text_listing_block",
+              "confidence": "low",
+              "priority_candidate": false,
+              "match_status": "possible_new_lead",
+              "matched_name": "",
+              "match_type": "",
+              "review_note": "Human review required before adding, removing, or changing public directory data."
+            },
+            {
+              "id": "spanish-peaks-arts-council-gallery-b32feda013",
+              "name": "Spanish Peaks Arts Council Gallery",
+              "source_id": "huerfano-spanish-peaks-events",
+              "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+              "county": "Huerfano",
+              "state": "CO",
+              "source_type": "Tourism event calendar and submission source",
+              "source_page": "https://spanishpeakscountry.com/spc-events/",
+              "listing_url": "https://spanishpeakscountry.com/spc-events/",
+              "evidence_type": "text_listing_block",
+              "confidence": "low",
+              "priority_candidate": false,
+              "match_status": "possible_new_lead",
+              "matched_name": "",
+              "match_type": "",
+              "review_note": "Human review required before adding, removing, or changing public directory data."
+            },
+            {
+              "id": "tacos-tequila-trivia-with-splv-at-the-stokehouse-ebc231626a",
+              "name": "Tacos, Tequila & Trivia with SPLV at the Stokehouse",
+              "source_id": "huerfano-spanish-peaks-events",
+              "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+              "county": "Huerfano",
+              "state": "CO",
+              "source_type": "Tourism event calendar and submission source",
+              "source_page": "https://spanishpeakscountry.com/spc-events/",
+              "listing_url": "https://spanishpeakscountry.com/spc-events/",
+              "evidence_type": "text_listing_block",
+              "confidence": "low",
+              "priority_candidate": false,
+              "match_status": "possible_new_lead",
+              "matched_name": "",
+              "match_type": "",
+              "review_note": "Human review required before adding, removing, or changing public directory data."
+            },
+            {
+              "id": "tinsel-twist-legends-gala-3e4ed8bbec",
+              "name": "Tinsel & Twist: Legends Gala",
+              "source_id": "huerfano-spanish-peaks-events",
+              "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+              "county": "Huerfano",
+              "state": "CO",
+              "source_type": "Tourism event calendar and submission source",
+              "source_page": "https://spanishpeakscountry.com/spc-events/",
+              "listing_url": "https://spanishpeakscountry.com/spc-events/",
+              "evidence_type": "text_listing_block",
+              "confidence": "low",
+              "priority_candidate": false,
+              "match_status": "possible_new_lead",
+              "matched_name": "",
+              "match_type": "",
+              "review_note": "Human review required before adding, removing, or changing public directory data."
+            },
+            {
+              "id": "triple-nickel-band-live-at-the-stokehouse-7482042245",
+              "name": "Triple Nickel Band Live at the Stokehouse",
               "source_id": "huerfano-spanish-peaks-events",
               "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
               "county": "Huerfano",
@@ -6105,7 +6213,7 @@
             "status_code": 200,
             "final_url": "https://spanishpeakscountry.com/spc-events/community/add/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 66,
+            "elapsed_ms": 213,
             "error": ""
           },
           "candidates": [
@@ -6165,7 +6273,7 @@
             "status_code": 200,
             "final_url": "https://townoflaveta-co.gov/business-directory/",
             "content_type": "text/html",
-            "elapsed_ms": 260,
+            "elapsed_ms": 278,
             "error": ""
           },
           "candidates": [
@@ -7215,7 +7323,7 @@
             "status_code": 200,
             "final_url": "https://www.chamber.huerfano.org/membership-directory",
             "content_type": "text/html;charset=utf-8",
-            "elapsed_ms": 708,
+            "elapsed_ms": 627,
             "error": ""
           },
           "candidates": [
@@ -7254,6 +7362,24 @@
               "matched_name": "",
               "match_type": "",
               "review_note": "Human review required before adding, removing, or changing public directory data."
+            },
+            {
+              "id": "storage-4618fd7480",
+              "name": "Storage",
+              "source_id": "huerfano-chamber-member-directory",
+              "source_title": "Huerfano County Chamber Directory",
+              "county": "Huerfano",
+              "state": "CO",
+              "source_type": "Chamber member directory",
+              "source_page": "https://www.chamber.huerfano.org/membership-directory",
+              "listing_url": "https://www.chamber.huerfano.org/membership-directory",
+              "evidence_type": "text_listing_block",
+              "confidence": "low",
+              "priority_candidate": false,
+              "match_status": "possible_new_lead",
+              "matched_name": "",
+              "match_type": "",
+              "review_note": "Human review required before adding, removing, or changing public directory data."
             }
           ]
         }
@@ -7275,7 +7401,7 @@
             "status_code": 200,
             "final_url": "https://redriverchamber.org/business-listing/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 730,
+            "elapsed_ms": 1168,
             "error": ""
           },
           "candidates": [
@@ -7407,7 +7533,7 @@
             "status_code": 200,
             "final_url": "https://www.elratonmediaworks.org/local-businesses",
             "content_type": "text/html;charset=utf-8",
-            "elapsed_ms": 387,
+            "elapsed_ms": 767,
             "error": ""
           },
           "candidates": [
@@ -7719,7 +7845,7 @@
             "status_code": 200,
             "final_url": "https://canyonsandplains.org/destination-item/las-animas-county/",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 2236,
+            "elapsed_ms": 468,
             "error": ""
           },
           "candidates": [
@@ -7851,7 +7977,7 @@
             "status_code": 200,
             "final_url": "https://www.trinidadcf.org/organizations.html",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 177,
+            "elapsed_ms": 382,
             "error": ""
           },
           "candidates": []
@@ -7863,7 +7989,7 @@
             "status_code": 200,
             "final_url": "https://www.trinidadcf.org/education.html",
             "content_type": "text/html; charset=UTF-8",
-            "elapsed_ms": 118,
+            "elapsed_ms": 246,
             "error": ""
           },
           "candidates": []
@@ -7886,7 +8012,7 @@
             "status_code": 200,
             "final_url": "https://www.wheelhouseincubator.org/our-retailers",
             "content_type": "text/html;charset=utf-8",
-            "elapsed_ms": 508,
+            "elapsed_ms": 602,
             "error": ""
           },
           "candidates": [

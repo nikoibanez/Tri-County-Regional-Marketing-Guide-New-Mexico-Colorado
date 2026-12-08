@@ -1,23 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T05:36:38+00:00",
+  "updated_at": "2026-12-08T04:04:49+00:00",
   "sources": {
     "grants-gov-api": {
       "name": "Grants.gov API and Opportunity Search",
       "url": "https://www.grants.gov/api/api-guide",
-      "last_checked": "2026-12-01T05:36:38+00:00",
-      "last_status": "tls_error",
-      "status_code": null,
+      "last_checked": "2026-12-08T04:04:49+00:00",
+      "last_status": "ok",
+      "status_code": 200,
       "content_hash": "d4e3e57e27171e716ea928fce4ce60b39a5aa6c5e5a80b50e16a53c51c4a781d",
       "text_length": 5581,
       "link_count": 40,
-      "candidate_count": 3,
-      "last_error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)"
+      "candidate_count": 3
     },
     "sam-assistance-listings": {
       "name": "SAM.gov Assistance Listings",
       "url": "https://sam.gov/assistance-listings",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "13d2661c7ada086dab3dd058ffee39a670f8e180d93281670f53245bf329eed4",
@@ -28,7 +27,7 @@
     "sbir-funding": {
       "name": "SBIR and STTR Funding Opportunities",
       "url": "https://www.sbir.gov/topics?page=0&program=&status=Open",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "143714e3000c07b0baaaead676a68f51ff169748f971a9b9109cffb22e671c9c",
@@ -39,7 +38,7 @@
     "cdfi-certified-list": {
       "name": "CDFI Fund Certified CDFI List",
       "url": "https://www.cdfifund.gov/programs-training/certification/cdfi",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "a2026ed8e202bff97511e189325d698bd1b1d8c546ce75473bebd7d4655024c9",
@@ -50,18 +49,18 @@
     "sba-lender-match": {
       "name": "SBA Lender Match",
       "url": "https://www.sba.gov/funding-programs/loans/lender-match-connects-you-lenders",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "225154ff710b9de600418ef6387b58a0cbdf4b77c359337a2c06d773b5df6f02",
-      "text_length": 5528,
+      "content_hash": "99f0007a437bc4eba4c8aaa495d47acea6dd2492e9b26e7491c97e8b1a476ad1",
+      "text_length": 5547,
       "link_count": 115,
       "candidate_count": 3
     },
     "candid-foundation-directory": {
       "name": "Candid Foundation Directory Free Access",
       "url": "https://learning.candid.org/free-access-to-foundation-directory",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "content_hash": "6c45a1c0d674bb94679e605f4c346c00eef248102206e0725181be33ffc64b9a",
@@ -73,7 +72,7 @@
     "nnfs-member-directory": {
       "name": "National Network of Fiscal Sponsors Member Directory",
       "url": "https://www.fiscalsponsors.org/member-directory",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "d7092235d54fcb4845044eff9ea1d76c04e7b463add679fc2b00adf0794a3def",
@@ -84,10 +83,10 @@
     "fiscal-sponsor-directory": {
       "name": "Fiscal Sponsor Directory",
       "url": "https://fiscalsponsordirectory.org/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "f32f49d3a95f9b57aa9a189231464eba448d1f652af06e5c041661a1c0b165e2",
+      "content_hash": "7a813552d0e7b8f7d72df1e003cf35cb87cef3baffdc895bc43684d8d0b0fc45",
       "text_length": 5321,
       "link_count": 82,
       "candidate_count": 9
@@ -95,7 +94,7 @@
     "fractured-atlas-sponsorship": {
       "name": "Fractured Atlas Fiscal Sponsorship",
       "url": "https://www.fracturedatlas.org/fiscal-sponsorship",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "5f54e33b686dfac64269f3d30632d43961638302ed083600cf503f987999a7c0",
@@ -106,7 +105,7 @@
     "irs-eo-bmf": {
       "name": "IRS Exempt Organizations Business Master File",
       "url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "5910d003d0ca5fc4cfe90668841e521f46a6209efc495664b62e3e6aeec37f6d",
@@ -117,10 +116,10 @@
     "propublica-nonprofit-api": {
       "name": "ProPublica Nonprofit Explorer API",
       "url": "https://projects.propublica.org/nonprofits/api/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "1c02b55d0b5135dc8304628e7a7d32fa8f7058aa7ca15f503c1c264a3c97feee",
+      "content_hash": "5fc55e6d9e0d9f30d6d46bef5f4a7141b6d9aef608509a51068dd3da739bc978",
       "text_length": 19644,
       "link_count": 129,
       "candidate_count": 6
@@ -128,7 +127,7 @@
     "guidestar-search": {
       "name": "Candid GuideStar Search",
       "url": "https://www.guidestar.org/search",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "f1299718d4a3259df3fe4ef2cfe5a431da0f13e82ad692a9f4879b35c3d288e6",
@@ -139,18 +138,18 @@
     "groundworks-nm-directory": {
       "name": "Groundworks New Mexico Nonprofit Directory",
       "url": "https://www.groundworksnm.org/nonprofit-directory",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "7af7a70f2a566368c59b4f65cd3eebfae7c7d5f5da8080811d229eae702912fd",
-      "text_length": 6810,
+      "content_hash": "8a8adb6d431bcaf02580869a3b67c967e2b82870221fb2e8d3cda3b211c202bc",
+      "text_length": 7919,
       "link_count": 117,
       "candidate_count": 24
     },
     "colorado-nonprofit-directory": {
       "name": "Colorado Nonprofit Association Member Directory",
       "url": "https://coloradononprofits.org/member-resources/nonprofit-member-directory/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "54852b77db8700df95c3fd547a9c2c138c854665d03536734e735ead0ce4d6bf",
@@ -161,7 +160,7 @@
     "nm-sos-business-search": {
       "name": "New Mexico Secretary of State Business Search",
       "url": "https://enterprise.sos.nm.gov/search/business",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "6df41d1fe61422b48f4d79fc2d671a7a704127780a228444629368a63bc31f81",
@@ -172,10 +171,10 @@
     "colorado-sos-business-search": {
       "name": "Colorado Secretary of State Business Database",
       "url": "https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "f48aa9f5ff23301def9da00631786badbe3b43a9d355686a0268fce0ac9b2215",
+      "content_hash": "c32f43fb1871df86cff8401c00b2a8fb839b1c7d62358518cb2765d2b93716d8",
       "text_length": 991,
       "link_count": 21,
       "candidate_count": 1
@@ -183,7 +182,7 @@
     "sba-small-business-search": {
       "name": "SBA Small Business Search",
       "url": "https://dsbs.sba.gov/search/dsp_dsbs.cfm",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "61b12b9cb165f2bd278eee2af8270fd883440ccaf774748937274989f170e510",
@@ -194,32 +193,32 @@
     "aca-residency-directory": {
       "name": "Artist Communities Alliance Directory",
       "url": "https://artistcommunities.org/directory",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "a3adc7a26a0c93c787173786e3a314364467eb46ee18c8796c00d50170f3b9f3",
-      "text_length": 4208,
-      "link_count": 124,
+      "content_hash": "f6dc792da5839da0fa9dbba041cf7eb26106e5dc882422fe3ec1b6dc8981872f",
+      "text_length": 4181,
+      "link_count": 123,
       "candidate_count": 0
     },
     "creative-west-opportunities": {
       "name": "Creative West Opportunities Portal",
       "url": "https://opportunities.wearecreativewest.org/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "d15654819d47ec7edc3b1b5340196b283bccf3b1cbb1c0300731e2186f3fb066",
-      "text_length": 2642,
+      "content_hash": "d3c18fd77f945dc0b4e15ca2234a2a1cf52b7628005c8cde0e6576714b4eaee3",
+      "text_length": 2693,
       "link_count": 50,
-      "candidate_count": 2
+      "candidate_count": 1
     },
     "creative-capital-resources": {
       "name": "Creative Capital Artist Opportunities",
       "url": "https://creative-capital.org/artist-resources/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "32e383db7aa16996739d6fccf6441d5c7cb0f19582494e16108b0a0c0c41de64",
+      "content_hash": "2803784dd3f2312e3894901a571f716effedca845a1966b7ae1f7202e43953d3",
       "text_length": 4875,
       "link_count": 62,
       "candidate_count": 1
@@ -227,10 +226,10 @@
     "nm-arts-artist-opportunities": {
       "name": "New Mexico Arts Artist Opportunities",
       "url": "https://nmarts.org/public-art/are-you-an-artist/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "7e8aebdbfc6ed0dde75d6ddecbaa9a0ff59b5f0eb2e02773293d5ce998ab1c9b",
+      "content_hash": "0fbfc913c60769e5dee8bc01ff6c74b49b8be1dad281bac0cb3e5e65e0dfb1fe",
       "text_length": 1783,
       "link_count": 90,
       "candidate_count": 1
@@ -238,18 +237,18 @@
     "nm-creative-industries": {
       "name": "New Mexico Creative Industries Division Opportunities",
       "url": "https://www.edd.newmexico.gov/grants/cid-grants/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "11c14150d18d8177668693c2a024a6ed05a6fc6192cb5d26a4911bb3a27314a5",
-      "text_length": 36966,
+      "content_hash": "2d5d1da209e9a2eddee265a4924f442cb38b2de6052d543ed881130279931555",
+      "text_length": 36942,
       "link_count": 183,
       "candidate_count": 12
     },
     "colorado-creative-industries": {
       "name": "Colorado Creative Industries",
       "url": "https://oedit.colorado.gov/colorado-creative-industries",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "last_error": "HTTP Error 403: Forbidden"
@@ -257,10 +256,10 @@
     "new-mexico-artist-directory": {
       "name": "New Mexico Artist Directory",
       "url": "https://www.newmexicoartistdirectory.com/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "e66d5823f56e2f08e27bfe2f6a78fe5ad79a748c2a1bf1bdefb5eaa251a8951f",
+      "content_hash": "b4c6d63cc0cb33caa256ca4b7153a471d34f1edbeedc740b80de80542868ab1e",
       "text_length": 3616,
       "link_count": 104,
       "candidate_count": 0
@@ -268,18 +267,18 @@
     "nea-grants": {
       "name": "National Endowment for the Arts Grants",
       "url": "https://www.arts.gov/grants",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "170ee08a571cc10686bf898b2c2febd76c4e60b29671b621ac21594809d1322b",
-      "text_length": 7555,
+      "content_hash": "1c4c82225d37c4edcd760c46a6622dbb0289ca20d58da91c0c696d26fd3b87de",
+      "text_length": 7700,
       "link_count": 113,
       "candidate_count": 15
     },
     "neh-grants": {
       "name": "National Endowment for the Humanities Grants",
       "url": "https://www.neh.gov/grants",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "d56ae199880230358fc1ca838b11c711ed406c04a141d3fbe824090815b87a9e",
@@ -290,7 +289,7 @@
     "usda-rural-business-programs": {
       "name": "USDA Rural Development Business Programs",
       "url": "https://www.rd.usda.gov/programs-services/business-programs",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "last_error": "HTTP Error 403: Forbidden"
@@ -298,7 +297,7 @@
     "eda-funding-opportunities": {
       "name": "U.S. Economic Development Administration Funding Opportunities",
       "url": "https://www.eda.gov/funding/funding-opportunities",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "last_error": "HTTP Error 403: Forbidden"
@@ -306,7 +305,7 @@
     "nm-community-foundation-grants": {
       "name": "New Mexico Community Foundation Grants and Scholarships",
       "url": "https://nmcf.org/grants-and-scholarships/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "bf6ca79476c48bebf2a4fe22c2e2e4119cac6809cf215ee810d9ec2a8c03932e",
@@ -317,21 +316,21 @@
     "el-pomar-grantmaking": {
       "name": "El Pomar Foundation Grantmaking",
       "url": "https://www.elpomar.org/grant-making/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "10e4a02ed731b2ab87457bf92024ddffbcc97bce5c47701f484ec7344bd5e5f1",
-      "text_length": 10620,
+      "content_hash": "1e791094c1eadb3bc2e6362f9286830f4dd38d7316e65650ad3e7fef9552b886",
+      "text_length": 10604,
       "link_count": 117,
       "candidate_count": 9
     },
     "anschutz-family-foundation": {
       "name": "Anschutz Family Foundation Grantmaking",
       "url": "https://anschutzfamilyfoundation.org/apply-for-a-grant/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "c34d699c0db75bc0c82e5a6c909e145c03b816f9bb24a19aaa9772f1c4c6e314",
+      "content_hash": "dad2232074a627a1040bef1af34f30730588960e93dff1856ed4448727a96a07",
       "text_length": 2501,
       "link_count": 44,
       "candidate_count": 4
@@ -339,10 +338,10 @@
     "share-new-mexico": {
       "name": "SHARE New Mexico Resource Directory",
       "url": "https://www.sharenm.org/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "e65951a5888a8198241dfff11dcc98da8f914cd464057b9782265c04d396ec57",
+      "content_hash": "aa9a9c9928538fd28ebe4c764d725027671ecdc86ef7d5ef27acde330b23ce93",
       "text_length": 4198,
       "link_count": 28,
       "candidate_count": 0
@@ -350,18 +349,18 @@
     "colorado-gives-directory": {
       "name": "ColoradoGives.org Organization Search",
       "url": "https://www.coloradogives.org/search",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "5c6a086dfb95db7cc48d59c1f55efca52d0f6aaf9e895e6b8754deeb3081fded",
-      "text_length": 1486,
+      "content_hash": "7a7a18fce51897898cd17787825f4f8034dbbd87d05f0dc927a2154fac5986fd",
+      "text_length": 1436,
       "link_count": 29,
       "candidate_count": 0
     },
     "submittable-discover": {
       "name": "Submittable Discover",
       "url": "https://www.submittable.com/discover",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "content_hash": "a8fbcbcd5382ecf52eb8f5cd5ec05e626910b09ac1430c55a192be3b66504a26",
@@ -373,18 +372,18 @@
     "taos-center-calls": {
       "name": "Taos Center for the Arts Calls for Submission",
       "url": "https://tcataos.org/calls-for-submission",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "40c68fbdcfe7c376d0d261357f5f070d2b072136edf6692b722acdaadf4afce0",
-      "text_length": 6306,
+      "content_hash": "5a62d73bbfbf95f4a3efe89c2e7923961f7968f1c90af624271ecdd00fbb27e7",
+      "text_length": 6311,
       "link_count": 102,
       "candidate_count": 0
     },
     "ar-mitchell-resonance": {
       "name": "A.R. Mitchell Museum Resonance Call",
       "url": "https://armitchellmuseum.com/resonance",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "ad1ea4e651613720aaee3c0eae0b9f97a00f6225a7ac9ec00c05d5325003b9e2",
@@ -395,7 +394,7 @@
     "taos-arts-community-directory": {
       "name": "TaosArts Artist Community Directory",
       "url": "https://taosarts.org/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "87d7ea32e46633b15b3b78a6638d5ac182186d7f031a6e413b0b3d1c58926546",
@@ -406,29 +405,29 @@
     "southwest-contemporary-classifieds": {
       "name": "Southwest Contemporary Classifieds",
       "url": "https://southwestcontemporary.com/classifieds/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "f8dd4deae6e83f5d4c02d099749dc644dddc0228d80b2b9230eb46194f98969e",
-      "text_length": 3555,
-      "link_count": 125,
-      "candidate_count": 8
+      "content_hash": "0a02484df828a964616f766cd505fbb0456048fb030bba88c42316ce7b5cc427",
+      "text_length": 3432,
+      "link_count": 124,
+      "candidate_count": 7
     },
     "nm-women-in-arts-registry": {
       "name": "New Mexico Women in the Arts Artist Registry",
       "url": "https://newmexicowomeninthearts.org/artist-registry-sign-up/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "4249c1cee6937244ccf098a4103d4d4fc2d7121f2ea89bf391bae27a0210c5ff",
-      "text_length": 7757,
+      "content_hash": "6d05ffc19317f57585087df0a2b8087e5465cdf4be085bdcad5904c1e2dd66af",
+      "text_length": 7755,
       "link_count": 73,
       "candidate_count": 0
     },
     "high-road-artisans": {
       "name": "High Road Artisans Studio Tour",
       "url": "https://www.highroadnewmexico.com/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "b742eef88e68b01ce66b407aeddc319516a59dc6a839bd42cff36285a7fe057a",
@@ -439,18 +438,18 @@
     "colorado-music-directory": {
       "name": "Colorado Music Directory",
       "url": "https://focoma.org/directory/artists",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "c7ef66f9fd73be778e753b1ccdeb47de081f8fd0ec1c6ede96aaf074eac0cea4",
-      "text_length": 9919,
-      "link_count": 218,
+      "content_hash": "ec5e20f5e48ca3f28de2fec21cd58c90c0a4543990d84e6a9df245e59d4182bd",
+      "text_length": 8812,
+      "link_count": 204,
       "candidate_count": 0
     },
     "cafe-public-art-calls": {
       "name": "CaFE Public Art Calls",
       "url": "https://www.callforentry.org/public-art/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "e95997c6d07eb13d1da77ae15767ab12c8c0010d752f4bd19acf1c48428b9075",
@@ -461,40 +460,40 @@
     "zapp-artist-events": {
       "name": "ZAPP Artist Event Applications",
       "url": "https://www.zapplication.org/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "dce96d459fd6455cbc66cdd7ac16b176c1f0ac266033d9be53b927a5f0a12dec",
-      "text_length": 39766,
-      "link_count": 903,
+      "content_hash": "810cc1a68345bd48bf5a2eca4d11c543ca43f41c35d90f19cf2169e4eb8da7bf",
+      "text_length": 40157,
+      "link_count": 909,
       "candidate_count": 4
     },
     "public-art-archive-submission": {
       "name": "Public Art Archive Artwork Submission",
       "url": "https://explore.publicartarchive.org/submission-form/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "afc883efd53321fcd64b91703c1847bb1283b2dc2f5d4ccdbfbe8ae45f00c1be",
-      "text_length": 9170,
+      "content_hash": "e2159947efd0be67cbfdccb3cced21575cfc55db509126a0cd5e3e2c29023b60",
+      "text_length": 9174,
       "link_count": 64,
       "candidate_count": 3
     },
     "res-artis-open-calls": {
       "name": "Res Artis Open Calls",
       "url": "https://resartis.org/open-calls/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "793d80d7cde363c003469a89d721abb76d8702c614749e75a9022fc126ecdc84",
-      "text_length": 34015,
-      "link_count": 742,
+      "content_hash": "031c1b1d39d1ac5c049503ac3ee17e0144562bc78a668ef1b46af043d9c6c14a",
+      "text_length": 36328,
+      "link_count": 784,
       "candidate_count": 24
     },
     "southern-colorado-community-foundation": {
       "name": "Southern Colorado Community Foundation Grants",
       "url": "https://sccfcolorado.org/for-grantseekers/grants/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "a4457e221bc11bdbc0e32765a4771f394a0bd1ca26c82c581cc934241be1bd0d",
@@ -505,7 +504,7 @@
     "taos-community-foundation-impact": {
       "name": "Taos Community Foundation Impact Grants",
       "url": "https://www.taoscf.org/grants/impact/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "94195baa68b26e40de0df29ab4dfc2d3dd5f3a8c907bdda2a3a601471535a693",
@@ -516,7 +515,7 @@
     "boettcher-grantmaking": {
       "name": "Boettcher Foundation Grantmaking",
       "url": "https://boettcherfoundation.org/grantmaking/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "d3ad3db93ba69f4e7f4c5e39f0c817e4e6f2c8e79a89d65970fb9b785450ae06",
@@ -527,7 +526,7 @@
     "daniels-fund-grants": {
       "name": "Daniels Fund Grants",
       "url": "https://danielsfund.org/our-work/grants/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "3e76b68f73085d3c1d920ae9bdcf15bcb8a48bbef0ca4f1ada3fcc8bad9f196b",
@@ -538,10 +537,10 @@
     "colorado-health-foundation-funding": {
       "name": "Colorado Health Foundation Funding",
       "url": "https://coloradohealth.org/funding",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "e54cd53ab3089e7ea1df50dab408927517654fd76b9d875503a36d22d6aeaec2",
+      "content_hash": "dce798d4e7098dcef99340e5dcc6044f6865c997ff13c84ca49d119883e474e7",
       "text_length": 14926,
       "link_count": 105,
       "candidate_count": 4
@@ -549,18 +548,18 @@
     "colorado-trust-grantees": {
       "name": "Colorado Trust Grantee Database",
       "url": "https://www.coloradotrust.org/grantees/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "f61a37ec7795fc56ad62eb96d5c328edab1b43d8b7be51ea0fd9d0c7b2b47101",
-      "text_length": 3953,
-      "link_count": 80,
+      "content_hash": "6ab836a0575b1c50d5bbd87b72b2de27cd691cfb3f33338fbac2a6b77a1e2b74",
+      "text_length": 4131,
+      "link_count": 75,
       "candidate_count": 0
     },
     "trinidad-state-scholarships": {
       "name": "Trinidad State Scholarships and Grants",
       "url": "https://www.trinidadstate.edu/scholarships/index.html",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "71e90f9bfef9c18a9373be96b0047b8817ab089d5717e1b9c7e1ad6cb92db9a7",
@@ -571,18 +570,18 @@
     "nm-higher-education-scholarships": {
       "name": "New Mexico Higher Education Scholarships",
       "url": "https://hed.nm.gov/financial-aid/scholarships",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "4e09c1dbce85d40677b80a8c620cd2c9c8145838597e6ff7648de86a780eb5b6",
-      "text_length": 5622,
-      "link_count": 179,
+      "content_hash": "9946d1f28709ec67f81d8cedb9e4d5af8ce076b2f331afdad9f64d147ce6db21",
+      "text_length": 5655,
+      "link_count": 180,
       "candidate_count": 12
     },
     "albuquerque-community-foundation-scholarships": {
       "name": "Albuquerque Community Foundation Scholarships",
       "url": "https://abqcf.org/scholarships/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "ebf522c48df6f8defaae4be0c9ae77dbedf35ba194ef4459349bce4ac4904581",
@@ -593,7 +592,7 @@
     "fca-emergency-grants": {
       "name": "Foundation for Contemporary Arts Emergency Grants",
       "url": "https://www.foundationforcontemporaryarts.org/grants/emergency-grants/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "abb590a79a505b7ab9f3088ad2924f418b5f1eba18381c757412889438fb3a8d",
@@ -604,10 +603,10 @@
     "pollock-krasner-artist-grants": {
       "name": "Pollock-Krasner Foundation Artist Grants",
       "url": "https://www.pkf.org/how-to-apply/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "b7c7514c6cd5b7c3adc08fc43f772db2cd8dbfd508ef95fa0353c16243fb9c8e",
+      "content_hash": "5b54140fa43e2d435ecd826398e68c28eabbb71bcf92cadb93c38fe0a5134998",
       "text_length": 20042,
       "link_count": 43,
       "candidate_count": 5
@@ -615,7 +614,7 @@
     "dreamspring-small-business-loans": {
       "name": "DreamSpring Small Business Loans",
       "url": "https://www.dreamspring.org/sba-community-advantage-loan",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "3c01afc3884845870efc6c9203b3c7a30569555ace7931be3b468f982178d31f",
@@ -626,18 +625,18 @@
     "colorado-enterprise-fund-loans": {
       "name": "Colorado Enterprise Fund Loans",
       "url": "https://coloradoenterprisefund.org/loans/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "fd0a03bd3e2db1331cdb509a3ed5437562359d7eb98792e9d926a0610869e13e",
-      "text_length": 2455,
-      "link_count": 56,
+      "content_hash": "d0697a1d5f4a82d5491cbcf048b309bab30cb0cd00d3c1239488bfe872f270e3",
+      "text_length": 2423,
+      "link_count": 55,
       "candidate_count": 1
     },
     "accion-opportunity-fund-loans": {
       "name": "Accion Opportunity Fund Business Loans",
       "url": "https://aofund.org/state-licenses-disclosures-and-programs/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "30847ea4cd00aa38462139f180c57bae59d3c6433efc5e8bab2b7abcf51ce77d",
@@ -648,7 +647,7 @@
     "gudsy-colfax-nonprofits": {
       "name": "Gudsy Colfax County Nonprofits",
       "url": "https://www.gudsy.org/colfax-county-nm/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "access_blocked",
       "status_code": 403,
       "last_error": "HTTP Error 403: Forbidden"
@@ -656,7 +655,7 @@
     "destination-colorado-trinidad-venues": {
       "name": "Destination Colorado Trinidad Meeting Facilities",
       "url": "https://destinationcolorado.com/destination/trinidad/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "66e5f9f98ea4a93f487a2df7f663c7fa966776a95587de2080b9ad34e6264c20",
@@ -667,7 +666,7 @@
     "shuler-theater-rental": {
       "name": "Shuler Theater Rental Information",
       "url": "https://shulertheater.com/rentaltech/",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "8f9fa3767200df7d30805f1543d02a8b9d12c1e614e15acd236be0240d4c01cb",
@@ -678,7 +677,7 @@
     "main-street-live-venue": {
       "name": "Main Street LIVE Venue Rental",
       "url": "https://www.mainstreetlive.org/venue-rental",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "d247bf9e5e771d08165be3433c5d65df73087af98911f6fd6eada7554a0fcb25",
@@ -689,7 +688,7 @@
     "francisco-center-theater-rental": {
       "name": "Francisco Center for the Performing Arts Theater Booking",
       "url": "https://www.fcpalaveta.org/bookthetheater",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
       "content_hash": "ced14429ca136462a3ab5adcd06478a28faa8ae362f507b9d3cd6d1c2a2c570b",
@@ -700,10 +699,10 @@
     "cuchara-mountain-park-rentals": {
       "name": "Cuchara Mountain Park Facility Rentals",
       "url": "https://cucharamountainpark.org/pages/facility-rental",
-      "last_checked": "2026-12-01T05:36:38+00:00",
+      "last_checked": "2026-12-08T04:04:49+00:00",
       "last_status": "ok",
       "status_code": 200,
-      "content_hash": "cda5e44441399dd0ef78b68a9d7258590744675f654f7997c089663b5668eed5",
+      "content_hash": "c1f77ba545d9989cbf893b3b7212cc5061565334bc2079d48db4ee7c0bdcb7ae",
       "text_length": 4370,
       "link_count": 171,
       "candidate_count": 0

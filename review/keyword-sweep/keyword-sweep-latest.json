@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-08",
   "index_path": "/home/runner/work/Tri-County-Regional-Marketing-Guide-New-Mexico-Colorado/Tri-County-Regional-Marketing-Guide-New-Mexico-Colorado/data/listing-keyword-index.json",
   "network_enabled": true,
   "summary": {
@@ -8,33 +8,20 @@
     "distinct_source_urls": 426,
     "urls_selected": 120,
     "urls_checked": 120,
-    "urls_failed": 38,
-    "entries_changed": 1,
-    "source_keyword_changes": 4,
+    "urls_failed": 53,
+    "entries_changed": 0,
+    "source_keyword_changes": 0,
     "entries_with_blocked_inferences": 21,
     "blocked_inference_count": 23,
     "status_counts": {
       "checked": 321,
-      "checked_no_name_match": 950,
-      "fetch_error": 38,
+      "checked_no_name_match": 946,
+      "fetch_error": 54,
       "no_source": 173,
-      "source_unavailable": 25
+      "source_unavailable": 13
     }
   },
-  "changes": [
-    {
-      "id": "main-street-live-las-animas-performance-venue",
-      "name": "Main Street LIVE",
-      "county": "Las Animas",
-      "town": "Trinidad",
-      "added": [
-        "workshop"
-      ],
-      "removed": [],
-      "status": "checked",
-      "source_url": "https://www.mainstreetlive.org/"
-    }
-  ],
+  "changes": [],
   "blocked_inferences": [
     {
       "id": "travel-guide-angel-fire-ebikes-angel-fire-colfax",
@@ -278,68 +265,152 @@
     {
       "url": "https://angelfirechamber.org/business/angel-fire-resort-2/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://angelfirechamber.org/business/angel-fire-rv-resort/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://angelfirechamber.org/business/bobcat-pass-wilderness-adventures/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/brenda-johnsons-property-management/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/category/artists-galleries-studios/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://angelfirechamber.org/business/category/dining/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://angelfirechamber.org/business/category/gift-shops/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/cottams-of-angel-fire/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://angelfirechamber.org/business/hotels-motels-lodges/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://angelfirechamber.org/business/laguna-vista/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/legends-grill/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://angelfirechamber.org/business/longhorn-lodge/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/morning-star-restaurant/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://angelfirechamber.org/business/mountain-sports-of-angel-fire/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://angelfirechamber.org/business/music-from-angel-fire/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/new-mexico-river-adventures/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/par-grill/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/ponce-de-leon-creations/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://angelfirechamber.org/business/road-runner-tours-ltd/",
       "status": "fetch_error",
-      "status_code": 404,
-      "error": "HTTP Error 404: Not Found"
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/snowball-lodge-llc/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/taos-mountain-cabinets-and-doors/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/the-trailhead-ski-shop/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/the-village-haus/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://angelfirechamber.org/business/wende-woolley-photography/",
+      "status": "fetch_error",
+      "status_code": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://binford-bellstudio.blogspot.com",
+      "status": "fetch_error",
+      "status_code": 429,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://boom-noodles.com",
@@ -448,6 +519,12 @@
       "status": "fetch_error",
       "status_code": null,
       "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://www.lavetatheaterweb.org",
+      "status": "fetch_error",
+      "status_code": 403,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.marketplacegallery.net",
