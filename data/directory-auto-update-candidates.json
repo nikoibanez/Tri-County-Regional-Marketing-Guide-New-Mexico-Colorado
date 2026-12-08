@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-04",
+  "generated_at": "2026-12-08",
   "publication_note": "Automatically refreshed from watched public directory and tourism pages. Treat these as candidate updates, not official directory additions, until a human confirms the linked source.",
   "summary": {
     "sources_watched": 20,
     "pages_checked": 36,
-    "pages_failed": 8,
-    "already_represented": 279,
-    "possible_new_leads": 79,
-    "priority_new_leads": 15,
-    "low_confidence_text_leads": 64
+    "pages_failed": 4,
+    "already_represented": 323,
+    "possible_new_leads": 91,
+    "priority_new_leads": 18,
+    "low_confidence_text_leads": 73
   },
   "watched_sources": [
     {
@@ -30,7 +30,7 @@
       "source_role": "Business directory, lodging, dining, services, arts, nonprofits",
       "why_watch": "Current Angel Fire tourism directory for local businesses, services, dining, lodging, and attractions.",
       "pages_checked": 1,
-      "possible_new_leads": 0,
+      "possible_new_leads": 2,
       "priority_new_leads": 0
     },
     {
@@ -41,7 +41,7 @@
       "source_role": "Restaurants, catering, event services, food-service leads",
       "why_watch": "Useful for expanding food, catering, and event-service entries around Angel Fire and the Moreno Valley.",
       "pages_checked": 2,
-      "possible_new_leads": 0,
+      "possible_new_leads": 10,
       "priority_new_leads": 0
     },
     {
@@ -52,7 +52,7 @@
       "source_role": "Tourist/travel spots, shops, lodging, visitor-facing listings",
       "why_watch": "Tourism-facing pages for Angel Fire shopping, lodging, and visitor-facing services.",
       "pages_checked": 2,
-      "possible_new_leads": 0,
+      "possible_new_leads": 6,
       "priority_new_leads": 0
     },
     {
@@ -107,7 +107,7 @@
       "source_role": "Digital-only business listings, events, restaurants, shops, visitor-facing local guide",
       "why_watch": "LocalStash is the current digital successor route to the Weekender-style local guide model and can surface Trinidad businesses, events, restaurants, and shops.",
       "pages_checked": 2,
-      "possible_new_leads": 10,
+      "possible_new_leads": 11,
       "priority_new_leads": 0
     },
     {
@@ -118,7 +118,7 @@
       "source_role": "Events, travel spots, regional visitor-facing listings",
       "why_watch": "Regional Southern Colorado event and tourism source that can surface Las Animas County travel and event leads.",
       "pages_checked": 2,
-      "possible_new_leads": 13,
+      "possible_new_leads": 0,
       "priority_new_leads": 0
     },
     {
@@ -151,7 +151,7 @@
       "source_role": "Event spots, community calendar, event submission, visitor-facing activities",
       "why_watch": "Primary Huerfano event calendar and submit-event route for Walsenburg, La Veta, Cuchara, and surrounding communities.",
       "pages_checked": 2,
-      "possible_new_leads": 8,
+      "possible_new_leads": 10,
       "priority_new_leads": 0
     },
     {
@@ -173,7 +173,7 @@
       "source_role": "Business directory, member exposure, events, local services",
       "why_watch": "Countywide chamber source for business collaboration, member exposure, events, and local business updates.",
       "pages_checked": 1,
-      "possible_new_leads": 2,
+      "possible_new_leads": 3,
       "priority_new_leads": 0
     },
     {
@@ -184,8 +184,8 @@
       "source_role": "Red River businesses, lodging, food, wellness, and member contact paths",
       "why_watch": "Current chamber profiles link to individual Red River businesses; review each town before importing because some members serve nearby areas.",
       "pages_checked": 1,
-      "possible_new_leads": 3,
-      "priority_new_leads": 3
+      "possible_new_leads": 6,
+      "priority_new_leads": 6
     },
     {
       "id": "regional-el-raton-media-works-businesses",
@@ -234,35 +234,68 @@
   ],
   "priority_new_leads": [
     {
-      "name": "Apothecary Shoppe of TX",
+      "name": "Enchanted Wild Oak",
       "county": "Colfax",
       "state": "NM",
       "source_title": "Red River Chamber Member Spotlights",
       "source_type": "Chamber business profiles",
       "source_page": "https://redriverchamber.org/business-listing/",
-      "listing_url": "https://redriverchamber.org/2026-member-spotlight-apothecary-shoppe-of-tx/",
+      "listing_url": "https://redriverchamber.org/2026-member-spotlight-enchanted-wild-oak/",
       "evidence_type": "linked_text",
       "confidence": "medium-high"
     },
     {
-      "name": "Questa Lumber and Hardware Co.",
+      "name": "HH Creek’s Legacy – Red River, NM",
       "county": "Colfax",
       "state": "NM",
       "source_title": "Red River Chamber Member Spotlights",
       "source_type": "Chamber business profiles",
       "source_page": "https://redriverchamber.org/business-listing/",
-      "listing_url": "https://redriverchamber.org/2026-member-spotlight-questa-lumber-hardware-co/",
+      "listing_url": "https://redriverchamber.org/2026-member-spotlight-hh-creeks-legacy-red-river-nm/",
       "evidence_type": "linked_text",
       "confidence": "medium-high"
     },
     {
-      "name": "The Vault",
+      "name": "Noisy Water Winery",
       "county": "Colfax",
       "state": "NM",
       "source_title": "Red River Chamber Member Spotlights",
       "source_type": "Chamber business profiles",
       "source_page": "https://redriverchamber.org/business-listing/",
-      "listing_url": "https://redriverchamber.org/2026-member-spotlight-the-vault/",
+      "listing_url": "https://redriverchamber.org/2026-member-spotlight-noisy-water-winery-red-river-tasting-room/",
+      "evidence_type": "linked_text",
+      "confidence": "medium-high"
+    },
+    {
+      "name": "Red River Ski & Summer Area",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Red River Chamber Member Spotlights",
+      "source_type": "Chamber business profiles",
+      "source_page": "https://redriverchamber.org/business-listing/",
+      "listing_url": "https://redriverchamber.org/2026-member-spotlight-red-river-ski-and-summer-area/",
+      "evidence_type": "linked_text",
+      "confidence": "medium-high"
+    },
+    {
+      "name": "Red River Valley Charter School",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Red River Chamber Member Spotlights",
+      "source_type": "Chamber business profiles",
+      "source_page": "https://redriverchamber.org/business-listing/",
+      "listing_url": "https://redriverchamber.org/2026-member-spotlight-red-river-valley-charter-school/",
+      "evidence_type": "linked_text",
+      "confidence": "medium-high"
+    },
+    {
+      "name": "Wood 4 Wine",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Red River Chamber Member Spotlights",
+      "source_type": "Chamber business profiles",
+      "source_page": "https://redriverchamber.org/business-listing/",
+      "listing_url": "https://redriverchamber.org/2026-member-spotlight-red-river-valley-charter-school-copy/",
       "evidence_type": "linked_text",
       "confidence": "medium-high"
     },
@@ -401,6 +434,204 @@
   ],
   "low_confidence_text_leads": [
     {
+      "name": "3315 Mountain View",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Shopping and Lodging",
+      "source_type": "Tourism, events, dining, and travel source",
+      "source_page": "https://visitangelfirenm.com/shopping/",
+      "listing_url": "https://visitangelfirenm.com/shopping/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "3373 Highway 434",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Dining and Catering",
+      "source_type": "Official tourism dining and catering directories",
+      "source_page": "https://visitangelfirenm.com/dining/",
+      "listing_url": "https://visitangelfirenm.com/dining/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Across from the Chile Express Chair Lift",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Dining and Catering",
+      "source_type": "Official tourism dining and catering directories",
+      "source_page": "https://visitangelfirenm.com/dining/",
+      "listing_url": "https://visitangelfirenm.com/dining/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "BLVD Suite G1",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Shopping and Lodging",
+      "source_type": "Tourism, events, dining, and travel source",
+      "source_page": "https://visitangelfirenm.com/shopping/",
+      "listing_url": "https://visitangelfirenm.com/shopping/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "City",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Business Directory",
+      "source_type": "Official tourism business directory",
+      "source_page": "https://visitangelfirenm.com/all-listings/",
+      "listing_url": "https://visitangelfirenm.com/all-listings/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "City",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Dining and Catering",
+      "source_type": "Official tourism dining and catering directories",
+      "source_page": "https://visitangelfirenm.com/dining/",
+      "listing_url": "https://visitangelfirenm.com/dining/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "City",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Dining and Catering",
+      "source_type": "Official tourism dining and catering directories",
+      "source_page": "https://visitangelfirenm.com/catering/",
+      "listing_url": "https://visitangelfirenm.com/catering/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "City",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Shopping and Lodging",
+      "source_type": "Tourism, events, dining, and travel source",
+      "source_page": "https://visitangelfirenm.com/shopping/",
+      "listing_url": "https://visitangelfirenm.com/shopping/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "City",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Shopping and Lodging",
+      "source_type": "Tourism, events, dining, and travel source",
+      "source_page": "https://visitangelfirenm.com/stay/",
+      "listing_url": "https://visitangelfirenm.com/stay/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "La Finca de Villa",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Dining and Catering",
+      "source_type": "Official tourism dining and catering directories",
+      "source_page": "https://visitangelfirenm.com/dining/",
+      "listing_url": "https://visitangelfirenm.com/dining/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "La Finca de Villa",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Dining and Catering",
+      "source_type": "Official tourism dining and catering directories",
+      "source_page": "https://visitangelfirenm.com/catering/",
+      "listing_url": "https://visitangelfirenm.com/catering/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "State / Province / Region",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Business Directory",
+      "source_type": "Official tourism business directory",
+      "source_page": "https://visitangelfirenm.com/all-listings/",
+      "listing_url": "https://visitangelfirenm.com/all-listings/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "State / Province / Region",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Dining and Catering",
+      "source_type": "Official tourism dining and catering directories",
+      "source_page": "https://visitangelfirenm.com/dining/",
+      "listing_url": "https://visitangelfirenm.com/dining/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "State / Province / Region",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Dining and Catering",
+      "source_type": "Official tourism dining and catering directories",
+      "source_page": "https://visitangelfirenm.com/catering/",
+      "listing_url": "https://visitangelfirenm.com/catering/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "State / Province / Region",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Shopping and Lodging",
+      "source_type": "Tourism, events, dining, and travel source",
+      "source_page": "https://visitangelfirenm.com/shopping/",
+      "listing_url": "https://visitangelfirenm.com/shopping/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "State / Province / Region",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Shopping and Lodging",
+      "source_type": "Tourism, events, dining, and travel source",
+      "source_page": "https://visitangelfirenm.com/stay/",
+      "listing_url": "https://visitangelfirenm.com/stay/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Suite D",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Dining and Catering",
+      "source_type": "Official tourism dining and catering directories",
+      "source_page": "https://visitangelfirenm.com/dining/",
+      "listing_url": "https://visitangelfirenm.com/dining/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Within the Angel Fire Resort, 2nd floor",
+      "county": "Colfax",
+      "state": "NM",
+      "source_title": "Visit Angel Fire Dining and Catering",
+      "source_type": "Official tourism dining and catering directories",
+      "source_page": "https://visitangelfirenm.com/dining/",
+      "listing_url": "https://visitangelfirenm.com/dining/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
       "name": "123’s",
       "county": "Huerfano",
       "state": "CO",
@@ -408,28 +639,6 @@
       "source_type": "Municipal business directory",
       "source_page": "https://townoflaveta-co.gov/business-directory/",
       "listing_url": "https://townoflaveta-co.gov/business-directory/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "82ND GARDNER CHUCKWAGON DINNER",
-      "county": "Huerfano",
-      "state": "CO",
-      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
-      "source_type": "Tourism event calendar and submission source",
-      "source_page": "https://spanishpeakscountry.com/spc-events/",
-      "listing_url": "https://spanishpeakscountry.com/spc-events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "Annual Holiday Bell Ringing in La Veta",
-      "county": "Huerfano",
-      "state": "CO",
-      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
-      "source_type": "Tourism event calendar and submission source",
-      "source_page": "https://spanishpeakscountry.com/spc-events/",
-      "listing_url": "https://spanishpeakscountry.com/spc-events/",
       "evidence_type": "text_listing_block",
       "confidence": "low"
     },
@@ -467,6 +676,17 @@
       "confidence": "low"
     },
     {
+      "name": "Deck the Table Centerpiece Class with Borrowed Blooms",
+      "county": "Huerfano",
+      "state": "CO",
+      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+      "source_type": "Tourism event calendar and submission source",
+      "source_page": "https://spanishpeakscountry.com/spc-events/",
+      "listing_url": "https://spanishpeakscountry.com/spc-events/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
       "name": "Forms & Permits",
       "county": "Huerfano",
       "state": "CO",
@@ -489,7 +709,18 @@
       "confidence": "low"
     },
     {
-      "name": "Kellen Goode Live at the Stokehouse!",
+      "name": "Gub Gub's",
+      "county": "Huerfano",
+      "state": "CO",
+      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+      "source_type": "Tourism event calendar and submission source",
+      "source_page": "https://spanishpeakscountry.com/spc-events/",
+      "listing_url": "https://spanishpeakscountry.com/spc-events/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Kellen Goode Live at the Stokehouse",
       "county": "Huerfano",
       "state": "CO",
       "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
@@ -518,17 +749,6 @@
       "source_type": "Municipal business directory",
       "source_page": "https://townoflaveta-co.gov/business-directory/",
       "listing_url": "https://townoflaveta-co.gov/business-directory/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "Mason Davis Live at the Stokehouse!",
-      "county": "Huerfano",
-      "state": "CO",
-      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
-      "source_type": "Tourism event calendar and submission source",
-      "source_page": "https://spanishpeakscountry.com/spc-events/",
-      "listing_url": "https://spanishpeakscountry.com/spc-events/",
       "evidence_type": "text_listing_block",
       "confidence": "low"
     },
@@ -566,29 +786,7 @@
       "confidence": "low"
     },
     {
-      "name": "Museum of Friends Fifth Biennial Gala",
-      "county": "Huerfano",
-      "state": "CO",
-      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
-      "source_type": "Tourism event calendar and submission source",
-      "source_page": "https://spanishpeakscountry.com/spc-events/",
-      "listing_url": "https://spanishpeakscountry.com/spc-events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "MUSIC BY MIDI LIVE!!!!",
-      "county": "Huerfano",
-      "state": "CO",
-      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
-      "source_type": "Tourism event calendar and submission source",
-      "source_page": "https://spanishpeakscountry.com/spc-events/",
-      "listing_url": "https://spanishpeakscountry.com/spc-events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "November 28",
+      "name": "Museum of Friends Art Sale, Extended Through February 24",
       "county": "Huerfano",
       "state": "CO",
       "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
@@ -621,7 +819,18 @@
       "confidence": "low"
     },
     {
-      "name": "Parade of Lights",
+      "name": "Shalawalla",
+      "county": "Huerfano",
+      "state": "CO",
+      "source_title": "Town of La Veta Business Directory",
+      "source_type": "Municipal business directory",
+      "source_page": "https://townoflaveta-co.gov/business-directory/",
+      "listing_url": "https://townoflaveta-co.gov/business-directory/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Silver Eagles Band Live at the Stokehouse",
       "county": "Huerfano",
       "state": "CO",
       "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
@@ -632,13 +841,68 @@
       "confidence": "low"
     },
     {
-      "name": "Shalawalla",
+      "name": "SPACe Gift of Art Show & Holiday Bazaar",
       "county": "Huerfano",
       "state": "CO",
-      "source_title": "Town of La Veta Business Directory",
-      "source_type": "Municipal business directory",
-      "source_page": "https://townoflaveta-co.gov/business-directory/",
-      "listing_url": "https://townoflaveta-co.gov/business-directory/",
+      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+      "source_type": "Tourism event calendar and submission source",
+      "source_page": "https://spanishpeakscountry.com/spc-events/",
+      "listing_url": "https://spanishpeakscountry.com/spc-events/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Spanish Peaks Arts Council Gallery",
+      "county": "Huerfano",
+      "state": "CO",
+      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+      "source_type": "Tourism event calendar and submission source",
+      "source_page": "https://spanishpeakscountry.com/spc-events/",
+      "listing_url": "https://spanishpeakscountry.com/spc-events/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Storage",
+      "county": "Huerfano",
+      "state": "CO",
+      "source_title": "Huerfano County Chamber Directory",
+      "source_type": "Chamber member directory",
+      "source_page": "https://www.chamber.huerfano.org/membership-directory",
+      "listing_url": "https://www.chamber.huerfano.org/membership-directory",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Tacos, Tequila & Trivia with SPLV at the Stokehouse",
+      "county": "Huerfano",
+      "state": "CO",
+      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+      "source_type": "Tourism event calendar and submission source",
+      "source_page": "https://spanishpeakscountry.com/spc-events/",
+      "listing_url": "https://spanishpeakscountry.com/spc-events/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Tinsel & Twist: Legends Gala",
+      "county": "Huerfano",
+      "state": "CO",
+      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+      "source_type": "Tourism event calendar and submission source",
+      "source_page": "https://spanishpeakscountry.com/spc-events/",
+      "listing_url": "https://spanishpeakscountry.com/spc-events/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Triple Nickel Band Live at the Stokehouse",
+      "county": "Huerfano",
+      "state": "CO",
+      "source_title": "Spanish Peaks Country Events and Submit-Event Routes",
+      "source_type": "Tourism event calendar and submission source",
+      "source_page": "https://spanishpeakscountry.com/spc-events/",
+      "listing_url": "https://spanishpeakscountry.com/spc-events/",
       "evidence_type": "text_listing_block",
       "confidence": "low"
     },
@@ -654,17 +918,6 @@
       "confidence": "low"
     },
     {
-      "name": "420 Festival at Central Park",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
       "name": "An independent antiques stop on historic East Main Street.",
       "county": "Las Animas",
       "state": "CO",
@@ -676,17 +929,6 @@
       "confidence": "low"
     },
     {
-      "name": "April",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
       "name": "Books & More",
       "county": "Las Animas",
       "state": "CO",
@@ -694,17 +936,6 @@
       "source_type": "Tourism business and visitor directory",
       "source_page": "https://visittrinidadcolorado.com/shop/",
       "listing_url": "https://visittrinidadcolorado.com/shop/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "Christmas Tree Lighting",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
       "evidence_type": "text_listing_block",
       "confidence": "low"
     },
@@ -731,17 +962,6 @@
       "confidence": "low"
     },
     {
-      "name": "Details",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
       "name": "Find city services, official notices and municipal contact information.",
       "county": "Las Animas",
       "state": "CO",
@@ -753,28 +973,6 @@
       "confidence": "low"
     },
     {
-      "name": "Hometown Holidays Parade of Lights",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "June",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
       "name": "KCRT AM-FM Radio",
       "county": "Las Animas",
       "state": "CO",
@@ -782,17 +980,6 @@
       "source_type": "Digital local guide and business/event listings",
       "source_page": "https://localstash.com/colorado/towns/trinidad-co",
       "listing_url": "https://localstash.com/colorado/towns/trinidad-co",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "Literary Festival – GET LIT!",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
       "evidence_type": "text_listing_block",
       "confidence": "low"
     },
@@ -828,28 +1015,6 @@
       "listing_url": "https://visittrinidadcolorado.com/ludlow-massacre",
       "evidence_type": "linked_text",
       "confidence": "medium"
-    },
-    {
-      "name": "March",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "November",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
     },
     {
       "name": "Organizer",
@@ -918,17 +1083,6 @@
       "confidence": "low"
     },
     {
-      "name": "St. Patrick's Day Parade",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
       "name": "Stashes",
       "county": "Las Animas",
       "state": "CO",
@@ -936,17 +1090,6 @@
       "source_type": "Digital local guide and business/event listings",
       "source_page": "https://localstash.com/colorado/towns/trinidad-co",
       "listing_url": "https://localstash.com/colorado/towns/trinidad-co",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "Stonewall Fishing Tournament",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
       "evidence_type": "text_listing_block",
       "confidence": "low"
     },
@@ -962,28 +1105,6 @@
       "confidence": "low"
     },
     {
-      "name": "Summer Arts Exhibits",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
-      "name": "The Annual Collector's Series Calendar",
-      "county": "Las Animas",
-      "state": "CO",
-      "source_title": "Southern Colorado Tourism Event and Travel Pages",
-      "source_type": "Regional tourism and event source",
-      "source_page": "https://southerncoloradotourism.com/events/",
-      "listing_url": "https://southerncoloradotourism.com/events/",
-      "evidence_type": "text_listing_block",
-      "confidence": "low"
-    },
-    {
       "name": "Victor Gutierrez",
       "county": "Las Animas",
       "state": "CO",
@@ -991,6 +1112,17 @@
       "source_type": "Tourism event calendar and submission source",
       "source_page": "https://visittrinidadcolorado.com/resources-for-locals/submit-your-event/",
       "listing_url": "https://visittrinidadcolorado.com/resources-for-locals/submit-your-event/",
+      "evidence_type": "text_listing_block",
+      "confidence": "low"
+    },
+    {
+      "name": "Visa gift card",
+      "county": "Las Animas",
+      "state": "CO",
+      "source_title": "LocalStash Trinidad",
+      "source_type": "Digital local guide and business/event listings",
+      "source_page": "https://localstash.com/colorado/towns/trinidad-co",
+      "listing_url": "https://localstash.com/colorado/towns/trinidad-co",
       "evidence_type": "text_listing_block",
       "confidence": "low"
     },

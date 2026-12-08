@@ -1,6 +1,6 @@
 # Tri-County Event Source Review
 
-Generated: 2026-11-02T23:05:40+00:00
+Generated: 2026-12-08T04:05:37+00:00
 
 This is a private candidate queue. A link or page change is not proof that a resource fits the guide or that an opportunity is open.
 
@@ -8,8 +8,8 @@ This is a private candidate queue. A link or page change is not proof that a res
 
 - Source hubs configured: 15
 - Source hubs checked: 15
-- Candidate links collected: 12
-- Changed pages: 8
+- Candidate links collected: 13
+- Changed pages: 7
 - New baselines: 0
 - Confirmed broken URLs: 0
 - Script-access limitations: 0
@@ -21,15 +21,8 @@ This is a private candidate queue. A link or page change is not proof that a res
 
 Category: events-calendars. Page status: unchanged.
 
-- [EXILE CANCELS SEPT 6 GATE CITY MUSIC FESTIVAL APPEARANCE IN RATON, NEW MEXICO](https://www.exploreraton.com/post/exile-cancels-sept-6-gate-city-music-festival-appearance-in-raton-new-mexico) - matched: festival, Raton
 - [4th of July in Raton Our small town charm is the perfect backdrop for the 4th of July parade, fun on Historic First Street, and the firework display held in the heart of Raton. The International Santa Fe Balloon rally kicks off the 4th of July holiday with rides, glows, and more! Each morning balloons ascend into the summer sky. LEARN MORE](http://exploreraton.com/4th-of-july) - matched: parade, Raton
 - [Gate City Music Festival GCMF is every Labor Day weekend with famous and talented musicians and headliners, dancing, food and drinks, and downtown fun. LEARN MORE](https://www.gatecitymusicfestival.com) - matched: festival
-
-### [Raton MainStreet Events](https://ratonmainstreet.org/events/)
-
-Category: events-calendars. Page status: changed.
-
-- [Festival of Lights 2026](https://ratonmainstreet.org/event/festival-of-lights-2026/) - matched: festival
 
 ### [KRTN Area Events](https://krtnradio.com/calendar/)
 
@@ -47,7 +40,8 @@ Category: events-calendars. Page status: changed.
 
 Category: events-calendars. Page status: changed.
 
-- [Parade of Lights](https://spanishpeakscountry.com/spc-event/parade-of-lights/) - matched: parade
+- [Open Mic Night with DJ K at the Stokehouse](https://spanishpeakscountry.com/spc-event/open-mic-night-with-dj-k-at-the-stokehouse-2/) - matched: open mic
+- [Open Mic Night with DJ K at the Stokehouse](https://spanishpeakscountry.com/spc-event/open-mic-night-with-dj-k-at-the-stokehouse-3/) - matched: open mic
 - [Submit an Event](https://spanishpeakscountry.com/spc-events/community/add/) - matched: submit an event
 - [Submit an Event](https://spanishpeakscountry.com/submit-spc-event/) - matched: submit an event
 
@@ -55,8 +49,15 @@ Category: events-calendars. Page status: changed.
 
 Category: events-calendars. Page status: changed.
 
-- [IT Workshop](https://huerfano.us/event/it-workshop-11/) - matched: workshop
-- [Land Use and Building Workshop](https://huerfano.us/event/land-use-and-building-workshop-11/) - matched: workshop
+- [Budget Workshop](https://huerfano.us/event/budget-workshop/) - matched: workshop
+- [Public Works Workshop](https://huerfano.us/event/public-works-workshop-19/) - matched: workshop
+
+### [La Veta Public Library Full Calendar](https://lvpl.org/full-calendar/)
+
+Category: events-calendars. Page status: changed.
+
+- [Sangre De Cristo Vocal Arts Ensemble Christmas Concert Series](https://lvpl.org/events/sangre-de-cristo-vocal-arts-ensemble-christmas-concert-series-2/) - matched: concert
+- [Sangre De Cristo Vocal Arts Ensemble Christmas Concert Series](https://lvpl.org/events/sangre-de-cristo-vocal-arts-ensemble-christmas-concert-series/) - matched: concert
 
 ### [La Veta Creative District Festivals and Signature Events](https://www.lavetacreativedistrict.org/festivals-and-signature-events)
 

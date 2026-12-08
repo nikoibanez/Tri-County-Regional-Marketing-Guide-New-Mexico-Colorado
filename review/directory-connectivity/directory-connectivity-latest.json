@@ -1,32 +1,33 @@
 {
-  "generated_at": "2026-11-02T23:02:25.746533+00:00",
+  "generated_at": "2026-12-08T04:01:35.540996+00:00",
   "source": "dist/tri-county-netlify-guide-deep/data/guide-data.json",
   "summary": {
-    "entries": 1362,
+    "entries": 1371,
     "connection_status_counts": {
       "address-only": 19,
       "contact-only": 55,
-      "direct-live": 171,
-      "direct-unconfirmed": 23,
-      "no-online-link": 58,
-      "profile-live": 1034,
+      "direct-live": 178,
+      "direct-unconfirmed": 27,
+      "no-online-link": 78,
+      "profile-live": 1012,
       "profile-unconfirmed": 2
     },
-    "direct_website_candidates": 195,
-    "animated_business_connections": 129,
-    "without_any_url": 132,
-    "without_any_contact_path": 58,
-    "unique_urls_checked": 589,
+    "direct_website_candidates": 209,
+    "animated_business_connections": 137,
+    "without_any_url": 131,
+    "without_any_contact_path": 78,
+    "unique_urls_checked": 609,
     "url_check_counts": {
-      "access_blocked": 9,
-      "broken": 1,
-      "network_error": 17,
-      "ok": 506,
-      "redirect": 53,
+      "access_blocked": 11,
+      "broken": 72,
+      "network_error": 18,
+      "ok": 443,
+      "redirect": 61,
+      "timeout": 1,
       "tls_error": 3
     },
-    "confirmed_broken_urls": 1,
-    "script_access_limited": 12
+    "confirmed_broken_urls": 72,
+    "script_access_limited": 14
   },
   "detail_files": {
     "status": "data/directory-connectivity-status.json",
